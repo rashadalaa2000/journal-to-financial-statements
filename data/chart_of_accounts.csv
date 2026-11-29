@@ -1,0 +1,25 @@
+Account_Code,Account_Name,Account_Type,Normal_Balance,Statement
+1000,Cash and Bank,Asset,Debit,Balance Sheet
+1100,Accounts Receivable,Asset,Debit,Balance Sheet
+1200,Inventory,Asset,Debit,Balance Sheet
+1300,Prepaid Rent,Asset,Debit,Balance Sheet
+1500,Equipment,Asset,Debit,Balance Sheet
+1510,Accumulated Depreciation - Equipment,Asset,Credit,Balance Sheet
+2000,Accounts Payable,Liability,Credit,Balance Sheet
+2100,Accrued Expenses,Liability,Credit,Balance Sheet
+2200,Income Tax Payable,Liability,Credit,Balance Sheet
+2500,Bank Loan Payable,Liability,Credit,Balance Sheet
+3000,Share Capital,Equity,Credit,Balance Sheet
+3100,Retained Earnings,Equity,Credit,Balance Sheet
+3200,Dividends,Equity,Debit,Balance Sheet
+4000,Sales Revenue,Revenue,Credit,Income Statement
+4100,Service Revenue,Revenue,Credit,Income Statement
+5000,Cost of Goods Sold,Expense,Debit,Income Statement
+6000,Salaries Expense,Expense,Debit,Income Statement
+6100,Rent Expense,Expense,Debit,Income Statement
+6200,Utilities Expense,Expense,Debit,Income Statement
+6300,Marketing Expense,Expense,Debit,Income Statement
+6400,Depreciation Expense,Expense,Debit,Income Statement
+6500,Interest Expense,Expense,Debit,Income Statement
+6600,Office and Miscellaneous Expense,Expense,Debit,Income Statement
+7000,Income Tax Expense,Expense,Debit,Income Statement

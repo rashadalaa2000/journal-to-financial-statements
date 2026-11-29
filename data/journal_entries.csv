@@ -1,0 +1,1355 @@
+Entry_No,Date,Entry_Type,Reference,Party,Description,Account_Code,Account_Name,Debit,Credit
+J001,2025-01-01,Regular,CAP-01,,Owners invest cash for share capital,1000,Cash and Bank,450000,0
+J001,2025-01-01,Regular,CAP-01,,Owners invest cash for share capital,3000,Share Capital,0,450000
+J002,2025-01-02,Regular,EQ-01,TechSource Distribution,Purchase of shop equipment (cash),1500,Equipment,150000,0
+J002,2025-01-02,Regular,EQ-01,TechSource Distribution,Purchase of shop equipment (cash),1000,Cash and Bank,0,150000
+J003,2025-01-02,Regular,RENT-1,,Shop rent paid in advance for the next 3 months,1300,Prepaid Rent,36000,0
+J003,2025-01-02,Regular,RENT-1,,Shop rent paid in advance for the next 3 months,1000,Cash and Bank,0,36000
+J004,2025-01-02,Regular,PO-001,Prime Accessories Ltd,Inventory purchase on credit - Prime Accessories Ltd,1200,Inventory,302000,0
+J004,2025-01-02,Regular,PO-001,Prime Accessories Ltd,Inventory purchase on credit - Prime Accessories Ltd,2000,Accounts Payable,0,302000
+J005,2025-01-07,Regular,INV-0001,Horus Trading,Cash sale of goods - Horus Trading,1000,Cash and Bank,36640,0
+J005,2025-01-07,Regular,INV-0001,Horus Trading,Cash sale of goods - Horus Trading,4000,Sales Revenue,0,36640
+J005,2025-01-07,Regular,INV-0001,Horus Trading,Cash sale of goods - Horus Trading,5000,Cost of Goods Sold,27596,0
+J005,2025-01-07,Regular,INV-0001,Horus Trading,Cash sale of goods - Horus Trading,1200,Inventory,0,27596
+J006,2025-01-07,Regular,INV-0002,Horus Trading,Cash sale of goods - Horus Trading,1000,Cash and Bank,55430,0
+J006,2025-01-07,Regular,INV-0002,Horus Trading,Cash sale of goods - Horus Trading,4000,Sales Revenue,0,55430
+J006,2025-01-07,Regular,INV-0002,Horus Trading,Cash sale of goods - Horus Trading,5000,Cost of Goods Sold,37059,0
+J006,2025-01-07,Regular,INV-0002,Horus Trading,Cash sale of goods - Horus Trading,1200,Inventory,0,37059
+J007,2025-01-09,Regular,INV-0003,Alex Systems,Credit sale of goods - Alex Systems,1100,Accounts Receivable,19990,0
+J007,2025-01-09,Regular,INV-0003,Alex Systems,Credit sale of goods - Alex Systems,4000,Sales Revenue,0,19990
+J007,2025-01-09,Regular,INV-0003,Alex Systems,Credit sale of goods - Alex Systems,5000,Cost of Goods Sold,13429,0
+J007,2025-01-09,Regular,INV-0003,Alex Systems,Credit sale of goods - Alex Systems,1200,Inventory,0,13429
+J008,2025-01-09,Regular,INV-0004,Oasis Solutions,Credit sale of goods - Oasis Solutions,1100,Accounts Receivable,47550,0
+J008,2025-01-09,Regular,INV-0004,Oasis Solutions,Credit sale of goods - Oasis Solutions,4000,Sales Revenue,0,47550
+J008,2025-01-09,Regular,INV-0004,Oasis Solutions,Credit sale of goods - Oasis Solutions,5000,Cost of Goods Sold,33165,0
+J008,2025-01-09,Regular,INV-0004,Oasis Solutions,Credit sale of goods - Oasis Solutions,1200,Inventory,0,33165
+J009,2025-01-09,Regular,MISC-01,,Fuel and transport,6600,Office and Miscellaneous Expense,1870,0
+J009,2025-01-09,Regular,MISC-01,,Fuel and transport,1000,Cash and Bank,0,1870
+J010,2025-01-09,Regular,MISC-X01,,Bank charges,6600,Office and Miscellaneous Expense,1040,0
+J010,2025-01-09,Regular,MISC-X01,,Bank charges,1000,Cash and Bank,0,1040
+J011,2025-01-12,Regular,PO-002,Prime Accessories Ltd,Inventory purchase on credit - Prime Accessories Ltd,1200,Inventory,33300,0
+J011,2025-01-12,Regular,PO-002,Prime Accessories Ltd,Inventory purchase on credit - Prime Accessories Ltd,2000,Accounts Payable,0,33300
+J012,2025-01-13,Regular,INV-0005,Oasis Trading,Credit sale of goods - Oasis Trading,1100,Accounts Receivable,23190,0
+J012,2025-01-13,Regular,INV-0005,Oasis Trading,Credit sale of goods - Oasis Trading,4000,Sales Revenue,0,23190
+J012,2025-01-13,Regular,INV-0005,Oasis Trading,Credit sale of goods - Oasis Trading,5000,Cost of Goods Sold,14564,0
+J012,2025-01-13,Regular,INV-0005,Oasis Trading,Credit sale of goods - Oasis Trading,1200,Inventory,0,14564
+J013,2025-01-16,Regular,INV-0006,Nile Trading,Cash sale of goods - Nile Trading,1000,Cash and Bank,36110,0
+J013,2025-01-16,Regular,INV-0006,Nile Trading,Cash sale of goods - Nile Trading,4000,Sales Revenue,0,36110
+J013,2025-01-16,Regular,INV-0006,Nile Trading,Cash sale of goods - Nile Trading,5000,Cost of Goods Sold,26934,0
+J013,2025-01-16,Regular,INV-0006,Nile Trading,Cash sale of goods - Nile Trading,1200,Inventory,0,26934
+J014,2025-01-16,Regular,INV-0007,Sphinx Computers,Credit sale of goods - Sphinx Computers,1100,Accounts Receivable,6800,0
+J014,2025-01-16,Regular,INV-0007,Sphinx Computers,Credit sale of goods - Sphinx Computers,4000,Sales Revenue,0,6800
+J014,2025-01-16,Regular,INV-0007,Sphinx Computers,Credit sale of goods - Sphinx Computers,5000,Cost of Goods Sold,4261,0
+J014,2025-01-16,Regular,INV-0007,Sphinx Computers,Credit sale of goods - Sphinx Computers,1200,Inventory,0,4261
+J015,2025-01-19,Regular,MKT-01,Advertising agency,Marketing and advertising - January,6300,Marketing Expense,16000,0
+J015,2025-01-19,Regular,MKT-01,Advertising agency,Marketing and advertising - January,1000,Cash and Bank,0,16000
+J016,2025-01-20,Regular,INV-0004,Oasis Solutions,Collection of INV-0004 from Oasis Solutions,1000,Cash and Bank,47550,0
+J016,2025-01-20,Regular,INV-0004,Oasis Solutions,Collection of INV-0004 from Oasis Solutions,1100,Accounts Receivable,0,47550
+J017,2025-01-21,Regular,INV-0008,Oasis Electronics,Credit sale of goods - Oasis Electronics,1100,Accounts Receivable,11340,0
+J017,2025-01-21,Regular,INV-0008,Oasis Electronics,Credit sale of goods - Oasis Electronics,4000,Sales Revenue,0,11340
+J017,2025-01-21,Regular,INV-0008,Oasis Electronics,Credit sale of goods - Oasis Electronics,5000,Cost of Goods Sold,7254,0
+J017,2025-01-21,Regular,INV-0008,Oasis Electronics,Credit sale of goods - Oasis Electronics,1200,Inventory,0,7254
+J018,2025-01-21,Regular,INV-0009,Giza Electronics,Credit sale of goods - Giza Electronics,1100,Accounts Receivable,18160,0
+J018,2025-01-21,Regular,INV-0009,Giza Electronics,Credit sale of goods - Giza Electronics,4000,Sales Revenue,0,18160
+J018,2025-01-21,Regular,INV-0009,Giza Electronics,Credit sale of goods - Giza Electronics,5000,Cost of Goods Sold,12965,0
+J018,2025-01-21,Regular,INV-0009,Giza Electronics,Credit sale of goods - Giza Electronics,1200,Inventory,0,12965
+J019,2025-01-22,Regular,PO-003,Prime Accessories Ltd,Inventory purchase on credit - Prime Accessories Ltd,1200,Inventory,33400,0
+J019,2025-01-22,Regular,PO-003,Prime Accessories Ltd,Inventory purchase on credit - Prime Accessories Ltd,2000,Accounts Payable,0,33400
+J020,2025-01-22,Regular,INV-0010,Nile Trading,Cash sale of services - Nile Trading,1000,Cash and Bank,2990,0
+J020,2025-01-22,Regular,INV-0010,Nile Trading,Cash sale of services - Nile Trading,4100,Service Revenue,0,2990
+J021,2025-01-26,Regular,INV-0003,Alex Systems,Collection of INV-0003 from Alex Systems,1000,Cash and Bank,19990,0
+J021,2025-01-26,Regular,INV-0003,Alex Systems,Collection of INV-0003 from Alex Systems,1100,Accounts Receivable,0,19990
+J022,2025-01-26,Regular,UTIL-01,Utilities company,"Electricity, water and internet - January",6200,Utilities Expense,7830,0
+J022,2025-01-26,Regular,UTIL-01,Utilities company,"Electricity, water and internet - January",1000,Cash and Bank,0,7830
+J023,2025-01-27,Regular,INV-0011,Al Nour Electronics,Credit sale of goods - Al Nour Electronics,1100,Accounts Receivable,26440,0
+J023,2025-01-27,Regular,INV-0011,Al Nour Electronics,Credit sale of goods - Al Nour Electronics,4000,Sales Revenue,0,26440
+J023,2025-01-27,Regular,INV-0011,Al Nour Electronics,Credit sale of goods - Al Nour Electronics,5000,Cost of Goods Sold,19098,0
+J023,2025-01-27,Regular,INV-0011,Al Nour Electronics,Credit sale of goods - Al Nour Electronics,1200,Inventory,0,19098
+J024,2025-01-28,Regular,INV-0012,Sphinx Office Supplies,Cash sale of goods - Sphinx Office Supplies,1000,Cash and Bank,13720,0
+J024,2025-01-28,Regular,INV-0012,Sphinx Office Supplies,Cash sale of goods - Sphinx Office Supplies,4000,Sales Revenue,0,13720
+J024,2025-01-28,Regular,INV-0012,Sphinx Office Supplies,Cash sale of goods - Sphinx Office Supplies,5000,Cost of Goods Sold,9383,0
+J024,2025-01-28,Regular,INV-0012,Sphinx Office Supplies,Cash sale of goods - Sphinx Office Supplies,1200,Inventory,0,9383
+J025,2025-01-28,Regular,SAL-01,,Salaries for January,6000,Salaries Expense,62000,0
+J025,2025-01-28,Regular,SAL-01,,Salaries for January,1000,Cash and Bank,0,62000
+J026,2025-01-29,Regular,INV-0013,Alex Systems,Cash sale of goods - Alex Systems,1000,Cash and Bank,10790,0
+J026,2025-01-29,Regular,INV-0013,Alex Systems,Cash sale of goods - Alex Systems,4000,Sales Revenue,0,10790
+J026,2025-01-29,Regular,INV-0013,Alex Systems,Cash sale of goods - Alex Systems,5000,Cost of Goods Sold,7026,0
+J026,2025-01-29,Regular,INV-0013,Alex Systems,Cash sale of goods - Alex Systems,1200,Inventory,0,7026
+J027,2025-01-30,Regular,INV-0014,Giza Office Supplies,Credit sale of goods - Giza Office Supplies,1100,Accounts Receivable,41010,0
+J027,2025-01-30,Regular,INV-0014,Giza Office Supplies,Credit sale of goods - Giza Office Supplies,4000,Sales Revenue,0,41010
+J027,2025-01-30,Regular,INV-0014,Giza Office Supplies,Credit sale of goods - Giza Office Supplies,5000,Cost of Goods Sold,29556,0
+J027,2025-01-30,Regular,INV-0014,Giza Office Supplies,Credit sale of goods - Giza Office Supplies,1200,Inventory,0,29556
+J028,2025-01-30,Regular,INV-0015,Horus Computers,Credit sale of goods - Horus Computers,1100,Accounts Receivable,19710,0
+J028,2025-01-30,Regular,INV-0015,Horus Computers,Credit sale of goods - Horus Computers,4000,Sales Revenue,0,19710
+J028,2025-01-30,Regular,INV-0015,Horus Computers,Credit sale of goods - Horus Computers,5000,Cost of Goods Sold,14495,0
+J028,2025-01-30,Regular,INV-0015,Horus Computers,Credit sale of goods - Horus Computers,1200,Inventory,0,14495
+J029,2025-01-30,Regular,INV-0016,Giza Office Supplies,Credit sale of goods - Giza Office Supplies,1100,Accounts Receivable,63410,0
+J029,2025-01-30,Regular,INV-0016,Giza Office Supplies,Credit sale of goods - Giza Office Supplies,4000,Sales Revenue,0,63410
+J029,2025-01-30,Regular,INV-0016,Giza Office Supplies,Credit sale of goods - Giza Office Supplies,5000,Cost of Goods Sold,45170,0
+J029,2025-01-30,Regular,INV-0016,Giza Office Supplies,Credit sale of goods - Giza Office Supplies,1200,Inventory,0,45170
+J030,2025-01-30,Regular,INV-0007,Sphinx Computers,Collection of INV-0007 from Sphinx Computers,1000,Cash and Bank,6800,0
+J030,2025-01-30,Regular,INV-0007,Sphinx Computers,Collection of INV-0007 from Sphinx Computers,1100,Accounts Receivable,0,6800
+J031,2025-01-31,Adjusting,ADJ-DEP-01,,Monthly depreciation of equipment,6400,Depreciation Expense,2500,0
+J031,2025-01-31,Adjusting,ADJ-DEP-01,,Monthly depreciation of equipment,1510,Accumulated Depreciation - Equipment,0,2500
+J032,2025-01-31,Adjusting,ADJ-RENT-01,,Rent expense for the month (from prepaid rent),6100,Rent Expense,12000,0
+J032,2025-01-31,Adjusting,ADJ-RENT-01,,Rent expense for the month (from prepaid rent),1300,Prepaid Rent,0,12000
+J033,2025-02-02,Regular,LOAN-01,National Bank,Bank loan received (12% p.a.),1000,Cash and Bank,200000,0
+J033,2025-02-02,Regular,LOAN-01,National Bank,Bank loan received (12% p.a.),2500,Bank Loan Payable,0,200000
+J034,2025-02-02,Regular,PO-004,TechSource Distribution,Inventory purchase on credit - TechSource Distribution,1200,Inventory,69700,0
+J034,2025-02-02,Regular,PO-004,TechSource Distribution,Inventory purchase on credit - TechSource Distribution,2000,Accounts Payable,0,69700
+J035,2025-02-02,Regular,INV-0017,Oasis Trading,Credit sale of goods - Oasis Trading,1100,Accounts Receivable,12640,0
+J035,2025-02-02,Regular,INV-0017,Oasis Trading,Credit sale of goods - Oasis Trading,4000,Sales Revenue,0,12640
+J035,2025-02-02,Regular,INV-0017,Oasis Trading,Credit sale of goods - Oasis Trading,5000,Cost of Goods Sold,8330,0
+J035,2025-02-02,Regular,INV-0017,Oasis Trading,Credit sale of goods - Oasis Trading,1200,Inventory,0,8330
+J036,2025-02-02,Regular,INV-0018,Delta Systems,Cash sale of goods - Delta Systems,1000,Cash and Bank,19060,0
+J036,2025-02-02,Regular,INV-0018,Delta Systems,Cash sale of goods - Delta Systems,4000,Sales Revenue,0,19060
+J036,2025-02-02,Regular,INV-0018,Delta Systems,Cash sale of goods - Delta Systems,5000,Cost of Goods Sold,13998,0
+J036,2025-02-02,Regular,INV-0018,Delta Systems,Cash sale of goods - Delta Systems,1200,Inventory,0,13998
+J037,2025-02-02,Regular,PO-001,Prime Accessories Ltd,Payment of PO-001 to Prime Accessories Ltd,2000,Accounts Payable,302000,0
+J037,2025-02-02,Regular,PO-001,Prime Accessories Ltd,Payment of PO-001 to Prime Accessories Ltd,1000,Cash and Bank,0,302000
+J038,2025-02-09,Regular,INV-0017,Oasis Trading,Collection of INV-0017 from Oasis Trading,1000,Cash and Bank,12640,0
+J038,2025-02-09,Regular,INV-0017,Oasis Trading,Collection of INV-0017 from Oasis Trading,1100,Accounts Receivable,0,12640
+J039,2025-02-11,Regular,INV-0019,Sphinx Office Supplies,Cash sale of goods - Sphinx Office Supplies,1000,Cash and Bank,18120,0
+J039,2025-02-11,Regular,INV-0019,Sphinx Office Supplies,Cash sale of goods - Sphinx Office Supplies,4000,Sales Revenue,0,18120
+J039,2025-02-11,Regular,INV-0019,Sphinx Office Supplies,Cash sale of goods - Sphinx Office Supplies,5000,Cost of Goods Sold,11025,0
+J039,2025-02-11,Regular,INV-0019,Sphinx Office Supplies,Cash sale of goods - Sphinx Office Supplies,1200,Inventory,0,11025
+J040,2025-02-12,Regular,PO-005,Eastern Components Co,Inventory purchase on credit - Eastern Components Co,1200,Inventory,100900,0
+J040,2025-02-12,Regular,PO-005,Eastern Components Co,Inventory purchase on credit - Eastern Components Co,2000,Accounts Payable,0,100900
+J041,2025-02-13,Regular,PO-002,Prime Accessories Ltd,Payment of PO-002 to Prime Accessories Ltd,2000,Accounts Payable,33300,0
+J041,2025-02-13,Regular,PO-002,Prime Accessories Ltd,Payment of PO-002 to Prime Accessories Ltd,1000,Cash and Bank,0,33300
+J042,2025-02-16,Regular,INV-0020,Nile Systems,Cash sale of services - Nile Systems,1000,Cash and Bank,3030,0
+J042,2025-02-16,Regular,INV-0020,Nile Systems,Cash sale of services - Nile Systems,4100,Service Revenue,0,3030
+J043,2025-02-16,Regular,INV-0021,Oasis Trading,Cash sale of goods - Oasis Trading,1000,Cash and Bank,14040,0
+J043,2025-02-16,Regular,INV-0021,Oasis Trading,Cash sale of goods - Oasis Trading,4000,Sales Revenue,0,14040
+J043,2025-02-16,Regular,INV-0021,Oasis Trading,Cash sale of goods - Oasis Trading,5000,Cost of Goods Sold,10042,0
+J043,2025-02-16,Regular,INV-0021,Oasis Trading,Cash sale of goods - Oasis Trading,1200,Inventory,0,10042
+J044,2025-02-17,Regular,INV-0022,Giza Electronics,Credit sale of goods - Giza Electronics,1100,Accounts Receivable,31020,0
+J044,2025-02-17,Regular,INV-0022,Giza Electronics,Credit sale of goods - Giza Electronics,4000,Sales Revenue,0,31020
+J044,2025-02-17,Regular,INV-0022,Giza Electronics,Credit sale of goods - Giza Electronics,5000,Cost of Goods Sold,19313,0
+J044,2025-02-17,Regular,INV-0022,Giza Electronics,Credit sale of goods - Giza Electronics,1200,Inventory,0,19313
+J045,2025-02-17,Regular,INV-0023,Alex Systems,Credit sale of goods - Alex Systems,1100,Accounts Receivable,5640,0
+J045,2025-02-17,Regular,INV-0023,Alex Systems,Credit sale of goods - Alex Systems,4000,Sales Revenue,0,5640
+J045,2025-02-17,Regular,INV-0023,Alex Systems,Credit sale of goods - Alex Systems,5000,Cost of Goods Sold,4085,0
+J045,2025-02-17,Regular,INV-0023,Alex Systems,Credit sale of goods - Alex Systems,1200,Inventory,0,4085
+J046,2025-02-19,Regular,INV-0024,Sphinx Trading,Credit sale of services - Sphinx Trading,1100,Accounts Receivable,6340,0
+J046,2025-02-19,Regular,INV-0024,Sphinx Trading,Credit sale of services - Sphinx Trading,4100,Service Revenue,0,6340
+J047,2025-02-20,Regular,MKT-02,Advertising agency,Marketing and advertising - February,6300,Marketing Expense,21100,0
+J047,2025-02-20,Regular,MKT-02,Advertising agency,Marketing and advertising - February,1000,Cash and Bank,0,21100
+J048,2025-02-23,Regular,PO-006,TechSource Distribution,Inventory purchase on credit - TechSource Distribution,1200,Inventory,78400,0
+J048,2025-02-23,Regular,PO-006,TechSource Distribution,Inventory purchase on credit - TechSource Distribution,2000,Accounts Payable,0,78400
+J049,2025-02-23,Regular,INV-0025,Giza Computers,Credit sale of goods - Giza Computers,1100,Accounts Receivable,14970,0
+J049,2025-02-23,Regular,INV-0025,Giza Computers,Credit sale of goods - Giza Computers,4000,Sales Revenue,0,14970
+J049,2025-02-23,Regular,INV-0025,Giza Computers,Credit sale of goods - Giza Computers,5000,Cost of Goods Sold,10317,0
+J049,2025-02-23,Regular,INV-0025,Giza Computers,Credit sale of goods - Giza Computers,1200,Inventory,0,10317
+J050,2025-02-23,Regular,INV-0026,Giza Computers,Cash sale of goods - Giza Computers,1000,Cash and Bank,20380,0
+J050,2025-02-23,Regular,INV-0026,Giza Computers,Cash sale of goods - Giza Computers,4000,Sales Revenue,0,20380
+J050,2025-02-23,Regular,INV-0026,Giza Computers,Cash sale of goods - Giza Computers,5000,Cost of Goods Sold,13230,0
+J050,2025-02-23,Regular,INV-0026,Giza Computers,Cash sale of goods - Giza Computers,1200,Inventory,0,13230
+J051,2025-02-23,Regular,INV-0011,Al Nour Electronics,Collection of INV-0011 from Al Nour Electronics,1000,Cash and Bank,26440,0
+J051,2025-02-23,Regular,INV-0011,Al Nour Electronics,Collection of INV-0011 from Al Nour Electronics,1100,Accounts Receivable,0,26440
+J052,2025-02-23,Regular,PO-003,Prime Accessories Ltd,Payment of PO-003 to Prime Accessories Ltd,2000,Accounts Payable,33400,0
+J052,2025-02-23,Regular,PO-003,Prime Accessories Ltd,Payment of PO-003 to Prime Accessories Ltd,1000,Cash and Bank,0,33400
+J053,2025-02-23,Regular,MISC-02,,Fuel and transport,6600,Office and Miscellaneous Expense,3350,0
+J053,2025-02-23,Regular,MISC-02,,Fuel and transport,1000,Cash and Bank,0,3350
+J054,2025-02-24,Regular,INV-0015,Horus Computers,Collection of INV-0015 from Horus Computers,1000,Cash and Bank,19710,0
+J054,2025-02-24,Regular,INV-0015,Horus Computers,Collection of INV-0015 from Horus Computers,1100,Accounts Receivable,0,19710
+J055,2025-02-25,Regular,UTIL-02,Utilities company,"Electricity, water and internet - February",6200,Utilities Expense,10350,0
+J055,2025-02-25,Regular,UTIL-02,Utilities company,"Electricity, water and internet - February",1000,Cash and Bank,0,10350
+J056,2025-02-27,Regular,INV-0027,Sphinx Computers,Credit sale of goods - Sphinx Computers,1100,Accounts Receivable,25960,0
+J056,2025-02-27,Regular,INV-0027,Sphinx Computers,Credit sale of goods - Sphinx Computers,4000,Sales Revenue,0,25960
+J056,2025-02-27,Regular,INV-0027,Sphinx Computers,Credit sale of goods - Sphinx Computers,5000,Cost of Goods Sold,18208,0
+J056,2025-02-27,Regular,INV-0027,Sphinx Computers,Credit sale of goods - Sphinx Computers,1200,Inventory,0,18208
+J057,2025-02-27,Regular,INV-0028,Sphinx Trading,Credit sale of goods - Sphinx Trading,1100,Accounts Receivable,9220,0
+J057,2025-02-27,Regular,INV-0028,Sphinx Trading,Credit sale of goods - Sphinx Trading,4000,Sales Revenue,0,9220
+J057,2025-02-27,Regular,INV-0028,Sphinx Trading,Credit sale of goods - Sphinx Trading,5000,Cost of Goods Sold,5540,0
+J057,2025-02-27,Regular,INV-0028,Sphinx Trading,Credit sale of goods - Sphinx Trading,1200,Inventory,0,5540
+J058,2025-02-27,Regular,INV-0008,Oasis Electronics,Collection of INV-0008 from Oasis Electronics,1000,Cash and Bank,11340,0
+J058,2025-02-27,Regular,INV-0008,Oasis Electronics,Collection of INV-0008 from Oasis Electronics,1100,Accounts Receivable,0,11340
+J059,2025-02-28,Adjusting,ADJ-DEP-02,,Monthly depreciation of equipment,6400,Depreciation Expense,2500,0
+J059,2025-02-28,Adjusting,ADJ-DEP-02,,Monthly depreciation of equipment,1510,Accumulated Depreciation - Equipment,0,2500
+J060,2025-02-28,Adjusting,ADJ-RENT-02,,Rent expense for the month (from prepaid rent),6100,Rent Expense,12000,0
+J060,2025-02-28,Adjusting,ADJ-RENT-02,,Rent expense for the month (from prepaid rent),1300,Prepaid Rent,0,12000
+J061,2025-02-28,Regular,INT-02,National Bank,Monthly loan interest paid,6500,Interest Expense,2000,0
+J061,2025-02-28,Regular,INT-02,National Bank,Monthly loan interest paid,1000,Cash and Bank,0,2000
+J062,2025-03-02,Regular,PO-007,Gulf Gadgets Wholesale,Inventory purchase on credit - Gulf Gadgets Wholesale,1200,Inventory,86500,0
+J062,2025-03-02,Regular,PO-007,Gulf Gadgets Wholesale,Inventory purchase on credit - Gulf Gadgets Wholesale,2000,Accounts Payable,0,86500
+J063,2025-03-02,Regular,INV-0029,Delta Computers,Credit sale of goods - Delta Computers,1100,Accounts Receivable,13330,0
+J063,2025-03-02,Regular,INV-0029,Delta Computers,Credit sale of goods - Delta Computers,4000,Sales Revenue,0,13330
+J063,2025-03-02,Regular,INV-0029,Delta Computers,Credit sale of goods - Delta Computers,5000,Cost of Goods Sold,8241,0
+J063,2025-03-02,Regular,INV-0029,Delta Computers,Credit sale of goods - Delta Computers,1200,Inventory,0,8241
+J064,2025-03-02,Regular,INV-0009,Giza Electronics,Collection of INV-0009 from Giza Electronics,1000,Cash and Bank,18160,0
+J064,2025-03-02,Regular,INV-0009,Giza Electronics,Collection of INV-0009 from Giza Electronics,1100,Accounts Receivable,0,18160
+J065,2025-03-02,Regular,PO-004,TechSource Distribution,Payment of PO-004 to TechSource Distribution,2000,Accounts Payable,69700,0
+J065,2025-03-02,Regular,PO-004,TechSource Distribution,Payment of PO-004 to TechSource Distribution,1000,Cash and Bank,0,69700
+J066,2025-03-02,Regular,SAL-02,,Salaries for February,6000,Salaries Expense,62000,0
+J066,2025-03-02,Regular,SAL-02,,Salaries for February,1000,Cash and Bank,0,62000
+J067,2025-03-04,Regular,INV-0030,Pyramid Electronics,Credit sale of goods - Pyramid Electronics,1100,Accounts Receivable,14380,0
+J067,2025-03-04,Regular,INV-0030,Pyramid Electronics,Credit sale of goods - Pyramid Electronics,4000,Sales Revenue,0,14380
+J067,2025-03-04,Regular,INV-0030,Pyramid Electronics,Credit sale of goods - Pyramid Electronics,5000,Cost of Goods Sold,9197,0
+J067,2025-03-04,Regular,INV-0030,Pyramid Electronics,Credit sale of goods - Pyramid Electronics,1200,Inventory,0,9197
+J068,2025-03-04,Regular,INV-0031,Horus Trading,Credit sale of goods - Horus Trading,1100,Accounts Receivable,7800,0
+J068,2025-03-04,Regular,INV-0031,Horus Trading,Credit sale of goods - Horus Trading,4000,Sales Revenue,0,7800
+J068,2025-03-04,Regular,INV-0031,Horus Trading,Credit sale of goods - Horus Trading,5000,Cost of Goods Sold,4957,0
+J068,2025-03-04,Regular,INV-0031,Horus Trading,Credit sale of goods - Horus Trading,1200,Inventory,0,4957
+J069,2025-03-04,Regular,INV-0005,Oasis Trading,Collection of INV-0005 from Oasis Trading,1000,Cash and Bank,23190,0
+J069,2025-03-04,Regular,INV-0005,Oasis Trading,Collection of INV-0005 from Oasis Trading,1100,Accounts Receivable,0,23190
+J070,2025-03-04,Regular,INV-0016,Giza Office Supplies,Collection of INV-0016 from Giza Office Supplies,1000,Cash and Bank,63410,0
+J070,2025-03-04,Regular,INV-0016,Giza Office Supplies,Collection of INV-0016 from Giza Office Supplies,1100,Accounts Receivable,0,63410
+J071,2025-03-05,Regular,INV-0032,Horus Computers,Credit sale of goods - Horus Computers,1100,Accounts Receivable,109860,0
+J071,2025-03-05,Regular,INV-0032,Horus Computers,Credit sale of goods - Horus Computers,4000,Sales Revenue,0,109860
+J071,2025-03-05,Regular,INV-0032,Horus Computers,Credit sale of goods - Horus Computers,5000,Cost of Goods Sold,73902,0
+J071,2025-03-05,Regular,INV-0032,Horus Computers,Credit sale of goods - Horus Computers,1200,Inventory,0,73902
+J072,2025-03-06,Regular,INV-0033,Giza Electronics,Credit sale of goods - Giza Electronics,1100,Accounts Receivable,21070,0
+J072,2025-03-06,Regular,INV-0033,Giza Electronics,Credit sale of goods - Giza Electronics,4000,Sales Revenue,0,21070
+J072,2025-03-06,Regular,INV-0033,Giza Electronics,Credit sale of goods - Giza Electronics,5000,Cost of Goods Sold,15797,0
+J072,2025-03-06,Regular,INV-0033,Giza Electronics,Credit sale of goods - Giza Electronics,1200,Inventory,0,15797
+J073,2025-03-09,Regular,INV-0014,Giza Office Supplies,Collection of INV-0014 from Giza Office Supplies,1000,Cash and Bank,41010,0
+J073,2025-03-09,Regular,INV-0014,Giza Office Supplies,Collection of INV-0014 from Giza Office Supplies,1100,Accounts Receivable,0,41010
+J074,2025-03-09,Regular,MKT-03,Advertising agency,Marketing and advertising - March,6300,Marketing Expense,19700,0
+J074,2025-03-09,Regular,MKT-03,Advertising agency,Marketing and advertising - March,1000,Cash and Bank,0,19700
+J075,2025-03-09,Regular,MISC-03,,Bank charges,6600,Office and Miscellaneous Expense,3300,0
+J075,2025-03-09,Regular,MISC-03,,Bank charges,1000,Cash and Bank,0,3300
+J076,2025-03-12,Regular,PO-008,Nile Imports,Inventory purchase on credit - Nile Imports,1200,Inventory,126200,0
+J076,2025-03-12,Regular,PO-008,Nile Imports,Inventory purchase on credit - Nile Imports,2000,Accounts Payable,0,126200
+J077,2025-03-12,Regular,INV-0034,Delta Systems,Credit sale of goods - Delta Systems,1100,Accounts Receivable,15560,0
+J077,2025-03-12,Regular,INV-0034,Delta Systems,Credit sale of goods - Delta Systems,4000,Sales Revenue,0,15560
+J077,2025-03-12,Regular,INV-0034,Delta Systems,Credit sale of goods - Delta Systems,5000,Cost of Goods Sold,11161,0
+J077,2025-03-12,Regular,INV-0034,Delta Systems,Credit sale of goods - Delta Systems,1200,Inventory,0,11161
+J078,2025-03-12,Regular,INV-0022,Giza Electronics,Collection of INV-0022 from Giza Electronics,1000,Cash and Bank,31020,0
+J078,2025-03-12,Regular,INV-0022,Giza Electronics,Collection of INV-0022 from Giza Electronics,1100,Accounts Receivable,0,31020
+J079,2025-03-16,Regular,RENT-2,,Shop rent paid in advance for the next 3 months,1300,Prepaid Rent,36000,0
+J079,2025-03-16,Regular,RENT-2,,Shop rent paid in advance for the next 3 months,1000,Cash and Bank,0,36000
+J080,2025-03-16,Regular,INV-0035,Nile Electronics,Credit sale of goods - Nile Electronics,1100,Accounts Receivable,25420,0
+J080,2025-03-16,Regular,INV-0035,Nile Electronics,Credit sale of goods - Nile Electronics,4000,Sales Revenue,0,25420
+J080,2025-03-16,Regular,INV-0035,Nile Electronics,Credit sale of goods - Nile Electronics,5000,Cost of Goods Sold,18244,0
+J080,2025-03-16,Regular,INV-0035,Nile Electronics,Credit sale of goods - Nile Electronics,1200,Inventory,0,18244
+J081,2025-03-19,Regular,PO-005,Eastern Components Co,Payment of PO-005 to Eastern Components Co,2000,Accounts Payable,100900,0
+J081,2025-03-19,Regular,PO-005,Eastern Components Co,Payment of PO-005 to Eastern Components Co,1000,Cash and Bank,0,100900
+J082,2025-03-20,Regular,INV-0030,Pyramid Electronics,Collection of INV-0030 from Pyramid Electronics,1000,Cash and Bank,14380,0
+J082,2025-03-20,Regular,INV-0030,Pyramid Electronics,Collection of INV-0030 from Pyramid Electronics,1100,Accounts Receivable,0,14380
+J083,2025-03-23,Regular,PO-009,Gulf Gadgets Wholesale,Inventory purchase on credit - Gulf Gadgets Wholesale,1200,Inventory,85200,0
+J083,2025-03-23,Regular,PO-009,Gulf Gadgets Wholesale,Inventory purchase on credit - Gulf Gadgets Wholesale,2000,Accounts Payable,0,85200
+J084,2025-03-23,Regular,INV-0036,Oasis Trading,Credit sale of goods - Oasis Trading,1100,Accounts Receivable,56440,0
+J084,2025-03-23,Regular,INV-0036,Oasis Trading,Credit sale of goods - Oasis Trading,4000,Sales Revenue,0,56440
+J084,2025-03-23,Regular,INV-0036,Oasis Trading,Credit sale of goods - Oasis Trading,5000,Cost of Goods Sold,41782,0
+J084,2025-03-23,Regular,INV-0036,Oasis Trading,Credit sale of goods - Oasis Trading,1200,Inventory,0,41782
+J085,2025-03-23,Regular,INV-0025,Giza Computers,Collection of INV-0025 from Giza Computers,1000,Cash and Bank,14970,0
+J085,2025-03-23,Regular,INV-0025,Giza Computers,Collection of INV-0025 from Giza Computers,1100,Accounts Receivable,0,14970
+J086,2025-03-24,Regular,INV-0037,Horus Computers,Cash sale of goods - Horus Computers,1000,Cash and Bank,8950,0
+J086,2025-03-24,Regular,INV-0037,Horus Computers,Cash sale of goods - Horus Computers,4000,Sales Revenue,0,8950
+J086,2025-03-24,Regular,INV-0037,Horus Computers,Cash sale of goods - Horus Computers,5000,Cost of Goods Sold,5395,0
+J086,2025-03-24,Regular,INV-0037,Horus Computers,Cash sale of goods - Horus Computers,1200,Inventory,0,5395
+J087,2025-03-24,Regular,PO-006,TechSource Distribution,Payment of PO-006 to TechSource Distribution,2000,Accounts Payable,78400,0
+J087,2025-03-24,Regular,PO-006,TechSource Distribution,Payment of PO-006 to TechSource Distribution,1000,Cash and Bank,0,78400
+J088,2025-03-25,Regular,INV-0038,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,1100,Accounts Receivable,21660,0
+J088,2025-03-25,Regular,INV-0038,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,4000,Sales Revenue,0,21660
+J088,2025-03-25,Regular,INV-0038,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,5000,Cost of Goods Sold,13024,0
+J088,2025-03-25,Regular,INV-0038,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,1200,Inventory,0,13024
+J089,2025-03-25,Regular,UTIL-03,Utilities company,"Electricity, water and internet - March",6200,Utilities Expense,9050,0
+J089,2025-03-25,Regular,UTIL-03,Utilities company,"Electricity, water and internet - March",1000,Cash and Bank,0,9050
+J090,2025-03-26,Regular,INV-0039,Oasis Solutions,Credit sale of goods - Oasis Solutions,1100,Accounts Receivable,45790,0
+J090,2025-03-26,Regular,INV-0039,Oasis Solutions,Credit sale of goods - Oasis Solutions,4000,Sales Revenue,0,45790
+J090,2025-03-26,Regular,INV-0039,Oasis Solutions,Credit sale of goods - Oasis Solutions,5000,Cost of Goods Sold,28044,0
+J090,2025-03-26,Regular,INV-0039,Oasis Solutions,Credit sale of goods - Oasis Solutions,1200,Inventory,0,28044
+J091,2025-03-26,Regular,INV-0040,Al Nour Electronics,Cash sale of goods - Al Nour Electronics,1000,Cash and Bank,32050,0
+J091,2025-03-26,Regular,INV-0040,Al Nour Electronics,Cash sale of goods - Al Nour Electronics,4000,Sales Revenue,0,32050
+J091,2025-03-26,Regular,INV-0040,Al Nour Electronics,Cash sale of goods - Al Nour Electronics,5000,Cost of Goods Sold,23486,0
+J091,2025-03-26,Regular,INV-0040,Al Nour Electronics,Cash sale of goods - Al Nour Electronics,1200,Inventory,0,23486
+J092,2025-03-26,Regular,INV-0041,Giza Office Supplies,Credit sale of goods - Giza Office Supplies,1100,Accounts Receivable,28070,0
+J092,2025-03-26,Regular,INV-0041,Giza Office Supplies,Credit sale of goods - Giza Office Supplies,4000,Sales Revenue,0,28070
+J092,2025-03-26,Regular,INV-0041,Giza Office Supplies,Credit sale of goods - Giza Office Supplies,5000,Cost of Goods Sold,19205,0
+J092,2025-03-26,Regular,INV-0041,Giza Office Supplies,Credit sale of goods - Giza Office Supplies,1200,Inventory,0,19205
+J093,2025-03-26,Regular,INV-0024,Sphinx Trading,Collection of INV-0024 from Sphinx Trading,1000,Cash and Bank,6340,0
+J093,2025-03-26,Regular,INV-0024,Sphinx Trading,Collection of INV-0024 from Sphinx Trading,1100,Accounts Receivable,0,6340
+J094,2025-03-26,Regular,INV-0029,Delta Computers,Collection of INV-0029 from Delta Computers,1000,Cash and Bank,13330,0
+J094,2025-03-26,Regular,INV-0029,Delta Computers,Collection of INV-0029 from Delta Computers,1100,Accounts Receivable,0,13330
+J095,2025-03-30,Regular,INV-0027,Sphinx Computers,Collection of INV-0027 from Sphinx Computers,1000,Cash and Bank,25960,0
+J095,2025-03-30,Regular,INV-0027,Sphinx Computers,Collection of INV-0027 from Sphinx Computers,1100,Accounts Receivable,0,25960
+J096,2025-03-30,Regular,SAL-03,,Salaries for March,6000,Salaries Expense,62000,0
+J096,2025-03-30,Regular,SAL-03,,Salaries for March,1000,Cash and Bank,0,62000
+J097,2025-03-31,Regular,INV-0042,Sphinx Computers,Cash sale of goods - Sphinx Computers,1000,Cash and Bank,22180,0
+J097,2025-03-31,Regular,INV-0042,Sphinx Computers,Cash sale of goods - Sphinx Computers,4000,Sales Revenue,0,22180
+J097,2025-03-31,Regular,INV-0042,Sphinx Computers,Cash sale of goods - Sphinx Computers,5000,Cost of Goods Sold,15714,0
+J097,2025-03-31,Regular,INV-0042,Sphinx Computers,Cash sale of goods - Sphinx Computers,1200,Inventory,0,15714
+J098,2025-03-31,Adjusting,ADJ-DEP-03,,Monthly depreciation of equipment,6400,Depreciation Expense,2500,0
+J098,2025-03-31,Adjusting,ADJ-DEP-03,,Monthly depreciation of equipment,1510,Accumulated Depreciation - Equipment,0,2500
+J099,2025-03-31,Adjusting,ADJ-RENT-03,,Rent expense for the month (from prepaid rent),6100,Rent Expense,12000,0
+J099,2025-03-31,Adjusting,ADJ-RENT-03,,Rent expense for the month (from prepaid rent),1300,Prepaid Rent,0,12000
+J100,2025-03-31,Regular,INT-03,National Bank,Monthly loan interest paid,6500,Interest Expense,2000,0
+J100,2025-03-31,Regular,INT-03,National Bank,Monthly loan interest paid,1000,Cash and Bank,0,2000
+J101,2025-04-01,Regular,INV-0023,Alex Systems,Collection of INV-0023 from Alex Systems,1000,Cash and Bank,5640,0
+J101,2025-04-01,Regular,INV-0023,Alex Systems,Collection of INV-0023 from Alex Systems,1100,Accounts Receivable,0,5640
+J102,2025-04-02,Regular,PO-010,Nile Imports,Inventory purchase on credit - Nile Imports,1200,Inventory,91700,0
+J102,2025-04-02,Regular,PO-010,Nile Imports,Inventory purchase on credit - Nile Imports,2000,Accounts Payable,0,91700
+J103,2025-04-02,Regular,INV-0043,Pyramid Electronics,Credit sale of services - Pyramid Electronics,1100,Accounts Receivable,5270,0
+J103,2025-04-02,Regular,INV-0043,Pyramid Electronics,Credit sale of services - Pyramid Electronics,4100,Service Revenue,0,5270
+J104,2025-04-03,Regular,PO-007,Gulf Gadgets Wholesale,Payment of PO-007 to Gulf Gadgets Wholesale,2000,Accounts Payable,86500,0
+J104,2025-04-03,Regular,PO-007,Gulf Gadgets Wholesale,Payment of PO-007 to Gulf Gadgets Wholesale,1000,Cash and Bank,0,86500
+J105,2025-04-06,Regular,INV-0044,Delta Systems,Credit sale of services - Delta Systems,1100,Accounts Receivable,6390,0
+J105,2025-04-06,Regular,INV-0044,Delta Systems,Credit sale of services - Delta Systems,4100,Service Revenue,0,6390
+J106,2025-04-06,Regular,INV-0045,Nile Trading,Credit sale of services - Nile Trading,1100,Accounts Receivable,4260,0
+J106,2025-04-06,Regular,INV-0045,Nile Trading,Credit sale of services - Nile Trading,4100,Service Revenue,0,4260
+J107,2025-04-06,Regular,INV-0041,Giza Office Supplies,Collection of INV-0041 from Giza Office Supplies,1000,Cash and Bank,28070,0
+J107,2025-04-06,Regular,INV-0041,Giza Office Supplies,Collection of INV-0041 from Giza Office Supplies,1100,Accounts Receivable,0,28070
+J108,2025-04-07,Regular,INV-0046,Pyramid Electronics,Cash sale of goods - Pyramid Electronics,1000,Cash and Bank,15600,0
+J108,2025-04-07,Regular,INV-0046,Pyramid Electronics,Cash sale of goods - Pyramid Electronics,4000,Sales Revenue,0,15600
+J108,2025-04-07,Regular,INV-0046,Pyramid Electronics,Cash sale of goods - Pyramid Electronics,5000,Cost of Goods Sold,11854,0
+J108,2025-04-07,Regular,INV-0046,Pyramid Electronics,Cash sale of goods - Pyramid Electronics,1200,Inventory,0,11854
+J109,2025-04-07,Regular,INV-0047,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,1100,Accounts Receivable,74000,0
+J109,2025-04-07,Regular,INV-0047,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,4000,Sales Revenue,0,74000
+J109,2025-04-07,Regular,INV-0047,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,5000,Cost of Goods Sold,56133,0
+J109,2025-04-07,Regular,INV-0047,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,1200,Inventory,0,56133
+J110,2025-04-07,Regular,INV-0048,Oasis Solutions,Credit sale of goods - Oasis Solutions,1100,Accounts Receivable,79470,0
+J110,2025-04-07,Regular,INV-0048,Oasis Solutions,Credit sale of goods - Oasis Solutions,4000,Sales Revenue,0,79470
+J110,2025-04-07,Regular,INV-0048,Oasis Solutions,Credit sale of goods - Oasis Solutions,5000,Cost of Goods Sold,58194,0
+J110,2025-04-07,Regular,INV-0048,Oasis Solutions,Credit sale of goods - Oasis Solutions,1200,Inventory,0,58194
+J111,2025-04-07,Regular,INV-0031,Horus Trading,Collection of INV-0031 from Horus Trading,1000,Cash and Bank,7800,0
+J111,2025-04-07,Regular,INV-0031,Horus Trading,Collection of INV-0031 from Horus Trading,1100,Accounts Receivable,0,7800
+J112,2025-04-07,Regular,INV-0034,Delta Systems,Collection of INV-0034 from Delta Systems,1000,Cash and Bank,15560,0
+J112,2025-04-07,Regular,INV-0034,Delta Systems,Collection of INV-0034 from Delta Systems,1100,Accounts Receivable,0,15560
+J113,2025-04-13,Regular,PO-011,Nile Imports,Inventory purchase on credit - Nile Imports,1200,Inventory,138300,0
+J113,2025-04-13,Regular,PO-011,Nile Imports,Inventory purchase on credit - Nile Imports,2000,Accounts Payable,0,138300
+J114,2025-04-13,Regular,MKT-04,Advertising agency,Marketing and advertising - April,6300,Marketing Expense,20200,0
+J114,2025-04-13,Regular,MKT-04,Advertising agency,Marketing and advertising - April,1000,Cash and Bank,0,20200
+J115,2025-04-13,Regular,MISC-04,,Cleaning and maintenance,6600,Office and Miscellaneous Expense,2370,0
+J115,2025-04-13,Regular,MISC-04,,Cleaning and maintenance,1000,Cash and Bank,0,2370
+J116,2025-04-14,Regular,INV-0035,Nile Electronics,Collection of INV-0035 from Nile Electronics,1000,Cash and Bank,25420,0
+J116,2025-04-14,Regular,INV-0035,Nile Electronics,Collection of INV-0035 from Nile Electronics,1100,Accounts Receivable,0,25420
+J117,2025-04-16,Regular,INV-0049,Nile Systems,Credit sale of goods - Nile Systems,1100,Accounts Receivable,15690,0
+J117,2025-04-16,Regular,INV-0049,Nile Systems,Credit sale of goods - Nile Systems,4000,Sales Revenue,0,15690
+J117,2025-04-16,Regular,INV-0049,Nile Systems,Credit sale of goods - Nile Systems,5000,Cost of Goods Sold,9695,0
+J117,2025-04-16,Regular,INV-0049,Nile Systems,Credit sale of goods - Nile Systems,1200,Inventory,0,9695
+J118,2025-04-16,Regular,INV-0036,Oasis Trading,Collection of INV-0036 from Oasis Trading,1000,Cash and Bank,56440,0
+J118,2025-04-16,Regular,INV-0036,Oasis Trading,Collection of INV-0036 from Oasis Trading,1100,Accounts Receivable,0,56440
+J119,2025-04-16,Regular,PO-008,Nile Imports,Payment of PO-008 to Nile Imports,2000,Accounts Payable,126200,0
+J119,2025-04-16,Regular,PO-008,Nile Imports,Payment of PO-008 to Nile Imports,1000,Cash and Bank,0,126200
+J120,2025-04-17,Regular,INV-0050,Delta Computers,Credit sale of goods - Delta Computers,1100,Accounts Receivable,56130,0
+J120,2025-04-17,Regular,INV-0050,Delta Computers,Credit sale of goods - Delta Computers,4000,Sales Revenue,0,56130
+J120,2025-04-17,Regular,INV-0050,Delta Computers,Credit sale of goods - Delta Computers,5000,Cost of Goods Sold,36278,0
+J120,2025-04-17,Regular,INV-0050,Delta Computers,Credit sale of goods - Delta Computers,1200,Inventory,0,36278
+J121,2025-04-20,Regular,INV-0051,Sphinx Computers,Credit sale of goods - Sphinx Computers,1100,Accounts Receivable,18060,0
+J121,2025-04-20,Regular,INV-0051,Sphinx Computers,Credit sale of goods - Sphinx Computers,4000,Sales Revenue,0,18060
+J121,2025-04-20,Regular,INV-0051,Sphinx Computers,Credit sale of goods - Sphinx Computers,5000,Cost of Goods Sold,13330,0
+J121,2025-04-20,Regular,INV-0051,Sphinx Computers,Credit sale of goods - Sphinx Computers,1200,Inventory,0,13330
+J122,2025-04-20,Regular,INV-0052,Delta Computers,Credit sale of goods - Delta Computers,1100,Accounts Receivable,43130,0
+J122,2025-04-20,Regular,INV-0052,Delta Computers,Credit sale of goods - Delta Computers,4000,Sales Revenue,0,43130
+J122,2025-04-20,Regular,INV-0052,Delta Computers,Credit sale of goods - Delta Computers,5000,Cost of Goods Sold,25958,0
+J122,2025-04-20,Regular,INV-0052,Delta Computers,Credit sale of goods - Delta Computers,1200,Inventory,0,25958
+J123,2025-04-20,Regular,INV-0033,Giza Electronics,Collection of INV-0033 from Giza Electronics,1000,Cash and Bank,21070,0
+J123,2025-04-20,Regular,INV-0033,Giza Electronics,Collection of INV-0033 from Giza Electronics,1100,Accounts Receivable,0,21070
+J124,2025-04-22,Regular,PO-012,Nile Imports,Inventory purchase on credit - Nile Imports,1200,Inventory,155400,0
+J124,2025-04-22,Regular,PO-012,Nile Imports,Inventory purchase on credit - Nile Imports,2000,Accounts Payable,0,155400
+J125,2025-04-23,Regular,INV-0053,Oasis Solutions,Credit sale of goods - Oasis Solutions,1100,Accounts Receivable,19840,0
+J125,2025-04-23,Regular,INV-0053,Oasis Solutions,Credit sale of goods - Oasis Solutions,4000,Sales Revenue,0,19840
+J125,2025-04-23,Regular,INV-0053,Oasis Solutions,Credit sale of goods - Oasis Solutions,5000,Cost of Goods Sold,11984,0
+J125,2025-04-23,Regular,INV-0053,Oasis Solutions,Credit sale of goods - Oasis Solutions,1200,Inventory,0,11984
+J126,2025-04-23,Regular,INV-0038,Sphinx Office Supplies,Collection of INV-0038 from Sphinx Office Supplies,1000,Cash and Bank,21660,0
+J126,2025-04-23,Regular,INV-0038,Sphinx Office Supplies,Collection of INV-0038 from Sphinx Office Supplies,1100,Accounts Receivable,0,21660
+J127,2025-04-24,Regular,INV-0050,Delta Computers,Collection of INV-0050 from Delta Computers,1000,Cash and Bank,56130,0
+J127,2025-04-24,Regular,INV-0050,Delta Computers,Collection of INV-0050 from Delta Computers,1100,Accounts Receivable,0,56130
+J128,2025-04-27,Regular,INV-0054,Pyramid Solutions,Credit sale of services - Pyramid Solutions,1100,Accounts Receivable,2050,0
+J128,2025-04-27,Regular,INV-0054,Pyramid Solutions,Credit sale of services - Pyramid Solutions,4100,Service Revenue,0,2050
+J129,2025-04-27,Regular,INV-0055,Pyramid Office Supplies,Credit sale of goods - Pyramid Office Supplies,1100,Accounts Receivable,27180,0
+J129,2025-04-27,Regular,INV-0055,Pyramid Office Supplies,Credit sale of goods - Pyramid Office Supplies,4000,Sales Revenue,0,27180
+J129,2025-04-27,Regular,INV-0055,Pyramid Office Supplies,Credit sale of goods - Pyramid Office Supplies,5000,Cost of Goods Sold,20395,0
+J129,2025-04-27,Regular,INV-0055,Pyramid Office Supplies,Credit sale of goods - Pyramid Office Supplies,1200,Inventory,0,20395
+J130,2025-04-27,Regular,INV-0028,Sphinx Trading,Collection of INV-0028 from Sphinx Trading,1000,Cash and Bank,9220,0
+J130,2025-04-27,Regular,INV-0028,Sphinx Trading,Collection of INV-0028 from Sphinx Trading,1100,Accounts Receivable,0,9220
+J131,2025-04-27,Regular,INV-0045,Nile Trading,Collection of INV-0045 from Nile Trading,1000,Cash and Bank,4260,0
+J131,2025-04-27,Regular,INV-0045,Nile Trading,Collection of INV-0045 from Nile Trading,1100,Accounts Receivable,0,4260
+J132,2025-04-27,Regular,PO-009,Gulf Gadgets Wholesale,Payment of PO-009 to Gulf Gadgets Wholesale,2000,Accounts Payable,85200,0
+J132,2025-04-27,Regular,PO-009,Gulf Gadgets Wholesale,Payment of PO-009 to Gulf Gadgets Wholesale,1000,Cash and Bank,0,85200
+J133,2025-04-27,Regular,UTIL-04,Utilities company,"Electricity, water and internet - April",6200,Utilities Expense,10050,0
+J133,2025-04-27,Regular,UTIL-04,Utilities company,"Electricity, water and internet - April",1000,Cash and Bank,0,10050
+J134,2025-04-28,Regular,INV-0056,Delta Computers,Credit sale of services - Delta Computers,1100,Accounts Receivable,3040,0
+J134,2025-04-28,Regular,INV-0056,Delta Computers,Credit sale of services - Delta Computers,4100,Service Revenue,0,3040
+J135,2025-04-28,Regular,INV-0057,Al Nour Computers,Credit sale of goods - Al Nour Computers,1100,Accounts Receivable,19790,0
+J135,2025-04-28,Regular,INV-0057,Al Nour Computers,Credit sale of goods - Al Nour Computers,4000,Sales Revenue,0,19790
+J135,2025-04-28,Regular,INV-0057,Al Nour Computers,Credit sale of goods - Al Nour Computers,5000,Cost of Goods Sold,12851,0
+J135,2025-04-28,Regular,INV-0057,Al Nour Computers,Credit sale of goods - Al Nour Computers,1200,Inventory,0,12851
+J136,2025-04-28,Regular,INV-0032,Horus Computers,Collection of INV-0032 from Horus Computers,1000,Cash and Bank,109860,0
+J136,2025-04-28,Regular,INV-0032,Horus Computers,Collection of INV-0032 from Horus Computers,1100,Accounts Receivable,0,109860
+J137,2025-04-28,Regular,SAL-04,,Salaries for April,6000,Salaries Expense,62000,0
+J137,2025-04-28,Regular,SAL-04,,Salaries for April,1000,Cash and Bank,0,62000
+J138,2025-04-30,Regular,INV-0058,Horus Computers,Credit sale of goods - Horus Computers,1100,Accounts Receivable,16740,0
+J138,2025-04-30,Regular,INV-0058,Horus Computers,Credit sale of goods - Horus Computers,4000,Sales Revenue,0,16740
+J138,2025-04-30,Regular,INV-0058,Horus Computers,Credit sale of goods - Horus Computers,5000,Cost of Goods Sold,12148,0
+J138,2025-04-30,Regular,INV-0058,Horus Computers,Credit sale of goods - Horus Computers,1200,Inventory,0,12148
+J139,2025-04-30,Regular,INV-0059,Pyramid Electronics,Credit sale of goods - Pyramid Electronics,1100,Accounts Receivable,10920,0
+J139,2025-04-30,Regular,INV-0059,Pyramid Electronics,Credit sale of goods - Pyramid Electronics,4000,Sales Revenue,0,10920
+J139,2025-04-30,Regular,INV-0059,Pyramid Electronics,Credit sale of goods - Pyramid Electronics,5000,Cost of Goods Sold,7389,0
+J139,2025-04-30,Regular,INV-0059,Pyramid Electronics,Credit sale of goods - Pyramid Electronics,1200,Inventory,0,7389
+J140,2025-04-30,Adjusting,ADJ-DEP-04,,Monthly depreciation of equipment,6400,Depreciation Expense,2500,0
+J140,2025-04-30,Adjusting,ADJ-DEP-04,,Monthly depreciation of equipment,1510,Accumulated Depreciation - Equipment,0,2500
+J141,2025-04-30,Adjusting,ADJ-RENT-04,,Rent expense for the month (from prepaid rent),6100,Rent Expense,12000,0
+J141,2025-04-30,Adjusting,ADJ-RENT-04,,Rent expense for the month (from prepaid rent),1300,Prepaid Rent,0,12000
+J142,2025-04-30,Regular,INT-04,National Bank,Monthly loan interest paid,6500,Interest Expense,2000,0
+J142,2025-04-30,Regular,INT-04,National Bank,Monthly loan interest paid,1000,Cash and Bank,0,2000
+J143,2025-05-01,Regular,INV-0060,Sphinx Trading,Cash sale of goods - Sphinx Trading,1000,Cash and Bank,40270,0
+J143,2025-05-01,Regular,INV-0060,Sphinx Trading,Cash sale of goods - Sphinx Trading,4000,Sales Revenue,0,40270
+J143,2025-05-01,Regular,INV-0060,Sphinx Trading,Cash sale of goods - Sphinx Trading,5000,Cost of Goods Sold,26892,0
+J143,2025-05-01,Regular,INV-0060,Sphinx Trading,Cash sale of goods - Sphinx Trading,1200,Inventory,0,26892
+J144,2025-05-04,Regular,PO-013,Gulf Gadgets Wholesale,Inventory purchase on credit - Gulf Gadgets Wholesale,1200,Inventory,97400,0
+J144,2025-05-04,Regular,PO-013,Gulf Gadgets Wholesale,Inventory purchase on credit - Gulf Gadgets Wholesale,2000,Accounts Payable,0,97400
+J145,2025-05-04,Regular,INV-0061,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,1100,Accounts Receivable,87970,0
+J145,2025-05-04,Regular,INV-0061,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,4000,Sales Revenue,0,87970
+J145,2025-05-04,Regular,INV-0061,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,5000,Cost of Goods Sold,55771,0
+J145,2025-05-04,Regular,INV-0061,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,1200,Inventory,0,55771
+J146,2025-05-04,Regular,PO-010,Nile Imports,Payment of PO-010 to Nile Imports,2000,Accounts Payable,91700,0
+J146,2025-05-04,Regular,PO-010,Nile Imports,Payment of PO-010 to Nile Imports,1000,Cash and Bank,0,91700
+J147,2025-05-05,Regular,INV-0039,Oasis Solutions,Collection of INV-0039 from Oasis Solutions,1000,Cash and Bank,45790,0
+J147,2025-05-05,Regular,INV-0039,Oasis Solutions,Collection of INV-0039 from Oasis Solutions,1100,Accounts Receivable,0,45790
+J148,2025-05-06,Regular,INV-0043,Pyramid Electronics,Collection of INV-0043 from Pyramid Electronics,1000,Cash and Bank,5270,0
+J148,2025-05-06,Regular,INV-0043,Pyramid Electronics,Collection of INV-0043 from Pyramid Electronics,1100,Accounts Receivable,0,5270
+J149,2025-05-07,Regular,INV-0048,Oasis Solutions,Collection of INV-0048 from Oasis Solutions,1000,Cash and Bank,79470,0
+J149,2025-05-07,Regular,INV-0048,Oasis Solutions,Collection of INV-0048 from Oasis Solutions,1100,Accounts Receivable,0,79470
+J150,2025-05-08,Regular,INV-0062,Al Nour Computers,Credit sale of goods - Al Nour Computers,1100,Accounts Receivable,54520,0
+J150,2025-05-08,Regular,INV-0062,Al Nour Computers,Credit sale of goods - Al Nour Computers,4000,Sales Revenue,0,54520
+J150,2025-05-08,Regular,INV-0062,Al Nour Computers,Credit sale of goods - Al Nour Computers,5000,Cost of Goods Sold,39423,0
+J150,2025-05-08,Regular,INV-0062,Al Nour Computers,Credit sale of goods - Al Nour Computers,1200,Inventory,0,39423
+J151,2025-05-08,Regular,INV-0063,Nile Electronics,Credit sale of goods - Nile Electronics,1100,Accounts Receivable,13150,0
+J151,2025-05-08,Regular,INV-0063,Nile Electronics,Credit sale of goods - Nile Electronics,4000,Sales Revenue,0,13150
+J151,2025-05-08,Regular,INV-0063,Nile Electronics,Credit sale of goods - Nile Electronics,5000,Cost of Goods Sold,9073,0
+J151,2025-05-08,Regular,INV-0063,Nile Electronics,Credit sale of goods - Nile Electronics,1200,Inventory,0,9073
+J152,2025-05-11,Regular,INV-0061,Sphinx Office Supplies,Collection of INV-0061 from Sphinx Office Supplies,1000,Cash and Bank,87970,0
+J152,2025-05-11,Regular,INV-0061,Sphinx Office Supplies,Collection of INV-0061 from Sphinx Office Supplies,1100,Accounts Receivable,0,87970
+J153,2025-05-11,Regular,MKT-05,Advertising agency,Marketing and advertising - May,6300,Marketing Expense,15900,0
+J153,2025-05-11,Regular,MKT-05,Advertising agency,Marketing and advertising - May,1000,Cash and Bank,0,15900
+J154,2025-05-12,Regular,PO-014,Global Electronics Supply,Inventory purchase on credit - Global Electronics Supply,1200,Inventory,42100,0
+J154,2025-05-12,Regular,PO-014,Global Electronics Supply,Inventory purchase on credit - Global Electronics Supply,2000,Accounts Payable,0,42100
+J155,2025-05-12,Regular,INV-0064,Oasis Solutions,Credit sale of services - Oasis Solutions,1100,Accounts Receivable,6300,0
+J155,2025-05-12,Regular,INV-0064,Oasis Solutions,Credit sale of services - Oasis Solutions,4100,Service Revenue,0,6300
+J156,2025-05-12,Regular,PO-011,Nile Imports,Payment of PO-011 to Nile Imports,2000,Accounts Payable,138300,0
+J156,2025-05-12,Regular,PO-011,Nile Imports,Payment of PO-011 to Nile Imports,1000,Cash and Bank,0,138300
+J157,2025-05-13,Regular,INV-0065,Pyramid Office Supplies,Credit sale of goods - Pyramid Office Supplies,1100,Accounts Receivable,50350,0
+J157,2025-05-13,Regular,INV-0065,Pyramid Office Supplies,Credit sale of goods - Pyramid Office Supplies,4000,Sales Revenue,0,50350
+J157,2025-05-13,Regular,INV-0065,Pyramid Office Supplies,Credit sale of goods - Pyramid Office Supplies,5000,Cost of Goods Sold,34024,0
+J157,2025-05-13,Regular,INV-0065,Pyramid Office Supplies,Credit sale of goods - Pyramid Office Supplies,1200,Inventory,0,34024
+J158,2025-05-15,Regular,INV-0066,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,1100,Accounts Receivable,32880,0
+J158,2025-05-15,Regular,INV-0066,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,4000,Sales Revenue,0,32880
+J158,2025-05-15,Regular,INV-0066,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,5000,Cost of Goods Sold,22471,0
+J158,2025-05-15,Regular,INV-0066,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,1200,Inventory,0,22471
+J159,2025-05-15,Regular,INV-0067,Sphinx Trading,Credit sale of goods - Sphinx Trading,1100,Accounts Receivable,25000,0
+J159,2025-05-15,Regular,INV-0067,Sphinx Trading,Credit sale of goods - Sphinx Trading,4000,Sales Revenue,0,25000
+J159,2025-05-15,Regular,INV-0067,Sphinx Trading,Credit sale of goods - Sphinx Trading,5000,Cost of Goods Sold,15767,0
+J159,2025-05-15,Regular,INV-0067,Sphinx Trading,Credit sale of goods - Sphinx Trading,1200,Inventory,0,15767
+J160,2025-05-15,Regular,INV-0058,Horus Computers,Collection of INV-0058 from Horus Computers,1000,Cash and Bank,16740,0
+J160,2025-05-15,Regular,INV-0058,Horus Computers,Collection of INV-0058 from Horus Computers,1100,Accounts Receivable,0,16740
+J161,2025-05-18,Regular,INV-0068,Pyramid Electronics,Credit sale of goods - Pyramid Electronics,1100,Accounts Receivable,66300,0
+J161,2025-05-18,Regular,INV-0068,Pyramid Electronics,Credit sale of goods - Pyramid Electronics,4000,Sales Revenue,0,66300
+J161,2025-05-18,Regular,INV-0068,Pyramid Electronics,Credit sale of goods - Pyramid Electronics,5000,Cost of Goods Sold,49362,0
+J161,2025-05-18,Regular,INV-0068,Pyramid Electronics,Credit sale of goods - Pyramid Electronics,1200,Inventory,0,49362
+J162,2025-05-19,Regular,INV-0069,Oasis Electronics,Credit sale of goods - Oasis Electronics,1100,Accounts Receivable,51770,0
+J162,2025-05-19,Regular,INV-0069,Oasis Electronics,Credit sale of goods - Oasis Electronics,4000,Sales Revenue,0,51770
+J162,2025-05-19,Regular,INV-0069,Oasis Electronics,Credit sale of goods - Oasis Electronics,5000,Cost of Goods Sold,36315,0
+J162,2025-05-19,Regular,INV-0069,Oasis Electronics,Credit sale of goods - Oasis Electronics,1200,Inventory,0,36315
+J163,2025-05-19,Regular,INV-0044,Delta Systems,Collection of INV-0044 from Delta Systems,1000,Cash and Bank,6390,0
+J163,2025-05-19,Regular,INV-0044,Delta Systems,Collection of INV-0044 from Delta Systems,1100,Accounts Receivable,0,6390
+J164,2025-05-19,Regular,INV-0052,Delta Computers,Collection of INV-0052 from Delta Computers,1000,Cash and Bank,43130,0
+J164,2025-05-19,Regular,INV-0052,Delta Computers,Collection of INV-0052 from Delta Computers,1100,Accounts Receivable,0,43130
+J165,2025-05-21,Regular,INV-0070,Pyramid Electronics,Credit sale of goods - Pyramid Electronics,1100,Accounts Receivable,23110,0
+J165,2025-05-21,Regular,INV-0070,Pyramid Electronics,Credit sale of goods - Pyramid Electronics,4000,Sales Revenue,0,23110
+J165,2025-05-21,Regular,INV-0070,Pyramid Electronics,Credit sale of goods - Pyramid Electronics,5000,Cost of Goods Sold,14048,0
+J165,2025-05-21,Regular,INV-0070,Pyramid Electronics,Credit sale of goods - Pyramid Electronics,1200,Inventory,0,14048
+J166,2025-05-21,Regular,INV-0071,Al Nour Electronics,Cash sale of goods - Al Nour Electronics,1000,Cash and Bank,24460,0
+J166,2025-05-21,Regular,INV-0071,Al Nour Electronics,Cash sale of goods - Al Nour Electronics,4000,Sales Revenue,0,24460
+J166,2025-05-21,Regular,INV-0071,Al Nour Electronics,Cash sale of goods - Al Nour Electronics,5000,Cost of Goods Sold,17421,0
+J166,2025-05-21,Regular,INV-0071,Al Nour Electronics,Cash sale of goods - Al Nour Electronics,1200,Inventory,0,17421
+J167,2025-05-22,Regular,PO-015,Global Electronics Supply,Inventory purchase on credit - Global Electronics Supply,1200,Inventory,17600,0
+J167,2025-05-22,Regular,PO-015,Global Electronics Supply,Inventory purchase on credit - Global Electronics Supply,2000,Accounts Payable,0,17600
+J168,2025-05-25,Regular,INV-0072,Oasis Trading,Credit sale of goods - Oasis Trading,1100,Accounts Receivable,9810,0
+J168,2025-05-25,Regular,INV-0072,Oasis Trading,Credit sale of goods - Oasis Trading,4000,Sales Revenue,0,9810
+J168,2025-05-25,Regular,INV-0072,Oasis Trading,Credit sale of goods - Oasis Trading,5000,Cost of Goods Sold,6521,0
+J168,2025-05-25,Regular,INV-0072,Oasis Trading,Credit sale of goods - Oasis Trading,1200,Inventory,0,6521
+J169,2025-05-25,Regular,INV-0047,Sphinx Office Supplies,Collection of INV-0047 from Sphinx Office Supplies,1000,Cash and Bank,74000,0
+J169,2025-05-25,Regular,INV-0047,Sphinx Office Supplies,Collection of INV-0047 from Sphinx Office Supplies,1100,Accounts Receivable,0,74000
+J170,2025-05-25,Regular,INV-0051,Sphinx Computers,Collection of INV-0051 from Sphinx Computers,1000,Cash and Bank,18060,0
+J170,2025-05-25,Regular,INV-0051,Sphinx Computers,Collection of INV-0051 from Sphinx Computers,1100,Accounts Receivable,0,18060
+J171,2025-05-25,Regular,UTIL-05,Utilities company,"Electricity, water and internet - May",6200,Utilities Expense,9930,0
+J171,2025-05-25,Regular,UTIL-05,Utilities company,"Electricity, water and internet - May",1000,Cash and Bank,0,9930
+J172,2025-05-25,Regular,MISC-05,,Fuel and transport,6600,Office and Miscellaneous Expense,2690,0
+J172,2025-05-25,Regular,MISC-05,,Fuel and transport,1000,Cash and Bank,0,2690
+J173,2025-05-26,Regular,INV-0073,Giza Electronics,Cash sale of goods - Giza Electronics,1000,Cash and Bank,13070,0
+J173,2025-05-26,Regular,INV-0073,Giza Electronics,Cash sale of goods - Giza Electronics,4000,Sales Revenue,0,13070
+J173,2025-05-26,Regular,INV-0073,Giza Electronics,Cash sale of goods - Giza Electronics,5000,Cost of Goods Sold,9247,0
+J173,2025-05-26,Regular,INV-0073,Giza Electronics,Cash sale of goods - Giza Electronics,1200,Inventory,0,9247
+J174,2025-05-26,Regular,PO-012,Nile Imports,Payment of PO-012 to Nile Imports,2000,Accounts Payable,155400,0
+J174,2025-05-26,Regular,PO-012,Nile Imports,Payment of PO-012 to Nile Imports,1000,Cash and Bank,0,155400
+J175,2025-05-28,Regular,SAL-05,,Salaries for May,6000,Salaries Expense,62000,0
+J175,2025-05-28,Regular,SAL-05,,Salaries for May,1000,Cash and Bank,0,62000
+J176,2025-05-29,Regular,INV-0074,Sphinx Electronics,Credit sale of goods - Sphinx Electronics,1100,Accounts Receivable,6700,0
+J176,2025-05-29,Regular,INV-0074,Sphinx Electronics,Credit sale of goods - Sphinx Electronics,4000,Sales Revenue,0,6700
+J176,2025-05-29,Regular,INV-0074,Sphinx Electronics,Credit sale of goods - Sphinx Electronics,5000,Cost of Goods Sold,4298,0
+J176,2025-05-29,Regular,INV-0074,Sphinx Electronics,Credit sale of goods - Sphinx Electronics,1200,Inventory,0,4298
+J177,2025-05-29,Regular,INV-0075,Giza Computers,Cash sale of goods - Giza Computers,1000,Cash and Bank,34830,0
+J177,2025-05-29,Regular,INV-0075,Giza Computers,Cash sale of goods - Giza Computers,4000,Sales Revenue,0,34830
+J177,2025-05-29,Regular,INV-0075,Giza Computers,Cash sale of goods - Giza Computers,5000,Cost of Goods Sold,25873,0
+J177,2025-05-29,Regular,INV-0075,Giza Computers,Cash sale of goods - Giza Computers,1200,Inventory,0,25873
+J178,2025-05-29,Regular,INV-0076,Horus Trading,Credit sale of goods - Horus Trading,1100,Accounts Receivable,17450,0
+J178,2025-05-29,Regular,INV-0076,Horus Trading,Credit sale of goods - Horus Trading,4000,Sales Revenue,0,17450
+J178,2025-05-29,Regular,INV-0076,Horus Trading,Credit sale of goods - Horus Trading,5000,Cost of Goods Sold,11974,0
+J178,2025-05-29,Regular,INV-0076,Horus Trading,Credit sale of goods - Horus Trading,1200,Inventory,0,11974
+J179,2025-05-31,Adjusting,ADJ-DEP-05,,Monthly depreciation of equipment,6400,Depreciation Expense,2500,0
+J179,2025-05-31,Adjusting,ADJ-DEP-05,,Monthly depreciation of equipment,1510,Accumulated Depreciation - Equipment,0,2500
+J180,2025-05-31,Adjusting,ADJ-RENT-05,,Rent expense for the month (from prepaid rent),6100,Rent Expense,12000,0
+J180,2025-05-31,Adjusting,ADJ-RENT-05,,Rent expense for the month (from prepaid rent),1300,Prepaid Rent,0,12000
+J181,2025-05-31,Regular,INT-05,National Bank,Monthly loan interest paid,6500,Interest Expense,2000,0
+J181,2025-05-31,Regular,INT-05,National Bank,Monthly loan interest paid,1000,Cash and Bank,0,2000
+J182,2025-06-01,Regular,INV-0077,Giza Computers,Credit sale of goods - Giza Computers,1100,Accounts Receivable,30310,0
+J182,2025-06-01,Regular,INV-0077,Giza Computers,Credit sale of goods - Giza Computers,4000,Sales Revenue,0,30310
+J182,2025-06-01,Regular,INV-0077,Giza Computers,Credit sale of goods - Giza Computers,5000,Cost of Goods Sold,21327,0
+J182,2025-06-01,Regular,INV-0077,Giza Computers,Credit sale of goods - Giza Computers,1200,Inventory,0,21327
+J183,2025-06-01,Regular,INV-0056,Delta Computers,Collection of INV-0056 from Delta Computers,1000,Cash and Bank,3040,0
+J183,2025-06-01,Regular,INV-0056,Delta Computers,Collection of INV-0056 from Delta Computers,1100,Accounts Receivable,0,3040
+J184,2025-06-02,Regular,PO-016,Prime Accessories Ltd,Inventory purchase on credit - Prime Accessories Ltd,1200,Inventory,54700,0
+J184,2025-06-02,Regular,PO-016,Prime Accessories Ltd,Inventory purchase on credit - Prime Accessories Ltd,2000,Accounts Payable,0,54700
+J185,2025-06-02,Regular,INV-0078,Oasis Electronics,Credit sale of goods - Oasis Electronics,1100,Accounts Receivable,11850,0
+J185,2025-06-02,Regular,INV-0078,Oasis Electronics,Credit sale of goods - Oasis Electronics,4000,Sales Revenue,0,11850
+J185,2025-06-02,Regular,INV-0078,Oasis Electronics,Credit sale of goods - Oasis Electronics,5000,Cost of Goods Sold,8050,0
+J185,2025-06-02,Regular,INV-0078,Oasis Electronics,Credit sale of goods - Oasis Electronics,1200,Inventory,0,8050
+J186,2025-06-03,Regular,INV-0079,Al Nour Computers,Credit sale of goods - Al Nour Computers,1100,Accounts Receivable,14060,0
+J186,2025-06-03,Regular,INV-0079,Al Nour Computers,Credit sale of goods - Al Nour Computers,4000,Sales Revenue,0,14060
+J186,2025-06-03,Regular,INV-0079,Al Nour Computers,Credit sale of goods - Al Nour Computers,5000,Cost of Goods Sold,10168,0
+J186,2025-06-03,Regular,INV-0079,Al Nour Computers,Credit sale of goods - Al Nour Computers,1200,Inventory,0,10168
+J187,2025-06-04,Regular,INV-0080,Sphinx Electronics,Credit sale of goods - Sphinx Electronics,1100,Accounts Receivable,25400,0
+J187,2025-06-04,Regular,INV-0080,Sphinx Electronics,Credit sale of goods - Sphinx Electronics,4000,Sales Revenue,0,25400
+J187,2025-06-04,Regular,INV-0080,Sphinx Electronics,Credit sale of goods - Sphinx Electronics,5000,Cost of Goods Sold,17206,0
+J187,2025-06-04,Regular,INV-0080,Sphinx Electronics,Credit sale of goods - Sphinx Electronics,1200,Inventory,0,17206
+J188,2025-06-05,Regular,INV-0081,Al Nour Computers,Credit sale of goods - Al Nour Computers,1100,Accounts Receivable,10100,0
+J188,2025-06-05,Regular,INV-0081,Al Nour Computers,Credit sale of goods - Al Nour Computers,4000,Sales Revenue,0,10100
+J188,2025-06-05,Regular,INV-0081,Al Nour Computers,Credit sale of goods - Al Nour Computers,5000,Cost of Goods Sold,6843,0
+J188,2025-06-05,Regular,INV-0081,Al Nour Computers,Credit sale of goods - Al Nour Computers,1200,Inventory,0,6843
+J189,2025-06-05,Regular,INV-0082,Sphinx Computers,Credit sale of goods - Sphinx Computers,1100,Accounts Receivable,17930,0
+J189,2025-06-05,Regular,INV-0082,Sphinx Computers,Credit sale of goods - Sphinx Computers,4000,Sales Revenue,0,17930
+J189,2025-06-05,Regular,INV-0082,Sphinx Computers,Credit sale of goods - Sphinx Computers,5000,Cost of Goods Sold,11979,0
+J189,2025-06-05,Regular,INV-0082,Sphinx Computers,Credit sale of goods - Sphinx Computers,1200,Inventory,0,11979
+J190,2025-06-05,Regular,PO-013,Gulf Gadgets Wholesale,Payment of PO-013 to Gulf Gadgets Wholesale,2000,Accounts Payable,97400,0
+J190,2025-06-05,Regular,PO-013,Gulf Gadgets Wholesale,Payment of PO-013 to Gulf Gadgets Wholesale,1000,Cash and Bank,0,97400
+J191,2025-06-08,Regular,INV-0049,Nile Systems,Collection of INV-0049 from Nile Systems,1000,Cash and Bank,15690,0
+J191,2025-06-08,Regular,INV-0049,Nile Systems,Collection of INV-0049 from Nile Systems,1100,Accounts Receivable,0,15690
+J192,2025-06-08,Regular,INV-0054,Pyramid Solutions,Collection of INV-0054 from Pyramid Solutions,1000,Cash and Bank,2050,0
+J192,2025-06-08,Regular,INV-0054,Pyramid Solutions,Collection of INV-0054 from Pyramid Solutions,1100,Accounts Receivable,0,2050
+J193,2025-06-08,Regular,INV-0062,Al Nour Computers,Collection of INV-0062 from Al Nour Computers,1000,Cash and Bank,54520,0
+J193,2025-06-08,Regular,INV-0062,Al Nour Computers,Collection of INV-0062 from Al Nour Computers,1100,Accounts Receivable,0,54520
+J194,2025-06-08,Regular,INV-0076,Horus Trading,Collection of INV-0076 from Horus Trading,1000,Cash and Bank,17450,0
+J194,2025-06-08,Regular,INV-0076,Horus Trading,Collection of INV-0076 from Horus Trading,1100,Accounts Receivable,0,17450
+J195,2025-06-08,Regular,MKT-06,Advertising agency,Marketing and advertising - June,6300,Marketing Expense,21800,0
+J195,2025-06-08,Regular,MKT-06,Advertising agency,Marketing and advertising - June,1000,Cash and Bank,0,21800
+J196,2025-06-11,Regular,INV-0083,Oasis Electronics,Credit sale of goods - Oasis Electronics,1100,Accounts Receivable,8100,0
+J196,2025-06-11,Regular,INV-0083,Oasis Electronics,Credit sale of goods - Oasis Electronics,4000,Sales Revenue,0,8100
+J196,2025-06-11,Regular,INV-0083,Oasis Electronics,Credit sale of goods - Oasis Electronics,5000,Cost of Goods Sold,6073,0
+J196,2025-06-11,Regular,INV-0083,Oasis Electronics,Credit sale of goods - Oasis Electronics,1200,Inventory,0,6073
+J197,2025-06-11,Regular,INV-0067,Sphinx Trading,Collection of INV-0067 from Sphinx Trading,1000,Cash and Bank,25000,0
+J197,2025-06-11,Regular,INV-0067,Sphinx Trading,Collection of INV-0067 from Sphinx Trading,1100,Accounts Receivable,0,25000
+J198,2025-06-12,Regular,PO-017,Nile Imports,Inventory purchase on credit - Nile Imports,1200,Inventory,59300,0
+J198,2025-06-12,Regular,PO-017,Nile Imports,Inventory purchase on credit - Nile Imports,2000,Accounts Payable,0,59300
+J199,2025-06-12,Regular,INV-0084,Pyramid Office Supplies,Credit sale of services - Pyramid Office Supplies,1100,Accounts Receivable,6810,0
+J199,2025-06-12,Regular,INV-0084,Pyramid Office Supplies,Credit sale of services - Pyramid Office Supplies,4100,Service Revenue,0,6810
+J200,2025-06-15,Regular,RENT-3,,Shop rent paid in advance for the next 3 months,1300,Prepaid Rent,36000,0
+J200,2025-06-15,Regular,RENT-3,,Shop rent paid in advance for the next 3 months,1000,Cash and Bank,0,36000
+J201,2025-06-15,Regular,INV-0085,Oasis Trading,Credit sale of goods - Oasis Trading,1100,Accounts Receivable,13220,0
+J201,2025-06-15,Regular,INV-0085,Oasis Trading,Credit sale of goods - Oasis Trading,4000,Sales Revenue,0,13220
+J201,2025-06-15,Regular,INV-0085,Oasis Trading,Credit sale of goods - Oasis Trading,5000,Cost of Goods Sold,8850,0
+J201,2025-06-15,Regular,INV-0085,Oasis Trading,Credit sale of goods - Oasis Trading,1200,Inventory,0,8850
+J202,2025-06-15,Regular,PO-014,Global Electronics Supply,Payment of PO-014 to Global Electronics Supply,2000,Accounts Payable,42100,0
+J202,2025-06-15,Regular,PO-014,Global Electronics Supply,Payment of PO-014 to Global Electronics Supply,1000,Cash and Bank,0,42100
+J203,2025-06-16,Regular,INV-0063,Nile Electronics,Collection of INV-0063 from Nile Electronics,1000,Cash and Bank,13150,0
+J203,2025-06-16,Regular,INV-0063,Nile Electronics,Collection of INV-0063 from Nile Electronics,1100,Accounts Receivable,0,13150
+J204,2025-06-16,Regular,MISC-06,,Fuel and transport,6600,Office and Miscellaneous Expense,3910,0
+J204,2025-06-16,Regular,MISC-06,,Fuel and transport,1000,Cash and Bank,0,3910
+J205,2025-06-19,Regular,INV-0086,Oasis Solutions,Cash sale of goods - Oasis Solutions,1000,Cash and Bank,12030,0
+J205,2025-06-19,Regular,INV-0086,Oasis Solutions,Cash sale of goods - Oasis Solutions,4000,Sales Revenue,0,12030
+J205,2025-06-19,Regular,INV-0086,Oasis Solutions,Cash sale of goods - Oasis Solutions,5000,Cost of Goods Sold,8767,0
+J205,2025-06-19,Regular,INV-0086,Oasis Solutions,Cash sale of goods - Oasis Solutions,1200,Inventory,0,8767
+J206,2025-06-19,Regular,INV-0057,Al Nour Computers,Collection of INV-0057 from Al Nour Computers,1000,Cash and Bank,19790,0
+J206,2025-06-19,Regular,INV-0057,Al Nour Computers,Collection of INV-0057 from Al Nour Computers,1100,Accounts Receivable,0,19790
+J207,2025-06-19,Regular,INV-0059,Pyramid Electronics,Collection of INV-0059 from Pyramid Electronics,1000,Cash and Bank,10920,0
+J207,2025-06-19,Regular,INV-0059,Pyramid Electronics,Collection of INV-0059 from Pyramid Electronics,1100,Accounts Receivable,0,10920
+J208,2025-06-22,Regular,PO-018,Gulf Gadgets Wholesale,Inventory purchase on credit - Gulf Gadgets Wholesale,1200,Inventory,140700,0
+J208,2025-06-22,Regular,PO-018,Gulf Gadgets Wholesale,Inventory purchase on credit - Gulf Gadgets Wholesale,2000,Accounts Payable,0,140700
+J209,2025-06-22,Regular,INV-0087,Oasis Solutions,Credit sale of goods - Oasis Solutions,1100,Accounts Receivable,18100,0
+J209,2025-06-22,Regular,INV-0087,Oasis Solutions,Credit sale of goods - Oasis Solutions,4000,Sales Revenue,0,18100
+J209,2025-06-22,Regular,INV-0087,Oasis Solutions,Credit sale of goods - Oasis Solutions,5000,Cost of Goods Sold,11378,0
+J209,2025-06-22,Regular,INV-0087,Oasis Solutions,Credit sale of goods - Oasis Solutions,1200,Inventory,0,11378
+J210,2025-06-22,Regular,INV-0053,Oasis Solutions,Collection of INV-0053 from Oasis Solutions,1000,Cash and Bank,19840,0
+J210,2025-06-22,Regular,INV-0053,Oasis Solutions,Collection of INV-0053 from Oasis Solutions,1100,Accounts Receivable,0,19840
+J211,2025-06-23,Regular,INV-0088,Nile Systems,Cash sale of goods - Nile Systems,1000,Cash and Bank,11460,0
+J211,2025-06-23,Regular,INV-0088,Nile Systems,Cash sale of goods - Nile Systems,4000,Sales Revenue,0,11460
+J211,2025-06-23,Regular,INV-0088,Nile Systems,Cash sale of goods - Nile Systems,5000,Cost of Goods Sold,8659,0
+J211,2025-06-23,Regular,INV-0088,Nile Systems,Cash sale of goods - Nile Systems,1200,Inventory,0,8659
+J212,2025-06-24,Regular,INV-0068,Pyramid Electronics,Collection of INV-0068 from Pyramid Electronics,1000,Cash and Bank,66300,0
+J212,2025-06-24,Regular,INV-0068,Pyramid Electronics,Collection of INV-0068 from Pyramid Electronics,1100,Accounts Receivable,0,66300
+J213,2025-06-24,Regular,PO-015,Global Electronics Supply,Payment of PO-015 to Global Electronics Supply,2000,Accounts Payable,17600,0
+J213,2025-06-24,Regular,PO-015,Global Electronics Supply,Payment of PO-015 to Global Electronics Supply,1000,Cash and Bank,0,17600
+J214,2025-06-25,Regular,INV-0065,Pyramid Office Supplies,Collection of INV-0065 from Pyramid Office Supplies,1000,Cash and Bank,50350,0
+J214,2025-06-25,Regular,INV-0065,Pyramid Office Supplies,Collection of INV-0065 from Pyramid Office Supplies,1100,Accounts Receivable,0,50350
+J215,2025-06-25,Regular,UTIL-06,Utilities company,"Electricity, water and internet - June",6200,Utilities Expense,8260,0
+J215,2025-06-25,Regular,UTIL-06,Utilities company,"Electricity, water and internet - June",1000,Cash and Bank,0,8260
+J216,2025-06-26,Regular,INV-0089,Sphinx Office Supplies,Cash sale of services - Sphinx Office Supplies,1000,Cash and Bank,6420,0
+J216,2025-06-26,Regular,INV-0089,Sphinx Office Supplies,Cash sale of services - Sphinx Office Supplies,4100,Service Revenue,0,6420
+J217,2025-06-29,Regular,INV-0090,Nile Systems,Cash sale of goods - Nile Systems,1000,Cash and Bank,28780,0
+J217,2025-06-29,Regular,INV-0090,Nile Systems,Cash sale of goods - Nile Systems,4000,Sales Revenue,0,28780
+J217,2025-06-29,Regular,INV-0090,Nile Systems,Cash sale of goods - Nile Systems,5000,Cost of Goods Sold,21796,0
+J217,2025-06-29,Regular,INV-0090,Nile Systems,Cash sale of goods - Nile Systems,1200,Inventory,0,21796
+J218,2025-06-29,Regular,SAL-06,,Salaries for June,6000,Salaries Expense,62000,0
+J218,2025-06-29,Regular,SAL-06,,Salaries for June,1000,Cash and Bank,0,62000
+J219,2025-06-30,Regular,INV-0091,Horus Trading,Cash sale of goods - Horus Trading,1000,Cash and Bank,19680,0
+J219,2025-06-30,Regular,INV-0091,Horus Trading,Cash sale of goods - Horus Trading,4000,Sales Revenue,0,19680
+J219,2025-06-30,Regular,INV-0091,Horus Trading,Cash sale of goods - Horus Trading,5000,Cost of Goods Sold,12852,0
+J219,2025-06-30,Regular,INV-0091,Horus Trading,Cash sale of goods - Horus Trading,1200,Inventory,0,12852
+J220,2025-06-30,Regular,INV-0080,Sphinx Electronics,Collection of INV-0080 from Sphinx Electronics,1000,Cash and Bank,25400,0
+J220,2025-06-30,Regular,INV-0080,Sphinx Electronics,Collection of INV-0080 from Sphinx Electronics,1100,Accounts Receivable,0,25400
+J221,2025-06-30,Adjusting,ADJ-DEP-06,,Monthly depreciation of equipment,6400,Depreciation Expense,2500,0
+J221,2025-06-30,Adjusting,ADJ-DEP-06,,Monthly depreciation of equipment,1510,Accumulated Depreciation - Equipment,0,2500
+J222,2025-06-30,Adjusting,ADJ-RENT-06,,Rent expense for the month (from prepaid rent),6100,Rent Expense,12000,0
+J222,2025-06-30,Adjusting,ADJ-RENT-06,,Rent expense for the month (from prepaid rent),1300,Prepaid Rent,0,12000
+J223,2025-06-30,Regular,INT-06,National Bank,Monthly loan interest paid,6500,Interest Expense,2000,0
+J223,2025-06-30,Regular,INT-06,National Bank,Monthly loan interest paid,1000,Cash and Bank,0,2000
+J224,2025-06-30,Regular,LOANPAY-06,National Bank,Loan principal repayment,2500,Bank Loan Payable,20000,0
+J224,2025-06-30,Regular,LOANPAY-06,National Bank,Loan principal repayment,1000,Cash and Bank,0,20000
+J225,2025-07-01,Regular,INV-0077,Giza Computers,Collection of INV-0077 from Giza Computers,1000,Cash and Bank,30310,0
+J225,2025-07-01,Regular,INV-0077,Giza Computers,Collection of INV-0077 from Giza Computers,1100,Accounts Receivable,0,30310
+J226,2025-07-02,Regular,PO-019,Gulf Gadgets Wholesale,Inventory purchase on credit - Gulf Gadgets Wholesale,1200,Inventory,67200,0
+J226,2025-07-02,Regular,PO-019,Gulf Gadgets Wholesale,Inventory purchase on credit - Gulf Gadgets Wholesale,2000,Accounts Payable,0,67200
+J227,2025-07-03,Regular,INV-0064,Oasis Solutions,Collection of INV-0064 from Oasis Solutions,1000,Cash and Bank,6300,0
+J227,2025-07-03,Regular,INV-0064,Oasis Solutions,Collection of INV-0064 from Oasis Solutions,1100,Accounts Receivable,0,6300
+J228,2025-07-03,Regular,PO-016,Prime Accessories Ltd,Payment of PO-016 to Prime Accessories Ltd,2000,Accounts Payable,54700,0
+J228,2025-07-03,Regular,PO-016,Prime Accessories Ltd,Payment of PO-016 to Prime Accessories Ltd,1000,Cash and Bank,0,54700
+J229,2025-07-03,Regular,MISC-07,,Bank charges,6600,Office and Miscellaneous Expense,1990,0
+J229,2025-07-03,Regular,MISC-07,,Bank charges,1000,Cash and Bank,0,1990
+J230,2025-07-06,Regular,INV-0092,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,1100,Accounts Receivable,24380,0
+J230,2025-07-06,Regular,INV-0092,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,4000,Sales Revenue,0,24380
+J230,2025-07-06,Regular,INV-0092,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,5000,Cost of Goods Sold,16260,0
+J230,2025-07-06,Regular,INV-0092,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,1200,Inventory,0,16260
+J231,2025-07-06,Regular,INV-0069,Oasis Electronics,Collection of INV-0069 from Oasis Electronics,1000,Cash and Bank,51770,0
+J231,2025-07-06,Regular,INV-0069,Oasis Electronics,Collection of INV-0069 from Oasis Electronics,1100,Accounts Receivable,0,51770
+J232,2025-07-06,Regular,INV-0070,Pyramid Electronics,Collection of INV-0070 from Pyramid Electronics,1000,Cash and Bank,23110,0
+J232,2025-07-06,Regular,INV-0070,Pyramid Electronics,Collection of INV-0070 from Pyramid Electronics,1100,Accounts Receivable,0,23110
+J233,2025-07-07,Regular,INV-0093,Horus Trading,Credit sale of goods - Horus Trading,1100,Accounts Receivable,11820,0
+J233,2025-07-07,Regular,INV-0093,Horus Trading,Credit sale of goods - Horus Trading,4000,Sales Revenue,0,11820
+J233,2025-07-07,Regular,INV-0093,Horus Trading,Credit sale of goods - Horus Trading,5000,Cost of Goods Sold,7141,0
+J233,2025-07-07,Regular,INV-0093,Horus Trading,Credit sale of goods - Horus Trading,1200,Inventory,0,7141
+J234,2025-07-07,Regular,INV-0094,Pyramid Electronics,Credit sale of goods - Pyramid Electronics,1100,Accounts Receivable,8730,0
+J234,2025-07-07,Regular,INV-0094,Pyramid Electronics,Credit sale of goods - Pyramid Electronics,4000,Sales Revenue,0,8730
+J234,2025-07-07,Regular,INV-0094,Pyramid Electronics,Credit sale of goods - Pyramid Electronics,5000,Cost of Goods Sold,6027,0
+J234,2025-07-07,Regular,INV-0094,Pyramid Electronics,Credit sale of goods - Pyramid Electronics,1200,Inventory,0,6027
+J235,2025-07-07,Regular,INV-0095,Horus Trading,Credit sale of services - Horus Trading,1100,Accounts Receivable,6110,0
+J235,2025-07-07,Regular,INV-0095,Horus Trading,Credit sale of services - Horus Trading,4100,Service Revenue,0,6110
+J236,2025-07-08,Regular,MKT-07,Advertising agency,Marketing and advertising - July,6300,Marketing Expense,13900,0
+J236,2025-07-08,Regular,MKT-07,Advertising agency,Marketing and advertising - July,1000,Cash and Bank,0,13900
+J237,2025-07-09,Regular,INV-0096,Delta Systems,Credit sale of goods - Delta Systems,1100,Accounts Receivable,33690,0
+J237,2025-07-09,Regular,INV-0096,Delta Systems,Credit sale of goods - Delta Systems,4000,Sales Revenue,0,33690
+J237,2025-07-09,Regular,INV-0096,Delta Systems,Credit sale of goods - Delta Systems,5000,Cost of Goods Sold,20766,0
+J237,2025-07-09,Regular,INV-0096,Delta Systems,Credit sale of goods - Delta Systems,1200,Inventory,0,20766
+J238,2025-07-09,Regular,INV-0055,Pyramid Office Supplies,Collection of INV-0055 from Pyramid Office Supplies,1000,Cash and Bank,27180,0
+J238,2025-07-09,Regular,INV-0055,Pyramid Office Supplies,Collection of INV-0055 from Pyramid Office Supplies,1100,Accounts Receivable,0,27180
+J239,2025-07-09,Regular,INV-0087,Oasis Solutions,Collection of INV-0087 from Oasis Solutions,1000,Cash and Bank,18100,0
+J239,2025-07-09,Regular,INV-0087,Oasis Solutions,Collection of INV-0087 from Oasis Solutions,1100,Accounts Receivable,0,18100
+J240,2025-07-10,Regular,INV-0097,Horus Electronics,Credit sale of goods - Horus Electronics,1100,Accounts Receivable,14470,0
+J240,2025-07-10,Regular,INV-0097,Horus Electronics,Credit sale of goods - Horus Electronics,4000,Sales Revenue,0,14470
+J240,2025-07-10,Regular,INV-0097,Horus Electronics,Credit sale of goods - Horus Electronics,5000,Cost of Goods Sold,9114,0
+J240,2025-07-10,Regular,INV-0097,Horus Electronics,Credit sale of goods - Horus Electronics,1200,Inventory,0,9114
+J241,2025-07-13,Regular,PO-020,Prime Accessories Ltd,Inventory purchase on credit - Prime Accessories Ltd,1200,Inventory,203900,0
+J241,2025-07-13,Regular,PO-020,Prime Accessories Ltd,Inventory purchase on credit - Prime Accessories Ltd,2000,Accounts Payable,0,203900
+J242,2025-07-13,Regular,INV-0078,Oasis Electronics,Collection of INV-0078 from Oasis Electronics,1000,Cash and Bank,11850,0
+J242,2025-07-13,Regular,INV-0078,Oasis Electronics,Collection of INV-0078 from Oasis Electronics,1100,Accounts Receivable,0,11850
+J243,2025-07-13,Regular,INV-0079,Al Nour Computers,Collection of INV-0079 from Al Nour Computers,1000,Cash and Bank,14060,0
+J243,2025-07-13,Regular,INV-0079,Al Nour Computers,Collection of INV-0079 from Al Nour Computers,1100,Accounts Receivable,0,14060
+J244,2025-07-14,Regular,INV-0098,Horus Trading,Credit sale of goods - Horus Trading,1100,Accounts Receivable,19240,0
+J244,2025-07-14,Regular,INV-0098,Horus Trading,Credit sale of goods - Horus Trading,4000,Sales Revenue,0,19240
+J244,2025-07-14,Regular,INV-0098,Horus Trading,Credit sale of goods - Horus Trading,5000,Cost of Goods Sold,14230,0
+J244,2025-07-14,Regular,INV-0098,Horus Trading,Credit sale of goods - Horus Trading,1200,Inventory,0,14230
+J245,2025-07-14,Regular,INV-0099,Pyramid Solutions,Credit sale of goods - Pyramid Solutions,1100,Accounts Receivable,7370,0
+J245,2025-07-14,Regular,INV-0099,Pyramid Solutions,Credit sale of goods - Pyramid Solutions,4000,Sales Revenue,0,7370
+J245,2025-07-14,Regular,INV-0099,Pyramid Solutions,Credit sale of goods - Pyramid Solutions,5000,Cost of Goods Sold,5421,0
+J245,2025-07-14,Regular,INV-0099,Pyramid Solutions,Credit sale of goods - Pyramid Solutions,1200,Inventory,0,5421
+J246,2025-07-14,Regular,INV-0100,Nile Electronics,Credit sale of goods - Nile Electronics,1100,Accounts Receivable,41070,0
+J246,2025-07-14,Regular,INV-0100,Nile Electronics,Credit sale of goods - Nile Electronics,4000,Sales Revenue,0,41070
+J246,2025-07-14,Regular,INV-0100,Nile Electronics,Credit sale of goods - Nile Electronics,5000,Cost of Goods Sold,25433,0
+J246,2025-07-14,Regular,INV-0100,Nile Electronics,Credit sale of goods - Nile Electronics,1200,Inventory,0,25433
+J247,2025-07-14,Regular,PO-017,Nile Imports,Payment of PO-017 to Nile Imports,2000,Accounts Payable,59300,0
+J247,2025-07-14,Regular,PO-017,Nile Imports,Payment of PO-017 to Nile Imports,1000,Cash and Bank,0,59300
+J248,2025-07-15,Regular,INV-0101,Nile Systems,Credit sale of goods - Nile Systems,1100,Accounts Receivable,22690,0
+J248,2025-07-15,Regular,INV-0101,Nile Systems,Credit sale of goods - Nile Systems,4000,Sales Revenue,0,22690
+J248,2025-07-15,Regular,INV-0101,Nile Systems,Credit sale of goods - Nile Systems,5000,Cost of Goods Sold,14553,0
+J248,2025-07-15,Regular,INV-0101,Nile Systems,Credit sale of goods - Nile Systems,1200,Inventory,0,14553
+J249,2025-07-15,Regular,INV-0102,Horus Trading,Cash sale of goods - Horus Trading,1000,Cash and Bank,37260,0
+J249,2025-07-15,Regular,INV-0102,Horus Trading,Cash sale of goods - Horus Trading,4000,Sales Revenue,0,37260
+J249,2025-07-15,Regular,INV-0102,Horus Trading,Cash sale of goods - Horus Trading,5000,Cost of Goods Sold,24828,0
+J249,2025-07-15,Regular,INV-0102,Horus Trading,Cash sale of goods - Horus Trading,1200,Inventory,0,24828
+J250,2025-07-16,Regular,INV-0092,Sphinx Office Supplies,Collection of INV-0092 from Sphinx Office Supplies,1000,Cash and Bank,24380,0
+J250,2025-07-16,Regular,INV-0092,Sphinx Office Supplies,Collection of INV-0092 from Sphinx Office Supplies,1100,Accounts Receivable,0,24380
+J251,2025-07-17,Regular,INV-0103,Giza Office Supplies,Cash sale of goods - Giza Office Supplies,1000,Cash and Bank,23620,0
+J251,2025-07-17,Regular,INV-0103,Giza Office Supplies,Cash sale of goods - Giza Office Supplies,4000,Sales Revenue,0,23620
+J251,2025-07-17,Regular,INV-0103,Giza Office Supplies,Cash sale of goods - Giza Office Supplies,5000,Cost of Goods Sold,17718,0
+J251,2025-07-17,Regular,INV-0103,Giza Office Supplies,Cash sale of goods - Giza Office Supplies,1200,Inventory,0,17718
+J252,2025-07-17,Regular,INV-0104,Delta Computers,Credit sale of goods - Delta Computers,1100,Accounts Receivable,20330,0
+J252,2025-07-17,Regular,INV-0104,Delta Computers,Credit sale of goods - Delta Computers,4000,Sales Revenue,0,20330
+J252,2025-07-17,Regular,INV-0104,Delta Computers,Credit sale of goods - Delta Computers,5000,Cost of Goods Sold,13856,0
+J252,2025-07-17,Regular,INV-0104,Delta Computers,Credit sale of goods - Delta Computers,1200,Inventory,0,13856
+J253,2025-07-20,Regular,INV-0074,Sphinx Electronics,Collection of INV-0074 from Sphinx Electronics,1000,Cash and Bank,6700,0
+J253,2025-07-20,Regular,INV-0074,Sphinx Electronics,Collection of INV-0074 from Sphinx Electronics,1100,Accounts Receivable,0,6700
+J254,2025-07-21,Regular,INV-0105,Giza Office Supplies,Credit sale of goods - Giza Office Supplies,1100,Accounts Receivable,34310,0
+J254,2025-07-21,Regular,INV-0105,Giza Office Supplies,Credit sale of goods - Giza Office Supplies,4000,Sales Revenue,0,34310
+J254,2025-07-21,Regular,INV-0105,Giza Office Supplies,Credit sale of goods - Giza Office Supplies,5000,Cost of Goods Sold,24604,0
+J254,2025-07-21,Regular,INV-0105,Giza Office Supplies,Credit sale of goods - Giza Office Supplies,1200,Inventory,0,24604
+J255,2025-07-21,Regular,INV-0085,Oasis Trading,Collection of INV-0085 from Oasis Trading,1000,Cash and Bank,13220,0
+J255,2025-07-21,Regular,INV-0085,Oasis Trading,Collection of INV-0085 from Oasis Trading,1100,Accounts Receivable,0,13220
+J256,2025-07-22,Regular,PO-021,Prime Accessories Ltd,Inventory purchase on credit - Prime Accessories Ltd,1200,Inventory,196900,0
+J256,2025-07-22,Regular,PO-021,Prime Accessories Ltd,Inventory purchase on credit - Prime Accessories Ltd,2000,Accounts Payable,0,196900
+J257,2025-07-24,Regular,PO-018,Gulf Gadgets Wholesale,Payment of PO-018 to Gulf Gadgets Wholesale,2000,Accounts Payable,140700,0
+J257,2025-07-24,Regular,PO-018,Gulf Gadgets Wholesale,Payment of PO-018 to Gulf Gadgets Wholesale,1000,Cash and Bank,0,140700
+J258,2025-07-27,Regular,INV-0066,Sphinx Office Supplies,Collection of INV-0066 from Sphinx Office Supplies,1000,Cash and Bank,32880,0
+J258,2025-07-27,Regular,INV-0066,Sphinx Office Supplies,Collection of INV-0066 from Sphinx Office Supplies,1100,Accounts Receivable,0,32880
+J259,2025-07-27,Regular,UTIL-07,Utilities company,"Electricity, water and internet - July",6200,Utilities Expense,10200,0
+J259,2025-07-27,Regular,UTIL-07,Utilities company,"Electricity, water and internet - July",1000,Cash and Bank,0,10200
+J260,2025-07-28,Regular,INV-0106,Sphinx Computers,Cash sale of goods - Sphinx Computers,1000,Cash and Bank,14030,0
+J260,2025-07-28,Regular,INV-0106,Sphinx Computers,Cash sale of goods - Sphinx Computers,4000,Sales Revenue,0,14030
+J260,2025-07-28,Regular,INV-0106,Sphinx Computers,Cash sale of goods - Sphinx Computers,5000,Cost of Goods Sold,9195,0
+J260,2025-07-28,Regular,INV-0106,Sphinx Computers,Cash sale of goods - Sphinx Computers,1200,Inventory,0,9195
+J261,2025-07-28,Regular,SAL-07,,Salaries for July,6000,Salaries Expense,62000,0
+J261,2025-07-28,Regular,SAL-07,,Salaries for July,1000,Cash and Bank,0,62000
+J262,2025-07-29,Regular,INV-0107,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,1100,Accounts Receivable,23320,0
+J262,2025-07-29,Regular,INV-0107,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,4000,Sales Revenue,0,23320
+J262,2025-07-29,Regular,INV-0107,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,5000,Cost of Goods Sold,17511,0
+J262,2025-07-29,Regular,INV-0107,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,1200,Inventory,0,17511
+J263,2025-07-29,Regular,INV-0108,Sphinx Office Supplies,Cash sale of goods - Sphinx Office Supplies,1000,Cash and Bank,29960,0
+J263,2025-07-29,Regular,INV-0108,Sphinx Office Supplies,Cash sale of goods - Sphinx Office Supplies,4000,Sales Revenue,0,29960
+J263,2025-07-29,Regular,INV-0108,Sphinx Office Supplies,Cash sale of goods - Sphinx Office Supplies,5000,Cost of Goods Sold,21832,0
+J263,2025-07-29,Regular,INV-0108,Sphinx Office Supplies,Cash sale of goods - Sphinx Office Supplies,1200,Inventory,0,21832
+J264,2025-07-29,Regular,INV-0104,Delta Computers,Collection of INV-0104 from Delta Computers,1000,Cash and Bank,20330,0
+J264,2025-07-29,Regular,INV-0104,Delta Computers,Collection of INV-0104 from Delta Computers,1100,Accounts Receivable,0,20330
+J265,2025-07-30,Regular,INV-0109,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,1100,Accounts Receivable,25420,0
+J265,2025-07-30,Regular,INV-0109,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,4000,Sales Revenue,0,25420
+J265,2025-07-30,Regular,INV-0109,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,5000,Cost of Goods Sold,18687,0
+J265,2025-07-30,Regular,INV-0109,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,1200,Inventory,0,18687
+J266,2025-07-30,Regular,INV-0082,Sphinx Computers,Collection of INV-0082 from Sphinx Computers,1000,Cash and Bank,17930,0
+J266,2025-07-30,Regular,INV-0082,Sphinx Computers,Collection of INV-0082 from Sphinx Computers,1100,Accounts Receivable,0,17930
+J267,2025-07-31,Regular,INV-0093,Horus Trading,Collection of INV-0093 from Horus Trading,1000,Cash and Bank,11820,0
+J267,2025-07-31,Regular,INV-0093,Horus Trading,Collection of INV-0093 from Horus Trading,1100,Accounts Receivable,0,11820
+J268,2025-07-31,Adjusting,ADJ-DEP-07,,Monthly depreciation of equipment,6400,Depreciation Expense,2500,0
+J268,2025-07-31,Adjusting,ADJ-DEP-07,,Monthly depreciation of equipment,1510,Accumulated Depreciation - Equipment,0,2500
+J269,2025-07-31,Adjusting,ADJ-RENT-07,,Rent expense for the month (from prepaid rent),6100,Rent Expense,12000,0
+J269,2025-07-31,Adjusting,ADJ-RENT-07,,Rent expense for the month (from prepaid rent),1300,Prepaid Rent,0,12000
+J270,2025-07-31,Regular,INT-07,National Bank,Monthly loan interest paid,6500,Interest Expense,1800,0
+J270,2025-07-31,Regular,INT-07,National Bank,Monthly loan interest paid,1000,Cash and Bank,0,1800
+J271,2025-08-03,Regular,PO-022,Global Electronics Supply,Inventory purchase on credit - Global Electronics Supply,1200,Inventory,150200,0
+J271,2025-08-03,Regular,PO-022,Global Electronics Supply,Inventory purchase on credit - Global Electronics Supply,2000,Accounts Payable,0,150200
+J272,2025-08-03,Regular,INV-0110,Sphinx Trading,Credit sale of goods - Sphinx Trading,1100,Accounts Receivable,44370,0
+J272,2025-08-03,Regular,INV-0110,Sphinx Trading,Credit sale of goods - Sphinx Trading,4000,Sales Revenue,0,44370
+J272,2025-08-03,Regular,INV-0110,Sphinx Trading,Credit sale of goods - Sphinx Trading,5000,Cost of Goods Sold,30459,0
+J272,2025-08-03,Regular,INV-0110,Sphinx Trading,Credit sale of goods - Sphinx Trading,1200,Inventory,0,30459
+J273,2025-08-03,Regular,INV-0072,Oasis Trading,Collection of INV-0072 from Oasis Trading,1000,Cash and Bank,9810,0
+J273,2025-08-03,Regular,INV-0072,Oasis Trading,Collection of INV-0072 from Oasis Trading,1100,Accounts Receivable,0,9810
+J274,2025-08-03,Regular,INV-0084,Pyramid Office Supplies,Collection of INV-0084 from Pyramid Office Supplies,1000,Cash and Bank,6810,0
+J274,2025-08-03,Regular,INV-0084,Pyramid Office Supplies,Collection of INV-0084 from Pyramid Office Supplies,1100,Accounts Receivable,0,6810
+J275,2025-08-03,Regular,PO-019,Gulf Gadgets Wholesale,Payment of PO-019 to Gulf Gadgets Wholesale,2000,Accounts Payable,67200,0
+J275,2025-08-03,Regular,PO-019,Gulf Gadgets Wholesale,Payment of PO-019 to Gulf Gadgets Wholesale,1000,Cash and Bank,0,67200
+J276,2025-08-04,Regular,INV-0111,Giza Computers,Credit sale of goods - Giza Computers,1100,Accounts Receivable,32560,0
+J276,2025-08-04,Regular,INV-0111,Giza Computers,Credit sale of goods - Giza Computers,4000,Sales Revenue,0,32560
+J276,2025-08-04,Regular,INV-0111,Giza Computers,Credit sale of goods - Giza Computers,5000,Cost of Goods Sold,21162,0
+J276,2025-08-04,Regular,INV-0111,Giza Computers,Credit sale of goods - Giza Computers,1200,Inventory,0,21162
+J277,2025-08-05,Regular,INV-0081,Al Nour Computers,Collection of INV-0081 from Al Nour Computers,1000,Cash and Bank,10100,0
+J277,2025-08-05,Regular,INV-0081,Al Nour Computers,Collection of INV-0081 from Al Nour Computers,1100,Accounts Receivable,0,10100
+J278,2025-08-05,Regular,INV-0083,Oasis Electronics,Collection of INV-0083 from Oasis Electronics,1000,Cash and Bank,8100,0
+J278,2025-08-05,Regular,INV-0083,Oasis Electronics,Collection of INV-0083 from Oasis Electronics,1100,Accounts Receivable,0,8100
+J279,2025-08-05,Regular,MKT-08,Advertising agency,Marketing and advertising - August,6300,Marketing Expense,21600,0
+J279,2025-08-05,Regular,MKT-08,Advertising agency,Marketing and advertising - August,1000,Cash and Bank,0,21600
+J280,2025-08-06,Regular,INV-0112,Horus Trading,Cash sale of goods - Horus Trading,1000,Cash and Bank,112290,0
+J280,2025-08-06,Regular,INV-0112,Horus Trading,Cash sale of goods - Horus Trading,4000,Sales Revenue,0,112290
+J280,2025-08-06,Regular,INV-0112,Horus Trading,Cash sale of goods - Horus Trading,5000,Cost of Goods Sold,84953,0
+J280,2025-08-06,Regular,INV-0112,Horus Trading,Cash sale of goods - Horus Trading,1200,Inventory,0,84953
+J281,2025-08-06,Regular,INV-0113,Pyramid Electronics,Credit sale of goods - Pyramid Electronics,1100,Accounts Receivable,28190,0
+J281,2025-08-06,Regular,INV-0113,Pyramid Electronics,Credit sale of goods - Pyramid Electronics,4000,Sales Revenue,0,28190
+J281,2025-08-06,Regular,INV-0113,Pyramid Electronics,Credit sale of goods - Pyramid Electronics,5000,Cost of Goods Sold,17682,0
+J281,2025-08-06,Regular,INV-0113,Pyramid Electronics,Credit sale of goods - Pyramid Electronics,1200,Inventory,0,17682
+J282,2025-08-07,Regular,INV-0114,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,1100,Accounts Receivable,11960,0
+J282,2025-08-07,Regular,INV-0114,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,4000,Sales Revenue,0,11960
+J282,2025-08-07,Regular,INV-0114,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,5000,Cost of Goods Sold,8253,0
+J282,2025-08-07,Regular,INV-0114,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,1200,Inventory,0,8253
+J283,2025-08-10,Regular,INV-0096,Delta Systems,Collection of INV-0096 from Delta Systems,1000,Cash and Bank,33690,0
+J283,2025-08-10,Regular,INV-0096,Delta Systems,Collection of INV-0096 from Delta Systems,1100,Accounts Receivable,0,33690
+J284,2025-08-11,Regular,INV-0115,Alex Systems,Credit sale of services - Alex Systems,1100,Accounts Receivable,8540,0
+J284,2025-08-11,Regular,INV-0115,Alex Systems,Credit sale of services - Alex Systems,4100,Service Revenue,0,8540
+J285,2025-08-11,Regular,INV-0116,Nile Systems,Credit sale of goods - Nile Systems,1100,Accounts Receivable,14110,0
+J285,2025-08-11,Regular,INV-0116,Nile Systems,Credit sale of goods - Nile Systems,4000,Sales Revenue,0,14110
+J285,2025-08-11,Regular,INV-0116,Nile Systems,Credit sale of goods - Nile Systems,5000,Cost of Goods Sold,8930,0
+J285,2025-08-11,Regular,INV-0116,Nile Systems,Credit sale of goods - Nile Systems,1200,Inventory,0,8930
+J286,2025-08-12,Regular,PO-023,Prime Accessories Ltd,Inventory purchase on credit - Prime Accessories Ltd,1200,Inventory,38600,0
+J286,2025-08-12,Regular,PO-023,Prime Accessories Ltd,Inventory purchase on credit - Prime Accessories Ltd,2000,Accounts Payable,0,38600
+J287,2025-08-12,Regular,INV-0117,Sphinx Trading,Credit sale of goods - Sphinx Trading,1100,Accounts Receivable,6980,0
+J287,2025-08-12,Regular,INV-0117,Sphinx Trading,Credit sale of goods - Sphinx Trading,4000,Sales Revenue,0,6980
+J287,2025-08-12,Regular,INV-0117,Sphinx Trading,Credit sale of goods - Sphinx Trading,5000,Cost of Goods Sold,4292,0
+J287,2025-08-12,Regular,INV-0117,Sphinx Trading,Credit sale of goods - Sphinx Trading,1200,Inventory,0,4292
+J288,2025-08-12,Regular,INV-0118,Oasis Solutions,Cash sale of goods - Oasis Solutions,1000,Cash and Bank,43570,0
+J288,2025-08-12,Regular,INV-0118,Oasis Solutions,Cash sale of goods - Oasis Solutions,4000,Sales Revenue,0,43570
+J288,2025-08-12,Regular,INV-0118,Oasis Solutions,Cash sale of goods - Oasis Solutions,5000,Cost of Goods Sold,28173,0
+J288,2025-08-12,Regular,INV-0118,Oasis Solutions,Cash sale of goods - Oasis Solutions,1200,Inventory,0,28173
+J289,2025-08-13,Regular,INV-0119,Pyramid Office Supplies,Credit sale of services - Pyramid Office Supplies,1100,Accounts Receivable,6640,0
+J289,2025-08-13,Regular,INV-0119,Pyramid Office Supplies,Credit sale of services - Pyramid Office Supplies,4100,Service Revenue,0,6640
+J290,2025-08-13,Regular,INV-0120,Nile Systems,Credit sale of goods - Nile Systems,1100,Accounts Receivable,11670,0
+J290,2025-08-13,Regular,INV-0120,Nile Systems,Credit sale of goods - Nile Systems,4000,Sales Revenue,0,11670
+J290,2025-08-13,Regular,INV-0120,Nile Systems,Credit sale of goods - Nile Systems,5000,Cost of Goods Sold,8453,0
+J290,2025-08-13,Regular,INV-0120,Nile Systems,Credit sale of goods - Nile Systems,1200,Inventory,0,8453
+J291,2025-08-13,Regular,INV-0121,Horus Computers,Credit sale of goods - Horus Computers,1100,Accounts Receivable,36930,0
+J291,2025-08-13,Regular,INV-0121,Horus Computers,Credit sale of goods - Horus Computers,4000,Sales Revenue,0,36930
+J291,2025-08-13,Regular,INV-0121,Horus Computers,Credit sale of goods - Horus Computers,5000,Cost of Goods Sold,25293,0
+J291,2025-08-13,Regular,INV-0121,Horus Computers,Credit sale of goods - Horus Computers,1200,Inventory,0,25293
+J292,2025-08-14,Regular,INV-0122,Pyramid Office Supplies,Credit sale of goods - Pyramid Office Supplies,1100,Accounts Receivable,28080,0
+J292,2025-08-14,Regular,INV-0122,Pyramid Office Supplies,Credit sale of goods - Pyramid Office Supplies,4000,Sales Revenue,0,28080
+J292,2025-08-14,Regular,INV-0122,Pyramid Office Supplies,Credit sale of goods - Pyramid Office Supplies,5000,Cost of Goods Sold,18023,0
+J292,2025-08-14,Regular,INV-0122,Pyramid Office Supplies,Credit sale of goods - Pyramid Office Supplies,1200,Inventory,0,18023
+J293,2025-08-14,Regular,INV-0123,Pyramid Solutions,Cash sale of goods - Pyramid Solutions,1000,Cash and Bank,52810,0
+J293,2025-08-14,Regular,INV-0123,Pyramid Solutions,Cash sale of goods - Pyramid Solutions,4000,Sales Revenue,0,52810
+J293,2025-08-14,Regular,INV-0123,Pyramid Solutions,Cash sale of goods - Pyramid Solutions,5000,Cost of Goods Sold,39650,0
+J293,2025-08-14,Regular,INV-0123,Pyramid Solutions,Cash sale of goods - Pyramid Solutions,1200,Inventory,0,39650
+J294,2025-08-17,Regular,INV-0094,Pyramid Electronics,Collection of INV-0094 from Pyramid Electronics,1000,Cash and Bank,8730,0
+J294,2025-08-17,Regular,INV-0094,Pyramid Electronics,Collection of INV-0094 from Pyramid Electronics,1100,Accounts Receivable,0,8730
+J295,2025-08-17,Regular,INV-0095,Horus Trading,Collection of INV-0095 from Horus Trading,1000,Cash and Bank,6110,0
+J295,2025-08-17,Regular,INV-0095,Horus Trading,Collection of INV-0095 from Horus Trading,1100,Accounts Receivable,0,6110
+J296,2025-08-17,Regular,INV-0097,Horus Electronics,Collection of INV-0097 from Horus Electronics,1000,Cash and Bank,14470,0
+J296,2025-08-17,Regular,INV-0097,Horus Electronics,Collection of INV-0097 from Horus Electronics,1100,Accounts Receivable,0,14470
+J297,2025-08-17,Regular,INV-0111,Giza Computers,Collection of INV-0111 from Giza Computers,1000,Cash and Bank,32560,0
+J297,2025-08-17,Regular,INV-0111,Giza Computers,Collection of INV-0111 from Giza Computers,1100,Accounts Receivable,0,32560
+J298,2025-08-17,Regular,PO-020,Prime Accessories Ltd,Payment of PO-020 to Prime Accessories Ltd,2000,Accounts Payable,203900,0
+J298,2025-08-17,Regular,PO-020,Prime Accessories Ltd,Payment of PO-020 to Prime Accessories Ltd,1000,Cash and Bank,0,203900
+J299,2025-08-18,Regular,INV-0124,Nile Trading,Credit sale of goods - Nile Trading,1100,Accounts Receivable,102940,0
+J299,2025-08-18,Regular,INV-0124,Nile Trading,Credit sale of goods - Nile Trading,4000,Sales Revenue,0,102940
+J299,2025-08-18,Regular,INV-0124,Nile Trading,Credit sale of goods - Nile Trading,5000,Cost of Goods Sold,70421,0
+J299,2025-08-18,Regular,INV-0124,Nile Trading,Credit sale of goods - Nile Trading,1200,Inventory,0,70421
+J300,2025-08-19,Regular,INV-0125,Al Nour Computers,Cash sale of goods - Al Nour Computers,1000,Cash and Bank,32340,0
+J300,2025-08-19,Regular,INV-0125,Al Nour Computers,Cash sale of goods - Al Nour Computers,4000,Sales Revenue,0,32340
+J300,2025-08-19,Regular,INV-0125,Al Nour Computers,Cash sale of goods - Al Nour Computers,5000,Cost of Goods Sold,20700,0
+J300,2025-08-19,Regular,INV-0125,Al Nour Computers,Cash sale of goods - Al Nour Computers,1200,Inventory,0,20700
+J301,2025-08-19,Regular,PO-021,Prime Accessories Ltd,Payment of PO-021 to Prime Accessories Ltd,2000,Accounts Payable,196900,0
+J301,2025-08-19,Regular,PO-021,Prime Accessories Ltd,Payment of PO-021 to Prime Accessories Ltd,1000,Cash and Bank,0,196900
+J302,2025-08-20,Regular,INV-0126,Delta Systems,Cash sale of services - Delta Systems,1000,Cash and Bank,6750,0
+J302,2025-08-20,Regular,INV-0126,Delta Systems,Cash sale of services - Delta Systems,4100,Service Revenue,0,6750
+J303,2025-08-21,Regular,INV-0127,Nile Systems,Credit sale of goods - Nile Systems,1100,Accounts Receivable,22680,0
+J303,2025-08-21,Regular,INV-0127,Nile Systems,Credit sale of goods - Nile Systems,4000,Sales Revenue,0,22680
+J303,2025-08-21,Regular,INV-0127,Nile Systems,Credit sale of goods - Nile Systems,5000,Cost of Goods Sold,14365,0
+J303,2025-08-21,Regular,INV-0127,Nile Systems,Credit sale of goods - Nile Systems,1200,Inventory,0,14365
+J304,2025-08-24,Regular,PO-024,TechSource Distribution,Inventory purchase on credit - TechSource Distribution,1200,Inventory,85500,0
+J304,2025-08-24,Regular,PO-024,TechSource Distribution,Inventory purchase on credit - TechSource Distribution,2000,Accounts Payable,0,85500
+J305,2025-08-24,Regular,INV-0128,Al Nour Electronics,Credit sale of goods - Al Nour Electronics,1100,Accounts Receivable,24110,0
+J305,2025-08-24,Regular,INV-0128,Al Nour Electronics,Credit sale of goods - Al Nour Electronics,4000,Sales Revenue,0,24110
+J305,2025-08-24,Regular,INV-0128,Al Nour Electronics,Credit sale of goods - Al Nour Electronics,5000,Cost of Goods Sold,14530,0
+J305,2025-08-24,Regular,INV-0128,Al Nour Electronics,Credit sale of goods - Al Nour Electronics,1200,Inventory,0,14530
+J306,2025-08-24,Regular,INV-0110,Sphinx Trading,Collection of INV-0110 from Sphinx Trading,1000,Cash and Bank,44370,0
+J306,2025-08-24,Regular,INV-0110,Sphinx Trading,Collection of INV-0110 from Sphinx Trading,1100,Accounts Receivable,0,44370
+J307,2025-08-25,Regular,UTIL-08,Utilities company,"Electricity, water and internet - August",6200,Utilities Expense,9760,0
+J307,2025-08-25,Regular,UTIL-08,Utilities company,"Electricity, water and internet - August",1000,Cash and Bank,0,9760
+J308,2025-08-25,Regular,MISC-08,,Cleaning and maintenance,6600,Office and Miscellaneous Expense,3790,0
+J308,2025-08-25,Regular,MISC-08,,Cleaning and maintenance,1000,Cash and Bank,0,3790
+J309,2025-08-26,Regular,INV-0098,Horus Trading,Collection of INV-0098 from Horus Trading,1000,Cash and Bank,19240,0
+J309,2025-08-26,Regular,INV-0098,Horus Trading,Collection of INV-0098 from Horus Trading,1100,Accounts Receivable,0,19240
+J310,2025-08-27,Regular,INV-0129,Sphinx Trading,Cash sale of goods - Sphinx Trading,1000,Cash and Bank,29760,0
+J310,2025-08-27,Regular,INV-0129,Sphinx Trading,Cash sale of goods - Sphinx Trading,4000,Sales Revenue,0,29760
+J310,2025-08-27,Regular,INV-0129,Sphinx Trading,Cash sale of goods - Sphinx Trading,5000,Cost of Goods Sold,19959,0
+J310,2025-08-27,Regular,INV-0129,Sphinx Trading,Cash sale of goods - Sphinx Trading,1200,Inventory,0,19959
+J311,2025-08-27,Regular,INV-0130,Oasis Trading,Credit sale of goods - Oasis Trading,1100,Accounts Receivable,36840,0
+J311,2025-08-27,Regular,INV-0130,Oasis Trading,Credit sale of goods - Oasis Trading,4000,Sales Revenue,0,36840
+J311,2025-08-27,Regular,INV-0130,Oasis Trading,Credit sale of goods - Oasis Trading,5000,Cost of Goods Sold,23189,0
+J311,2025-08-27,Regular,INV-0130,Oasis Trading,Credit sale of goods - Oasis Trading,1200,Inventory,0,23189
+J312,2025-08-28,Regular,INV-0131,Al Nour Electronics,Credit sale of goods - Al Nour Electronics,1100,Accounts Receivable,13100,0
+J312,2025-08-28,Regular,INV-0131,Al Nour Electronics,Credit sale of goods - Al Nour Electronics,4000,Sales Revenue,0,13100
+J312,2025-08-28,Regular,INV-0131,Al Nour Electronics,Credit sale of goods - Al Nour Electronics,5000,Cost of Goods Sold,9817,0
+J312,2025-08-28,Regular,INV-0131,Al Nour Electronics,Credit sale of goods - Al Nour Electronics,1200,Inventory,0,9817
+J313,2025-08-28,Regular,INV-0132,Pyramid Electronics,Credit sale of services - Pyramid Electronics,1100,Accounts Receivable,8150,0
+J313,2025-08-28,Regular,INV-0132,Pyramid Electronics,Credit sale of services - Pyramid Electronics,4100,Service Revenue,0,8150
+J314,2025-08-28,Regular,INV-0133,Oasis Trading,Credit sale of goods - Oasis Trading,1100,Accounts Receivable,25220,0
+J314,2025-08-28,Regular,INV-0133,Oasis Trading,Credit sale of goods - Oasis Trading,4000,Sales Revenue,0,25220
+J314,2025-08-28,Regular,INV-0133,Oasis Trading,Credit sale of goods - Oasis Trading,5000,Cost of Goods Sold,18490,0
+J314,2025-08-28,Regular,INV-0133,Oasis Trading,Credit sale of goods - Oasis Trading,1200,Inventory,0,18490
+J315,2025-08-28,Regular,INV-0100,Nile Electronics,Collection of INV-0100 from Nile Electronics,1000,Cash and Bank,41070,0
+J315,2025-08-28,Regular,INV-0100,Nile Electronics,Collection of INV-0100 from Nile Electronics,1100,Accounts Receivable,0,41070
+J316,2025-08-28,Regular,SAL-08,,Salaries for August,6000,Salaries Expense,62000,0
+J316,2025-08-28,Regular,SAL-08,,Salaries for August,1000,Cash and Bank,0,62000
+J317,2025-08-31,Adjusting,ADJ-DEP-08,,Monthly depreciation of equipment,6400,Depreciation Expense,2500,0
+J317,2025-08-31,Adjusting,ADJ-DEP-08,,Monthly depreciation of equipment,1510,Accumulated Depreciation - Equipment,0,2500
+J318,2025-08-31,Adjusting,ADJ-RENT-08,,Rent expense for the month (from prepaid rent),6100,Rent Expense,12000,0
+J318,2025-08-31,Adjusting,ADJ-RENT-08,,Rent expense for the month (from prepaid rent),1300,Prepaid Rent,0,12000
+J319,2025-08-31,Regular,INT-08,National Bank,Monthly loan interest paid,6500,Interest Expense,1800,0
+J319,2025-08-31,Regular,INT-08,National Bank,Monthly loan interest paid,1000,Cash and Bank,0,1800
+J320,2025-09-01,Regular,INV-0134,Sphinx Electronics,Credit sale of goods - Sphinx Electronics,1100,Accounts Receivable,59770,0
+J320,2025-09-01,Regular,INV-0134,Sphinx Electronics,Credit sale of goods - Sphinx Electronics,4000,Sales Revenue,0,59770
+J320,2025-09-01,Regular,INV-0134,Sphinx Electronics,Credit sale of goods - Sphinx Electronics,5000,Cost of Goods Sold,44071,0
+J320,2025-09-01,Regular,INV-0134,Sphinx Electronics,Credit sale of goods - Sphinx Electronics,1200,Inventory,0,44071
+J321,2025-09-01,Regular,PO-022,Global Electronics Supply,Payment of PO-022 to Global Electronics Supply,2000,Accounts Payable,150200,0
+J321,2025-09-01,Regular,PO-022,Global Electronics Supply,Payment of PO-022 to Global Electronics Supply,1000,Cash and Bank,0,150200
+J322,2025-09-02,Regular,PO-025,Global Electronics Supply,Inventory purchase on credit - Global Electronics Supply,1200,Inventory,132200,0
+J322,2025-09-02,Regular,PO-025,Global Electronics Supply,Inventory purchase on credit - Global Electronics Supply,2000,Accounts Payable,0,132200
+J323,2025-09-02,Regular,INV-0135,Oasis Electronics,Credit sale of goods - Oasis Electronics,1100,Accounts Receivable,7790,0
+J323,2025-09-02,Regular,INV-0135,Oasis Electronics,Credit sale of goods - Oasis Electronics,4000,Sales Revenue,0,7790
+J323,2025-09-02,Regular,INV-0135,Oasis Electronics,Credit sale of goods - Oasis Electronics,5000,Cost of Goods Sold,5383,0
+J323,2025-09-02,Regular,INV-0135,Oasis Electronics,Credit sale of goods - Oasis Electronics,1200,Inventory,0,5383
+J324,2025-09-02,Regular,INV-0136,Nile Trading,Credit sale of goods - Nile Trading,1100,Accounts Receivable,13100,0
+J324,2025-09-02,Regular,INV-0136,Nile Trading,Credit sale of goods - Nile Trading,4000,Sales Revenue,0,13100
+J324,2025-09-02,Regular,INV-0136,Nile Trading,Credit sale of goods - Nile Trading,5000,Cost of Goods Sold,8460,0
+J324,2025-09-02,Regular,INV-0136,Nile Trading,Credit sale of goods - Nile Trading,1200,Inventory,0,8460
+J325,2025-09-02,Regular,INV-0137,Pyramid Office Supplies,Cash sale of goods - Pyramid Office Supplies,1000,Cash and Bank,9260,0
+J325,2025-09-02,Regular,INV-0137,Pyramid Office Supplies,Cash sale of goods - Pyramid Office Supplies,4000,Sales Revenue,0,9260
+J325,2025-09-02,Regular,INV-0137,Pyramid Office Supplies,Cash sale of goods - Pyramid Office Supplies,5000,Cost of Goods Sold,6328,0
+J325,2025-09-02,Regular,INV-0137,Pyramid Office Supplies,Cash sale of goods - Pyramid Office Supplies,1200,Inventory,0,6328
+J326,2025-09-02,Regular,INV-0101,Nile Systems,Collection of INV-0101 from Nile Systems,1000,Cash and Bank,22690,0
+J326,2025-09-02,Regular,INV-0101,Nile Systems,Collection of INV-0101 from Nile Systems,1100,Accounts Receivable,0,22690
+J327,2025-09-03,Regular,INV-0113,Pyramid Electronics,Collection of INV-0113 from Pyramid Electronics,1000,Cash and Bank,28190,0
+J327,2025-09-03,Regular,INV-0113,Pyramid Electronics,Collection of INV-0113 from Pyramid Electronics,1100,Accounts Receivable,0,28190
+J328,2025-09-04,Regular,INV-0121,Horus Computers,Collection of INV-0121 from Horus Computers,1000,Cash and Bank,36930,0
+J328,2025-09-04,Regular,INV-0121,Horus Computers,Collection of INV-0121 from Horus Computers,1100,Accounts Receivable,0,36930
+J329,2025-09-07,Regular,INV-0105,Giza Office Supplies,Collection of INV-0105 from Giza Office Supplies,1000,Cash and Bank,34310,0
+J329,2025-09-07,Regular,INV-0105,Giza Office Supplies,Collection of INV-0105 from Giza Office Supplies,1100,Accounts Receivable,0,34310
+J330,2025-09-08,Regular,INV-0138,Nile Systems,Credit sale of goods - Nile Systems,1100,Accounts Receivable,27080,0
+J330,2025-09-08,Regular,INV-0138,Nile Systems,Credit sale of goods - Nile Systems,4000,Sales Revenue,0,27080
+J330,2025-09-08,Regular,INV-0138,Nile Systems,Credit sale of goods - Nile Systems,5000,Cost of Goods Sold,17324,0
+J330,2025-09-08,Regular,INV-0138,Nile Systems,Credit sale of goods - Nile Systems,1200,Inventory,0,17324
+J331,2025-09-09,Regular,INV-0120,Nile Systems,Collection of INV-0120 from Nile Systems,1000,Cash and Bank,11670,0
+J331,2025-09-09,Regular,INV-0120,Nile Systems,Collection of INV-0120 from Nile Systems,1100,Accounts Receivable,0,11670
+J332,2025-09-09,Regular,INV-0122,Pyramid Office Supplies,Collection of INV-0122 from Pyramid Office Supplies,1000,Cash and Bank,28080,0
+J332,2025-09-09,Regular,INV-0122,Pyramid Office Supplies,Collection of INV-0122 from Pyramid Office Supplies,1100,Accounts Receivable,0,28080
+J333,2025-09-10,Regular,INV-0139,Sphinx Office Supplies,Credit sale of services - Sphinx Office Supplies,1100,Accounts Receivable,3560,0
+J333,2025-09-10,Regular,INV-0139,Sphinx Office Supplies,Credit sale of services - Sphinx Office Supplies,4100,Service Revenue,0,3560
+J334,2025-09-10,Regular,INV-0140,Sphinx Office Supplies,Cash sale of goods - Sphinx Office Supplies,1000,Cash and Bank,19940,0
+J334,2025-09-10,Regular,INV-0140,Sphinx Office Supplies,Cash sale of goods - Sphinx Office Supplies,4000,Sales Revenue,0,19940
+J334,2025-09-10,Regular,INV-0140,Sphinx Office Supplies,Cash sale of goods - Sphinx Office Supplies,5000,Cost of Goods Sold,12518,0
+J334,2025-09-10,Regular,INV-0140,Sphinx Office Supplies,Cash sale of goods - Sphinx Office Supplies,1200,Inventory,0,12518
+J335,2025-09-11,Regular,INV-0141,Nile Trading,Credit sale of goods - Nile Trading,1100,Accounts Receivable,13110,0
+J335,2025-09-11,Regular,INV-0141,Nile Trading,Credit sale of goods - Nile Trading,4000,Sales Revenue,0,13110
+J335,2025-09-11,Regular,INV-0141,Nile Trading,Credit sale of goods - Nile Trading,5000,Cost of Goods Sold,8754,0
+J335,2025-09-11,Regular,INV-0141,Nile Trading,Credit sale of goods - Nile Trading,1200,Inventory,0,8754
+J336,2025-09-14,Regular,PO-026,Eastern Components Co,Inventory purchase on credit - Eastern Components Co,1200,Inventory,39000,0
+J336,2025-09-14,Regular,PO-026,Eastern Components Co,Inventory purchase on credit - Eastern Components Co,2000,Accounts Payable,0,39000
+J337,2025-09-14,Regular,INV-0142,Pyramid Solutions,Cash sale of goods - Pyramid Solutions,1000,Cash and Bank,19360,0
+J337,2025-09-14,Regular,INV-0142,Pyramid Solutions,Cash sale of goods - Pyramid Solutions,4000,Sales Revenue,0,19360
+J337,2025-09-14,Regular,INV-0142,Pyramid Solutions,Cash sale of goods - Pyramid Solutions,5000,Cost of Goods Sold,13874,0
+J337,2025-09-14,Regular,INV-0142,Pyramid Solutions,Cash sale of goods - Pyramid Solutions,1200,Inventory,0,13874
+J338,2025-09-14,Regular,INV-0143,Oasis Electronics,Credit sale of goods - Oasis Electronics,1100,Accounts Receivable,18480,0
+J338,2025-09-14,Regular,INV-0143,Oasis Electronics,Credit sale of goods - Oasis Electronics,4000,Sales Revenue,0,18480
+J338,2025-09-14,Regular,INV-0143,Oasis Electronics,Credit sale of goods - Oasis Electronics,5000,Cost of Goods Sold,13125,0
+J338,2025-09-14,Regular,INV-0143,Oasis Electronics,Credit sale of goods - Oasis Electronics,1200,Inventory,0,13125
+J339,2025-09-14,Regular,INV-0099,Pyramid Solutions,Collection of INV-0099 from Pyramid Solutions,1000,Cash and Bank,7370,0
+J339,2025-09-14,Regular,INV-0099,Pyramid Solutions,Collection of INV-0099 from Pyramid Solutions,1100,Accounts Receivable,0,7370
+J340,2025-09-14,Regular,INV-0109,Sphinx Office Supplies,Collection of INV-0109 from Sphinx Office Supplies,1000,Cash and Bank,25420,0
+J340,2025-09-14,Regular,INV-0109,Sphinx Office Supplies,Collection of INV-0109 from Sphinx Office Supplies,1100,Accounts Receivable,0,25420
+J341,2025-09-14,Regular,INV-0130,Oasis Trading,Collection of INV-0130 from Oasis Trading,1000,Cash and Bank,36840,0
+J341,2025-09-14,Regular,INV-0130,Oasis Trading,Collection of INV-0130 from Oasis Trading,1100,Accounts Receivable,0,36840
+J342,2025-09-14,Regular,PO-023,Prime Accessories Ltd,Payment of PO-023 to Prime Accessories Ltd,2000,Accounts Payable,38600,0
+J342,2025-09-14,Regular,PO-023,Prime Accessories Ltd,Payment of PO-023 to Prime Accessories Ltd,1000,Cash and Bank,0,38600
+J343,2025-09-15,Regular,RENT-4,,Shop rent paid in advance for the next 3 months,1300,Prepaid Rent,36000,0
+J343,2025-09-15,Regular,RENT-4,,Shop rent paid in advance for the next 3 months,1000,Cash and Bank,0,36000
+J344,2025-09-15,Regular,INV-0144,Oasis Trading,Credit sale of services - Oasis Trading,1100,Accounts Receivable,7080,0
+J344,2025-09-15,Regular,INV-0144,Oasis Trading,Credit sale of services - Oasis Trading,4100,Service Revenue,0,7080
+J345,2025-09-15,Regular,MKT-09,Advertising agency,Marketing and advertising - September,6300,Marketing Expense,11700,0
+J345,2025-09-15,Regular,MKT-09,Advertising agency,Marketing and advertising - September,1000,Cash and Bank,0,11700
+J346,2025-09-16,Regular,INV-0145,Sphinx Electronics,Cash sale of services - Sphinx Electronics,1000,Cash and Bank,6340,0
+J346,2025-09-16,Regular,INV-0145,Sphinx Electronics,Cash sale of services - Sphinx Electronics,4100,Service Revenue,0,6340
+J347,2025-09-17,Regular,INV-0146,Sphinx Electronics,Credit sale of goods - Sphinx Electronics,1100,Accounts Receivable,42490,0
+J347,2025-09-17,Regular,INV-0146,Sphinx Electronics,Credit sale of goods - Sphinx Electronics,4000,Sales Revenue,0,42490
+J347,2025-09-17,Regular,INV-0146,Sphinx Electronics,Credit sale of goods - Sphinx Electronics,5000,Cost of Goods Sold,30143,0
+J347,2025-09-17,Regular,INV-0146,Sphinx Electronics,Credit sale of goods - Sphinx Electronics,1200,Inventory,0,30143
+J348,2025-09-17,Regular,INV-0115,Alex Systems,Collection of INV-0115 from Alex Systems,1000,Cash and Bank,8540,0
+J348,2025-09-17,Regular,INV-0115,Alex Systems,Collection of INV-0115 from Alex Systems,1100,Accounts Receivable,0,8540
+J349,2025-09-18,Regular,INV-0147,Nile Systems,Credit sale of services - Nile Systems,1100,Accounts Receivable,7180,0
+J349,2025-09-18,Regular,INV-0147,Nile Systems,Credit sale of services - Nile Systems,4100,Service Revenue,0,7180
+J350,2025-09-18,Regular,INV-0148,Al Nour Electronics,Credit sale of goods - Al Nour Electronics,1100,Accounts Receivable,22700,0
+J350,2025-09-18,Regular,INV-0148,Al Nour Electronics,Credit sale of goods - Al Nour Electronics,4000,Sales Revenue,0,22700
+J350,2025-09-18,Regular,INV-0148,Al Nour Electronics,Credit sale of goods - Al Nour Electronics,5000,Cost of Goods Sold,16098,0
+J350,2025-09-18,Regular,INV-0148,Al Nour Electronics,Credit sale of goods - Al Nour Electronics,1200,Inventory,0,16098
+J351,2025-09-18,Regular,INV-0149,Horus Electronics,Credit sale of goods - Horus Electronics,1100,Accounts Receivable,5840,0
+J351,2025-09-18,Regular,INV-0149,Horus Electronics,Credit sale of goods - Horus Electronics,4000,Sales Revenue,0,5840
+J351,2025-09-18,Regular,INV-0149,Horus Electronics,Credit sale of goods - Horus Electronics,5000,Cost of Goods Sold,4356,0
+J351,2025-09-18,Regular,INV-0149,Horus Electronics,Credit sale of goods - Horus Electronics,1200,Inventory,0,4356
+J352,2025-09-21,Regular,INV-0150,Sphinx Computers,Credit sale of services - Sphinx Computers,1100,Accounts Receivable,2550,0
+J352,2025-09-21,Regular,INV-0150,Sphinx Computers,Credit sale of services - Sphinx Computers,4100,Service Revenue,0,2550
+J353,2025-09-21,Regular,INV-0151,Delta Computers,Credit sale of services - Delta Computers,1100,Accounts Receivable,6890,0
+J353,2025-09-21,Regular,INV-0151,Delta Computers,Credit sale of services - Delta Computers,4100,Service Revenue,0,6890
+J354,2025-09-21,Regular,INV-0107,Sphinx Office Supplies,Collection of INV-0107 from Sphinx Office Supplies,1000,Cash and Bank,23320,0
+J354,2025-09-21,Regular,INV-0107,Sphinx Office Supplies,Collection of INV-0107 from Sphinx Office Supplies,1100,Accounts Receivable,0,23320
+J355,2025-09-21,Regular,INV-0116,Nile Systems,Collection of INV-0116 from Nile Systems,1000,Cash and Bank,14110,0
+J355,2025-09-21,Regular,INV-0116,Nile Systems,Collection of INV-0116 from Nile Systems,1100,Accounts Receivable,0,14110
+J356,2025-09-21,Regular,INV-0117,Sphinx Trading,Collection of INV-0117 from Sphinx Trading,1000,Cash and Bank,6980,0
+J356,2025-09-21,Regular,INV-0117,Sphinx Trading,Collection of INV-0117 from Sphinx Trading,1100,Accounts Receivable,0,6980
+J357,2025-09-22,Regular,PO-027,Global Electronics Supply,Inventory purchase on credit - Global Electronics Supply,1200,Inventory,55000,0
+J357,2025-09-22,Regular,PO-027,Global Electronics Supply,Inventory purchase on credit - Global Electronics Supply,2000,Accounts Payable,0,55000
+J358,2025-09-23,Regular,INV-0152,Nile Trading,Cash sale of goods - Nile Trading,1000,Cash and Bank,11370,0
+J358,2025-09-23,Regular,INV-0152,Nile Trading,Cash sale of goods - Nile Trading,4000,Sales Revenue,0,11370
+J358,2025-09-23,Regular,INV-0152,Nile Trading,Cash sale of goods - Nile Trading,5000,Cost of Goods Sold,7849,0
+J358,2025-09-23,Regular,INV-0152,Nile Trading,Cash sale of goods - Nile Trading,1200,Inventory,0,7849
+J359,2025-09-24,Regular,INV-0153,Horus Computers,Credit sale of goods - Horus Computers,1100,Accounts Receivable,52070,0
+J359,2025-09-24,Regular,INV-0153,Horus Computers,Credit sale of goods - Horus Computers,4000,Sales Revenue,0,52070
+J359,2025-09-24,Regular,INV-0153,Horus Computers,Credit sale of goods - Horus Computers,5000,Cost of Goods Sold,39250,0
+J359,2025-09-24,Regular,INV-0153,Horus Computers,Credit sale of goods - Horus Computers,1200,Inventory,0,39250
+J360,2025-09-24,Regular,INV-0154,Sphinx Electronics,Cash sale of goods - Sphinx Electronics,1000,Cash and Bank,3000,0
+J360,2025-09-24,Regular,INV-0154,Sphinx Electronics,Cash sale of goods - Sphinx Electronics,4000,Sales Revenue,0,3000
+J360,2025-09-24,Regular,INV-0154,Sphinx Electronics,Cash sale of goods - Sphinx Electronics,5000,Cost of Goods Sold,2159,0
+J360,2025-09-24,Regular,INV-0154,Sphinx Electronics,Cash sale of goods - Sphinx Electronics,1200,Inventory,0,2159
+J361,2025-09-24,Regular,INV-0119,Pyramid Office Supplies,Collection of INV-0119 from Pyramid Office Supplies,1000,Cash and Bank,6640,0
+J361,2025-09-24,Regular,INV-0119,Pyramid Office Supplies,Collection of INV-0119 from Pyramid Office Supplies,1100,Accounts Receivable,0,6640
+J362,2025-09-25,Regular,INV-0155,Oasis Trading,Credit sale of goods - Oasis Trading,1100,Accounts Receivable,46760,0
+J362,2025-09-25,Regular,INV-0155,Oasis Trading,Credit sale of goods - Oasis Trading,4000,Sales Revenue,0,46760
+J362,2025-09-25,Regular,INV-0155,Oasis Trading,Credit sale of goods - Oasis Trading,5000,Cost of Goods Sold,28375,0
+J362,2025-09-25,Regular,INV-0155,Oasis Trading,Credit sale of goods - Oasis Trading,1200,Inventory,0,28375
+J363,2025-09-25,Regular,INV-0134,Sphinx Electronics,Collection of INV-0134 from Sphinx Electronics,1000,Cash and Bank,59770,0
+J363,2025-09-25,Regular,INV-0134,Sphinx Electronics,Collection of INV-0134 from Sphinx Electronics,1100,Accounts Receivable,0,59770
+J364,2025-09-25,Regular,UTIL-09,Utilities company,"Electricity, water and internet - September",6200,Utilities Expense,8700,0
+J364,2025-09-25,Regular,UTIL-09,Utilities company,"Electricity, water and internet - September",1000,Cash and Bank,0,8700
+J365,2025-09-25,Regular,MISC-09,,Cleaning and maintenance,6600,Office and Miscellaneous Expense,2160,0
+J365,2025-09-25,Regular,MISC-09,,Cleaning and maintenance,1000,Cash and Bank,0,2160
+J366,2025-09-28,Regular,INV-0156,Horus Electronics,Credit sale of goods - Horus Electronics,1100,Accounts Receivable,35740,0
+J366,2025-09-28,Regular,INV-0156,Horus Electronics,Credit sale of goods - Horus Electronics,4000,Sales Revenue,0,35740
+J366,2025-09-28,Regular,INV-0156,Horus Electronics,Credit sale of goods - Horus Electronics,5000,Cost of Goods Sold,26033,0
+J366,2025-09-28,Regular,INV-0156,Horus Electronics,Credit sale of goods - Horus Electronics,1200,Inventory,0,26033
+J367,2025-09-28,Regular,INV-0157,Al Nour Computers,Cash sale of goods - Al Nour Computers,1000,Cash and Bank,15840,0
+J367,2025-09-28,Regular,INV-0157,Al Nour Computers,Cash sale of goods - Al Nour Computers,4000,Sales Revenue,0,15840
+J367,2025-09-28,Regular,INV-0157,Al Nour Computers,Cash sale of goods - Al Nour Computers,5000,Cost of Goods Sold,10241,0
+J367,2025-09-28,Regular,INV-0157,Al Nour Computers,Cash sale of goods - Al Nour Computers,1200,Inventory,0,10241
+J368,2025-09-28,Regular,INV-0143,Oasis Electronics,Collection of INV-0143 from Oasis Electronics,1000,Cash and Bank,18480,0
+J368,2025-09-28,Regular,INV-0143,Oasis Electronics,Collection of INV-0143 from Oasis Electronics,1100,Accounts Receivable,0,18480
+J369,2025-09-28,Regular,PO-024,TechSource Distribution,Payment of PO-024 to TechSource Distribution,2000,Accounts Payable,85500,0
+J369,2025-09-28,Regular,PO-024,TechSource Distribution,Payment of PO-024 to TechSource Distribution,1000,Cash and Bank,0,85500
+J370,2025-09-28,Regular,SAL-09,,Salaries for September,6000,Salaries Expense,62000,0
+J370,2025-09-28,Regular,SAL-09,,Salaries for September,1000,Cash and Bank,0,62000
+J371,2025-09-29,Regular,INV-0158,Nile Systems,Credit sale of goods - Nile Systems,1100,Accounts Receivable,13040,0
+J371,2025-09-29,Regular,INV-0158,Nile Systems,Credit sale of goods - Nile Systems,4000,Sales Revenue,0,13040
+J371,2025-09-29,Regular,INV-0158,Nile Systems,Credit sale of goods - Nile Systems,5000,Cost of Goods Sold,7915,0
+J371,2025-09-29,Regular,INV-0158,Nile Systems,Credit sale of goods - Nile Systems,1200,Inventory,0,7915
+J372,2025-09-30,Regular,INV-0124,Nile Trading,Collection of INV-0124 from Nile Trading,1000,Cash and Bank,102940,0
+J372,2025-09-30,Regular,INV-0124,Nile Trading,Collection of INV-0124 from Nile Trading,1100,Accounts Receivable,0,102940
+J373,2025-09-30,Adjusting,ADJ-DEP-09,,Monthly depreciation of equipment,6400,Depreciation Expense,2500,0
+J373,2025-09-30,Adjusting,ADJ-DEP-09,,Monthly depreciation of equipment,1510,Accumulated Depreciation - Equipment,0,2500
+J374,2025-09-30,Adjusting,ADJ-RENT-09,,Rent expense for the month (from prepaid rent),6100,Rent Expense,12000,0
+J374,2025-09-30,Adjusting,ADJ-RENT-09,,Rent expense for the month (from prepaid rent),1300,Prepaid Rent,0,12000
+J375,2025-09-30,Regular,INT-09,National Bank,Monthly loan interest paid,6500,Interest Expense,1800,0
+J375,2025-09-30,Regular,INT-09,National Bank,Monthly loan interest paid,1000,Cash and Bank,0,1800
+J376,2025-09-30,Regular,LOANPAY-09,National Bank,Loan principal repayment,2500,Bank Loan Payable,20000,0
+J376,2025-09-30,Regular,LOANPAY-09,National Bank,Loan principal repayment,1000,Cash and Bank,0,20000
+J377,2025-10-01,Regular,INV-0159,Delta Computers,Credit sale of goods - Delta Computers,1100,Accounts Receivable,26020,0
+J377,2025-10-01,Regular,INV-0159,Delta Computers,Credit sale of goods - Delta Computers,4000,Sales Revenue,0,26020
+J377,2025-10-01,Regular,INV-0159,Delta Computers,Credit sale of goods - Delta Computers,5000,Cost of Goods Sold,18276,0
+J377,2025-10-01,Regular,INV-0159,Delta Computers,Credit sale of goods - Delta Computers,1200,Inventory,0,18276
+J378,2025-10-01,Regular,INV-0135,Oasis Electronics,Collection of INV-0135 from Oasis Electronics,1000,Cash and Bank,7790,0
+J378,2025-10-01,Regular,INV-0135,Oasis Electronics,Collection of INV-0135 from Oasis Electronics,1100,Accounts Receivable,0,7790
+J379,2025-10-02,Regular,PO-028,Prime Accessories Ltd,Inventory purchase on credit - Prime Accessories Ltd,1200,Inventory,51600,0
+J379,2025-10-02,Regular,PO-028,Prime Accessories Ltd,Inventory purchase on credit - Prime Accessories Ltd,2000,Accounts Payable,0,51600
+J380,2025-10-02,Regular,INV-0114,Sphinx Office Supplies,Collection of INV-0114 from Sphinx Office Supplies,1000,Cash and Bank,11960,0
+J380,2025-10-02,Regular,INV-0114,Sphinx Office Supplies,Collection of INV-0114 from Sphinx Office Supplies,1100,Accounts Receivable,0,11960
+J381,2025-10-05,Regular,PO-025,Global Electronics Supply,Payment of PO-025 to Global Electronics Supply,2000,Accounts Payable,132200,0
+J381,2025-10-05,Regular,PO-025,Global Electronics Supply,Payment of PO-025 to Global Electronics Supply,1000,Cash and Bank,0,132200
+J382,2025-10-05,Regular,MISC-10,,Bank charges,6600,Office and Miscellaneous Expense,2440,0
+J382,2025-10-05,Regular,MISC-10,,Bank charges,1000,Cash and Bank,0,2440
+J383,2025-10-06,Regular,INV-0160,Nile Trading,Cash sale of goods - Nile Trading,1000,Cash and Bank,26350,0
+J383,2025-10-06,Regular,INV-0160,Nile Trading,Cash sale of goods - Nile Trading,4000,Sales Revenue,0,26350
+J383,2025-10-06,Regular,INV-0160,Nile Trading,Cash sale of goods - Nile Trading,5000,Cost of Goods Sold,18965,0
+J383,2025-10-06,Regular,INV-0160,Nile Trading,Cash sale of goods - Nile Trading,1200,Inventory,0,18965
+J384,2025-10-08,Regular,INV-0161,Oasis Solutions,Credit sale of goods - Oasis Solutions,1100,Accounts Receivable,14320,0
+J384,2025-10-08,Regular,INV-0161,Oasis Solutions,Credit sale of goods - Oasis Solutions,4000,Sales Revenue,0,14320
+J384,2025-10-08,Regular,INV-0161,Oasis Solutions,Credit sale of goods - Oasis Solutions,5000,Cost of Goods Sold,9576,0
+J384,2025-10-08,Regular,INV-0161,Oasis Solutions,Credit sale of goods - Oasis Solutions,1200,Inventory,0,9576
+J385,2025-10-08,Regular,INV-0138,Nile Systems,Collection of INV-0138 from Nile Systems,1000,Cash and Bank,27080,0
+J385,2025-10-08,Regular,INV-0138,Nile Systems,Collection of INV-0138 from Nile Systems,1100,Accounts Receivable,0,27080
+J386,2025-10-12,Regular,PO-029,Prime Accessories Ltd,Inventory purchase on credit - Prime Accessories Ltd,1200,Inventory,54500,0
+J386,2025-10-12,Regular,PO-029,Prime Accessories Ltd,Inventory purchase on credit - Prime Accessories Ltd,2000,Accounts Payable,0,54500
+J387,2025-10-12,Regular,INV-0127,Nile Systems,Collection of INV-0127 from Nile Systems,1000,Cash and Bank,22680,0
+J387,2025-10-12,Regular,INV-0127,Nile Systems,Collection of INV-0127 from Nile Systems,1100,Accounts Receivable,0,22680
+J388,2025-10-12,Regular,INV-0131,Al Nour Electronics,Collection of INV-0131 from Al Nour Electronics,1000,Cash and Bank,13100,0
+J388,2025-10-12,Regular,INV-0131,Al Nour Electronics,Collection of INV-0131 from Al Nour Electronics,1100,Accounts Receivable,0,13100
+J389,2025-10-12,Regular,INV-0133,Oasis Trading,Collection of INV-0133 from Oasis Trading,1000,Cash and Bank,25220,0
+J389,2025-10-12,Regular,INV-0133,Oasis Trading,Collection of INV-0133 from Oasis Trading,1100,Accounts Receivable,0,25220
+J390,2025-10-12,Regular,PO-026,Eastern Components Co,Payment of PO-026 to Eastern Components Co,2000,Accounts Payable,39000,0
+J390,2025-10-12,Regular,PO-026,Eastern Components Co,Payment of PO-026 to Eastern Components Co,1000,Cash and Bank,0,39000
+J391,2025-10-13,Regular,INV-0162,Delta Computers,Credit sale of services - Delta Computers,1100,Accounts Receivable,3050,0
+J391,2025-10-13,Regular,INV-0162,Delta Computers,Credit sale of services - Delta Computers,4100,Service Revenue,0,3050
+J392,2025-10-13,Regular,INV-0163,Oasis Electronics,Credit sale of goods - Oasis Electronics,1100,Accounts Receivable,7920,0
+J392,2025-10-13,Regular,INV-0163,Oasis Electronics,Credit sale of goods - Oasis Electronics,4000,Sales Revenue,0,7920
+J392,2025-10-13,Regular,INV-0163,Oasis Electronics,Credit sale of goods - Oasis Electronics,5000,Cost of Goods Sold,5421,0
+J392,2025-10-13,Regular,INV-0163,Oasis Electronics,Credit sale of goods - Oasis Electronics,1200,Inventory,0,5421
+J393,2025-10-13,Regular,MKT-10,Advertising agency,Marketing and advertising - October,6300,Marketing Expense,16700,0
+J393,2025-10-13,Regular,MKT-10,Advertising agency,Marketing and advertising - October,1000,Cash and Bank,0,16700
+J394,2025-10-14,Regular,INV-0164,Sphinx Trading,Credit sale of goods - Sphinx Trading,1100,Accounts Receivable,6710,0
+J394,2025-10-14,Regular,INV-0164,Sphinx Trading,Credit sale of goods - Sphinx Trading,4000,Sales Revenue,0,6710
+J394,2025-10-14,Regular,INV-0164,Sphinx Trading,Credit sale of goods - Sphinx Trading,5000,Cost of Goods Sold,5031,0
+J394,2025-10-14,Regular,INV-0164,Sphinx Trading,Credit sale of goods - Sphinx Trading,1200,Inventory,0,5031
+J395,2025-10-15,Regular,INV-0165,Nile Trading,Cash sale of goods - Nile Trading,1000,Cash and Bank,25780,0
+J395,2025-10-15,Regular,INV-0165,Nile Trading,Cash sale of goods - Nile Trading,4000,Sales Revenue,0,25780
+J395,2025-10-15,Regular,INV-0165,Nile Trading,Cash sale of goods - Nile Trading,5000,Cost of Goods Sold,17286,0
+J395,2025-10-15,Regular,INV-0165,Nile Trading,Cash sale of goods - Nile Trading,1200,Inventory,0,17286
+J396,2025-10-19,Regular,INV-0166,Pyramid Office Supplies,Credit sale of goods - Pyramid Office Supplies,1100,Accounts Receivable,27840,0
+J396,2025-10-19,Regular,INV-0166,Pyramid Office Supplies,Credit sale of goods - Pyramid Office Supplies,4000,Sales Revenue,0,27840
+J396,2025-10-19,Regular,INV-0166,Pyramid Office Supplies,Credit sale of goods - Pyramid Office Supplies,5000,Cost of Goods Sold,20701,0
+J396,2025-10-19,Regular,INV-0166,Pyramid Office Supplies,Credit sale of goods - Pyramid Office Supplies,1200,Inventory,0,20701
+J397,2025-10-19,Regular,INV-0139,Sphinx Office Supplies,Collection of INV-0139 from Sphinx Office Supplies,1000,Cash and Bank,3560,0
+J397,2025-10-19,Regular,INV-0139,Sphinx Office Supplies,Collection of INV-0139 from Sphinx Office Supplies,1100,Accounts Receivable,0,3560
+J398,2025-10-19,Regular,INV-0146,Sphinx Electronics,Collection of INV-0146 from Sphinx Electronics,1000,Cash and Bank,42490,0
+J398,2025-10-19,Regular,INV-0146,Sphinx Electronics,Collection of INV-0146 from Sphinx Electronics,1100,Accounts Receivable,0,42490
+J399,2025-10-20,Regular,INV-0132,Pyramid Electronics,Collection of INV-0132 from Pyramid Electronics,1000,Cash and Bank,8150,0
+J399,2025-10-20,Regular,INV-0132,Pyramid Electronics,Collection of INV-0132 from Pyramid Electronics,1100,Accounts Receivable,0,8150
+J400,2025-10-21,Regular,INV-0167,Horus Electronics,Cash sale of goods - Horus Electronics,1000,Cash and Bank,23120,0
+J400,2025-10-21,Regular,INV-0167,Horus Electronics,Cash sale of goods - Horus Electronics,4000,Sales Revenue,0,23120
+J400,2025-10-21,Regular,INV-0167,Horus Electronics,Cash sale of goods - Horus Electronics,5000,Cost of Goods Sold,16957,0
+J400,2025-10-21,Regular,INV-0167,Horus Electronics,Cash sale of goods - Horus Electronics,1200,Inventory,0,16957
+J401,2025-10-21,Regular,INV-0155,Oasis Trading,Collection of INV-0155 from Oasis Trading,1000,Cash and Bank,46760,0
+J401,2025-10-21,Regular,INV-0155,Oasis Trading,Collection of INV-0155 from Oasis Trading,1100,Accounts Receivable,0,46760
+J402,2025-10-21,Regular,INV-0156,Horus Electronics,Collection of INV-0156 from Horus Electronics,1000,Cash and Bank,35740,0
+J402,2025-10-21,Regular,INV-0156,Horus Electronics,Collection of INV-0156 from Horus Electronics,1100,Accounts Receivable,0,35740
+J403,2025-10-22,Regular,PO-030,Nile Imports,Inventory purchase on credit - Nile Imports,1200,Inventory,41200,0
+J403,2025-10-22,Regular,PO-030,Nile Imports,Inventory purchase on credit - Nile Imports,2000,Accounts Payable,0,41200
+J404,2025-10-22,Regular,PO-027,Global Electronics Supply,Payment of PO-027 to Global Electronics Supply,2000,Accounts Payable,55000,0
+J404,2025-10-22,Regular,PO-027,Global Electronics Supply,Payment of PO-027 to Global Electronics Supply,1000,Cash and Bank,0,55000
+J405,2025-10-23,Regular,INV-0168,Delta Systems,Credit sale of goods - Delta Systems,1100,Accounts Receivable,13100,0
+J405,2025-10-23,Regular,INV-0168,Delta Systems,Credit sale of goods - Delta Systems,4000,Sales Revenue,0,13100
+J405,2025-10-23,Regular,INV-0168,Delta Systems,Credit sale of goods - Delta Systems,5000,Cost of Goods Sold,8125,0
+J405,2025-10-23,Regular,INV-0168,Delta Systems,Credit sale of goods - Delta Systems,1200,Inventory,0,8125
+J406,2025-10-26,Regular,INV-0169,Oasis Solutions,Credit sale of goods - Oasis Solutions,1100,Accounts Receivable,56860,0
+J406,2025-10-26,Regular,INV-0169,Oasis Solutions,Credit sale of goods - Oasis Solutions,4000,Sales Revenue,0,56860
+J406,2025-10-26,Regular,INV-0169,Oasis Solutions,Credit sale of goods - Oasis Solutions,5000,Cost of Goods Sold,39660,0
+J406,2025-10-26,Regular,INV-0169,Oasis Solutions,Credit sale of goods - Oasis Solutions,1200,Inventory,0,39660
+J407,2025-10-26,Regular,INV-0128,Al Nour Electronics,Collection of INV-0128 from Al Nour Electronics,1000,Cash and Bank,24110,0
+J407,2025-10-26,Regular,INV-0128,Al Nour Electronics,Collection of INV-0128 from Al Nour Electronics,1100,Accounts Receivable,0,24110
+J408,2025-10-26,Regular,INV-0148,Al Nour Electronics,Collection of INV-0148 from Al Nour Electronics,1000,Cash and Bank,22700,0
+J408,2025-10-26,Regular,INV-0148,Al Nour Electronics,Collection of INV-0148 from Al Nour Electronics,1100,Accounts Receivable,0,22700
+J409,2025-10-26,Regular,UTIL-10,Utilities company,"Electricity, water and internet - October",6200,Utilities Expense,9330,0
+J409,2025-10-26,Regular,UTIL-10,Utilities company,"Electricity, water and internet - October",1000,Cash and Bank,0,9330
+J410,2025-10-27,Regular,INV-0170,Al Nour Computers,Credit sale of services - Al Nour Computers,1100,Accounts Receivable,1620,0
+J410,2025-10-27,Regular,INV-0170,Al Nour Computers,Credit sale of services - Al Nour Computers,4100,Service Revenue,0,1620
+J411,2025-10-27,Regular,INV-0136,Nile Trading,Collection of INV-0136 from Nile Trading,1000,Cash and Bank,13100,0
+J411,2025-10-27,Regular,INV-0136,Nile Trading,Collection of INV-0136 from Nile Trading,1100,Accounts Receivable,0,13100
+J412,2025-10-28,Regular,INV-0147,Nile Systems,Collection of INV-0147 from Nile Systems,1000,Cash and Bank,7180,0
+J412,2025-10-28,Regular,INV-0147,Nile Systems,Collection of INV-0147 from Nile Systems,1100,Accounts Receivable,0,7180
+J413,2025-10-28,Regular,SAL-10,,Salaries for October,6000,Salaries Expense,62000,0
+J413,2025-10-28,Regular,SAL-10,,Salaries for October,1000,Cash and Bank,0,62000
+J414,2025-10-29,Regular,INV-0171,Alex Systems,Credit sale of goods - Alex Systems,1100,Accounts Receivable,6280,0
+J414,2025-10-29,Regular,INV-0171,Alex Systems,Credit sale of goods - Alex Systems,4000,Sales Revenue,0,6280
+J414,2025-10-29,Regular,INV-0171,Alex Systems,Credit sale of goods - Alex Systems,5000,Cost of Goods Sold,3833,0
+J414,2025-10-29,Regular,INV-0171,Alex Systems,Credit sale of goods - Alex Systems,1200,Inventory,0,3833
+J415,2025-10-31,Adjusting,ADJ-DEP-10,,Monthly depreciation of equipment,6400,Depreciation Expense,2500,0
+J415,2025-10-31,Adjusting,ADJ-DEP-10,,Monthly depreciation of equipment,1510,Accumulated Depreciation - Equipment,0,2500
+J416,2025-10-31,Adjusting,ADJ-RENT-10,,Rent expense for the month (from prepaid rent),6100,Rent Expense,12000,0
+J416,2025-10-31,Adjusting,ADJ-RENT-10,,Rent expense for the month (from prepaid rent),1300,Prepaid Rent,0,12000
+J417,2025-10-31,Regular,INT-10,National Bank,Monthly loan interest paid,6500,Interest Expense,1600,0
+J417,2025-10-31,Regular,INT-10,National Bank,Monthly loan interest paid,1000,Cash and Bank,0,1600
+J418,2025-11-02,Regular,PO-031,Global Electronics Supply,Inventory purchase on credit - Global Electronics Supply,1200,Inventory,60000,0
+J418,2025-11-02,Regular,PO-031,Global Electronics Supply,Inventory purchase on credit - Global Electronics Supply,2000,Accounts Payable,0,60000
+J419,2025-11-02,Regular,INV-0141,Nile Trading,Collection of INV-0141 from Nile Trading,1000,Cash and Bank,13110,0
+J419,2025-11-02,Regular,INV-0141,Nile Trading,Collection of INV-0141 from Nile Trading,1100,Accounts Receivable,0,13110
+J420,2025-11-02,Regular,INV-0158,Nile Systems,Collection of INV-0158 from Nile Systems,1000,Cash and Bank,13040,0
+J420,2025-11-02,Regular,INV-0158,Nile Systems,Collection of INV-0158 from Nile Systems,1100,Accounts Receivable,0,13040
+J421,2025-11-02,Regular,PO-028,Prime Accessories Ltd,Payment of PO-028 to Prime Accessories Ltd,2000,Accounts Payable,51600,0
+J421,2025-11-02,Regular,PO-028,Prime Accessories Ltd,Payment of PO-028 to Prime Accessories Ltd,1000,Cash and Bank,0,51600
+J422,2025-11-03,Regular,INV-0172,Nile Electronics,Credit sale of goods - Nile Electronics,1100,Accounts Receivable,14660,0
+J422,2025-11-03,Regular,INV-0172,Nile Electronics,Credit sale of goods - Nile Electronics,4000,Sales Revenue,0,14660
+J422,2025-11-03,Regular,INV-0172,Nile Electronics,Credit sale of goods - Nile Electronics,5000,Cost of Goods Sold,9952,0
+J422,2025-11-03,Regular,INV-0172,Nile Electronics,Credit sale of goods - Nile Electronics,1200,Inventory,0,9952
+J423,2025-11-03,Regular,INV-0151,Delta Computers,Collection of INV-0151 from Delta Computers,1000,Cash and Bank,6890,0
+J423,2025-11-03,Regular,INV-0151,Delta Computers,Collection of INV-0151 from Delta Computers,1100,Accounts Receivable,0,6890
+J424,2025-11-03,Regular,INV-0153,Horus Computers,Collection of INV-0153 from Horus Computers,1000,Cash and Bank,52070,0
+J424,2025-11-03,Regular,INV-0153,Horus Computers,Collection of INV-0153 from Horus Computers,1100,Accounts Receivable,0,52070
+J425,2025-11-04,Regular,INV-0173,Oasis Trading,Credit sale of goods - Oasis Trading,1100,Accounts Receivable,10180,0
+J425,2025-11-04,Regular,INV-0173,Oasis Trading,Credit sale of goods - Oasis Trading,4000,Sales Revenue,0,10180
+J425,2025-11-04,Regular,INV-0173,Oasis Trading,Credit sale of goods - Oasis Trading,5000,Cost of Goods Sold,7122,0
+J425,2025-11-04,Regular,INV-0173,Oasis Trading,Credit sale of goods - Oasis Trading,1200,Inventory,0,7122
+J426,2025-11-04,Regular,INV-0174,Al Nour Electronics,Credit sale of services - Al Nour Electronics,1100,Accounts Receivable,5940,0
+J426,2025-11-04,Regular,INV-0174,Al Nour Electronics,Credit sale of services - Al Nour Electronics,4100,Service Revenue,0,5940
+J427,2025-11-04,Regular,INV-0175,Al Nour Computers,Cash sale of goods - Al Nour Computers,1000,Cash and Bank,30720,0
+J427,2025-11-04,Regular,INV-0175,Al Nour Computers,Cash sale of goods - Al Nour Computers,4000,Sales Revenue,0,30720
+J427,2025-11-04,Regular,INV-0175,Al Nour Computers,Cash sale of goods - Al Nour Computers,5000,Cost of Goods Sold,19058,0
+J427,2025-11-04,Regular,INV-0175,Al Nour Computers,Cash sale of goods - Al Nour Computers,1200,Inventory,0,19058
+J428,2025-11-09,Regular,INV-0176,Pyramid Solutions,Credit sale of goods - Pyramid Solutions,1100,Accounts Receivable,14100,0
+J428,2025-11-09,Regular,INV-0176,Pyramid Solutions,Credit sale of goods - Pyramid Solutions,4000,Sales Revenue,0,14100
+J428,2025-11-09,Regular,INV-0176,Pyramid Solutions,Credit sale of goods - Pyramid Solutions,5000,Cost of Goods Sold,8734,0
+J428,2025-11-09,Regular,INV-0176,Pyramid Solutions,Credit sale of goods - Pyramid Solutions,1200,Inventory,0,8734
+J429,2025-11-09,Regular,INV-0177,Oasis Solutions,Credit sale of goods - Oasis Solutions,1100,Accounts Receivable,14210,0
+J429,2025-11-09,Regular,INV-0177,Oasis Solutions,Credit sale of goods - Oasis Solutions,4000,Sales Revenue,0,14210
+J429,2025-11-09,Regular,INV-0177,Oasis Solutions,Credit sale of goods - Oasis Solutions,5000,Cost of Goods Sold,9636,0
+J429,2025-11-09,Regular,INV-0177,Oasis Solutions,Credit sale of goods - Oasis Solutions,1200,Inventory,0,9636
+J430,2025-11-09,Regular,INV-0149,Horus Electronics,Collection of INV-0149 from Horus Electronics,1000,Cash and Bank,5840,0
+J430,2025-11-09,Regular,INV-0149,Horus Electronics,Collection of INV-0149 from Horus Electronics,1100,Accounts Receivable,0,5840
+J431,2025-11-09,Regular,INV-0162,Delta Computers,Collection of INV-0162 from Delta Computers,1000,Cash and Bank,3050,0
+J431,2025-11-09,Regular,INV-0162,Delta Computers,Collection of INV-0162 from Delta Computers,1100,Accounts Receivable,0,3050
+J432,2025-11-09,Regular,INV-0168,Delta Systems,Collection of INV-0168 from Delta Systems,1000,Cash and Bank,13100,0
+J432,2025-11-09,Regular,INV-0168,Delta Systems,Collection of INV-0168 from Delta Systems,1100,Accounts Receivable,0,13100
+J433,2025-11-10,Regular,INV-0178,Delta Computers,Cash sale of services - Delta Computers,1000,Cash and Bank,6880,0
+J433,2025-11-10,Regular,INV-0178,Delta Computers,Cash sale of services - Delta Computers,4100,Service Revenue,0,6880
+J434,2025-11-10,Regular,INV-0144,Oasis Trading,Collection of INV-0144 from Oasis Trading,1000,Cash and Bank,7080,0
+J434,2025-11-10,Regular,INV-0144,Oasis Trading,Collection of INV-0144 from Oasis Trading,1100,Accounts Receivable,0,7080
+J435,2025-11-10,Regular,INV-0163,Oasis Electronics,Collection of INV-0163 from Oasis Electronics,1000,Cash and Bank,7920,0
+J435,2025-11-10,Regular,INV-0163,Oasis Electronics,Collection of INV-0163 from Oasis Electronics,1100,Accounts Receivable,0,7920
+J436,2025-11-10,Regular,PO-029,Prime Accessories Ltd,Payment of PO-029 to Prime Accessories Ltd,2000,Accounts Payable,54500,0
+J436,2025-11-10,Regular,PO-029,Prime Accessories Ltd,Payment of PO-029 to Prime Accessories Ltd,1000,Cash and Bank,0,54500
+J437,2025-11-12,Regular,PO-032,TechSource Distribution,Inventory purchase on credit - TechSource Distribution,1200,Inventory,77100,0
+J437,2025-11-12,Regular,PO-032,TechSource Distribution,Inventory purchase on credit - TechSource Distribution,2000,Accounts Payable,0,77100
+J438,2025-11-13,Regular,INV-0179,Horus Computers,Cash sale of goods - Horus Computers,1000,Cash and Bank,23610,0
+J438,2025-11-13,Regular,INV-0179,Horus Computers,Cash sale of goods - Horus Computers,4000,Sales Revenue,0,23610
+J438,2025-11-13,Regular,INV-0179,Horus Computers,Cash sale of goods - Horus Computers,5000,Cost of Goods Sold,14329,0
+J438,2025-11-13,Regular,INV-0179,Horus Computers,Cash sale of goods - Horus Computers,1200,Inventory,0,14329
+J439,2025-11-13,Regular,INV-0159,Delta Computers,Collection of INV-0159 from Delta Computers,1000,Cash and Bank,26020,0
+J439,2025-11-13,Regular,INV-0159,Delta Computers,Collection of INV-0159 from Delta Computers,1100,Accounts Receivable,0,26020
+J440,2025-11-16,Regular,INV-0172,Nile Electronics,Collection of INV-0172 from Nile Electronics,1000,Cash and Bank,14660,0
+J440,2025-11-16,Regular,INV-0172,Nile Electronics,Collection of INV-0172 from Nile Electronics,1100,Accounts Receivable,0,14660
+J441,2025-11-18,Regular,INV-0180,Giza Computers,Cash sale of goods - Giza Computers,1000,Cash and Bank,42460,0
+J441,2025-11-18,Regular,INV-0180,Giza Computers,Cash sale of goods - Giza Computers,4000,Sales Revenue,0,42460
+J441,2025-11-18,Regular,INV-0180,Giza Computers,Cash sale of goods - Giza Computers,5000,Cost of Goods Sold,26869,0
+J441,2025-11-18,Regular,INV-0180,Giza Computers,Cash sale of goods - Giza Computers,1200,Inventory,0,26869
+J442,2025-11-18,Regular,INV-0166,Pyramid Office Supplies,Collection of INV-0166 from Pyramid Office Supplies,1000,Cash and Bank,27840,0
+J442,2025-11-18,Regular,INV-0166,Pyramid Office Supplies,Collection of INV-0166 from Pyramid Office Supplies,1100,Accounts Receivable,0,27840
+J443,2025-11-18,Regular,MKT-11,Advertising agency,Marketing and advertising - November,6300,Marketing Expense,19300,0
+J443,2025-11-18,Regular,MKT-11,Advertising agency,Marketing and advertising - November,1000,Cash and Bank,0,19300
+J444,2025-11-23,Regular,PO-033,Eastern Components Co,Inventory purchase on credit - Eastern Components Co,1200,Inventory,129000,0
+J444,2025-11-23,Regular,PO-033,Eastern Components Co,Inventory purchase on credit - Eastern Components Co,2000,Accounts Payable,0,129000
+J445,2025-11-23,Regular,INV-0181,Pyramid Office Supplies,Credit sale of goods - Pyramid Office Supplies,1100,Accounts Receivable,14870,0
+J445,2025-11-23,Regular,INV-0181,Pyramid Office Supplies,Credit sale of goods - Pyramid Office Supplies,4000,Sales Revenue,0,14870
+J445,2025-11-23,Regular,INV-0181,Pyramid Office Supplies,Credit sale of goods - Pyramid Office Supplies,5000,Cost of Goods Sold,9167,0
+J445,2025-11-23,Regular,INV-0181,Pyramid Office Supplies,Credit sale of goods - Pyramid Office Supplies,1200,Inventory,0,9167
+J446,2025-11-25,Regular,INV-0182,Giza Office Supplies,Credit sale of goods - Giza Office Supplies,1100,Accounts Receivable,8720,0
+J446,2025-11-25,Regular,INV-0182,Giza Office Supplies,Credit sale of goods - Giza Office Supplies,4000,Sales Revenue,0,8720
+J446,2025-11-25,Regular,INV-0182,Giza Office Supplies,Credit sale of goods - Giza Office Supplies,5000,Cost of Goods Sold,5724,0
+J446,2025-11-25,Regular,INV-0182,Giza Office Supplies,Credit sale of goods - Giza Office Supplies,1200,Inventory,0,5724
+J447,2025-11-25,Regular,PO-030,Nile Imports,Payment of PO-030 to Nile Imports,2000,Accounts Payable,41200,0
+J447,2025-11-25,Regular,PO-030,Nile Imports,Payment of PO-030 to Nile Imports,1000,Cash and Bank,0,41200
+J448,2025-11-25,Regular,UTIL-11,Utilities company,"Electricity, water and internet - November",6200,Utilities Expense,9470,0
+J448,2025-11-25,Regular,UTIL-11,Utilities company,"Electricity, water and internet - November",1000,Cash and Bank,0,9470
+J449,2025-11-26,Regular,INV-0171,Alex Systems,Collection of INV-0171 from Alex Systems,1000,Cash and Bank,6280,0
+J449,2025-11-26,Regular,INV-0171,Alex Systems,Collection of INV-0171 from Alex Systems,1100,Accounts Receivable,0,6280
+J450,2025-11-26,Regular,MISC-11,,Internet and phone,6600,Office and Miscellaneous Expense,1250,0
+J450,2025-11-26,Regular,MISC-11,,Internet and phone,1000,Cash and Bank,0,1250
+J451,2025-11-30,Regular,INV-0183,Nile Electronics,Credit sale of goods - Nile Electronics,1100,Accounts Receivable,64930,0
+J451,2025-11-30,Regular,INV-0183,Nile Electronics,Credit sale of goods - Nile Electronics,4000,Sales Revenue,0,64930
+J451,2025-11-30,Regular,INV-0183,Nile Electronics,Credit sale of goods - Nile Electronics,5000,Cost of Goods Sold,40053,0
+J451,2025-11-30,Regular,INV-0183,Nile Electronics,Credit sale of goods - Nile Electronics,1200,Inventory,0,40053
+J452,2025-11-30,Regular,INV-0184,Pyramid Electronics,Credit sale of goods - Pyramid Electronics,1100,Accounts Receivable,7370,0
+J452,2025-11-30,Regular,INV-0184,Pyramid Electronics,Credit sale of goods - Pyramid Electronics,4000,Sales Revenue,0,7370
+J452,2025-11-30,Regular,INV-0184,Pyramid Electronics,Credit sale of goods - Pyramid Electronics,5000,Cost of Goods Sold,5096,0
+J452,2025-11-30,Regular,INV-0184,Pyramid Electronics,Credit sale of goods - Pyramid Electronics,1200,Inventory,0,5096
+J453,2025-11-30,Regular,INV-0164,Sphinx Trading,Collection of INV-0164 from Sphinx Trading,1000,Cash and Bank,6710,0
+J453,2025-11-30,Regular,INV-0164,Sphinx Trading,Collection of INV-0164 from Sphinx Trading,1100,Accounts Receivable,0,6710
+J454,2025-11-30,Regular,INV-0174,Al Nour Electronics,Collection of INV-0174 from Al Nour Electronics,1000,Cash and Bank,5940,0
+J454,2025-11-30,Regular,INV-0174,Al Nour Electronics,Collection of INV-0174 from Al Nour Electronics,1100,Accounts Receivable,0,5940
+J455,2025-11-30,Regular,SAL-11,,Salaries for November,6000,Salaries Expense,62000,0
+J455,2025-11-30,Regular,SAL-11,,Salaries for November,1000,Cash and Bank,0,62000
+J456,2025-11-30,Adjusting,ADJ-DEP-11,,Monthly depreciation of equipment,6400,Depreciation Expense,2500,0
+J456,2025-11-30,Adjusting,ADJ-DEP-11,,Monthly depreciation of equipment,1510,Accumulated Depreciation - Equipment,0,2500
+J457,2025-11-30,Adjusting,ADJ-RENT-11,,Rent expense for the month (from prepaid rent),6100,Rent Expense,12000,0
+J457,2025-11-30,Adjusting,ADJ-RENT-11,,Rent expense for the month (from prepaid rent),1300,Prepaid Rent,0,12000
+J458,2025-11-30,Regular,INT-11,National Bank,Monthly loan interest paid,6500,Interest Expense,1600,0
+J458,2025-11-30,Regular,INT-11,National Bank,Monthly loan interest paid,1000,Cash and Bank,0,1600
+J459,2025-12-02,Regular,PO-034,Global Electronics Supply,Inventory purchase on credit - Global Electronics Supply,1200,Inventory,79000,0
+J459,2025-12-02,Regular,PO-034,Global Electronics Supply,Inventory purchase on credit - Global Electronics Supply,2000,Accounts Payable,0,79000
+J460,2025-12-03,Regular,INV-0185,Horus Computers,Cash sale of goods - Horus Computers,1000,Cash and Bank,13490,0
+J460,2025-12-03,Regular,INV-0185,Horus Computers,Cash sale of goods - Horus Computers,4000,Sales Revenue,0,13490
+J460,2025-12-03,Regular,INV-0185,Horus Computers,Cash sale of goods - Horus Computers,5000,Cost of Goods Sold,9718,0
+J460,2025-12-03,Regular,INV-0185,Horus Computers,Cash sale of goods - Horus Computers,1200,Inventory,0,9718
+J461,2025-12-03,Regular,INV-0150,Sphinx Computers,Collection of INV-0150 from Sphinx Computers,1000,Cash and Bank,2550,0
+J461,2025-12-03,Regular,INV-0150,Sphinx Computers,Collection of INV-0150 from Sphinx Computers,1100,Accounts Receivable,0,2550
+J462,2025-12-03,Regular,PO-031,Global Electronics Supply,Payment of PO-031 to Global Electronics Supply,2000,Accounts Payable,60000,0
+J462,2025-12-03,Regular,PO-031,Global Electronics Supply,Payment of PO-031 to Global Electronics Supply,1000,Cash and Bank,0,60000
+J463,2025-12-04,Regular,INV-0186,Pyramid Solutions,Cash sale of goods - Pyramid Solutions,1000,Cash and Bank,37620,0
+J463,2025-12-04,Regular,INV-0186,Pyramid Solutions,Cash sale of goods - Pyramid Solutions,4000,Sales Revenue,0,37620
+J463,2025-12-04,Regular,INV-0186,Pyramid Solutions,Cash sale of goods - Pyramid Solutions,5000,Cost of Goods Sold,24627,0
+J463,2025-12-04,Regular,INV-0186,Pyramid Solutions,Cash sale of goods - Pyramid Solutions,1200,Inventory,0,24627
+J464,2025-12-07,Regular,INV-0161,Oasis Solutions,Collection of INV-0161 from Oasis Solutions,1000,Cash and Bank,14320,0
+J464,2025-12-07,Regular,INV-0161,Oasis Solutions,Collection of INV-0161 from Oasis Solutions,1100,Accounts Receivable,0,14320
+J465,2025-12-08,Regular,INV-0187,Alex Systems,Credit sale of goods - Alex Systems,1100,Accounts Receivable,31030,0
+J465,2025-12-08,Regular,INV-0187,Alex Systems,Credit sale of goods - Alex Systems,4000,Sales Revenue,0,31030
+J465,2025-12-08,Regular,INV-0187,Alex Systems,Credit sale of goods - Alex Systems,5000,Cost of Goods Sold,21491,0
+J465,2025-12-08,Regular,INV-0187,Alex Systems,Credit sale of goods - Alex Systems,1200,Inventory,0,21491
+J466,2025-12-09,Regular,INV-0188,Al Nour Electronics,Cash sale of goods - Al Nour Electronics,1000,Cash and Bank,10160,0
+J466,2025-12-09,Regular,INV-0188,Al Nour Electronics,Cash sale of goods - Al Nour Electronics,4000,Sales Revenue,0,10160
+J466,2025-12-09,Regular,INV-0188,Al Nour Electronics,Cash sale of goods - Al Nour Electronics,5000,Cost of Goods Sold,7171,0
+J466,2025-12-09,Regular,INV-0188,Al Nour Electronics,Cash sale of goods - Al Nour Electronics,1200,Inventory,0,7171
+J467,2025-12-10,Regular,INV-0189,Pyramid Office Supplies,Cash sale of goods - Pyramid Office Supplies,1000,Cash and Bank,20100,0
+J467,2025-12-10,Regular,INV-0189,Pyramid Office Supplies,Cash sale of goods - Pyramid Office Supplies,4000,Sales Revenue,0,20100
+J467,2025-12-10,Regular,INV-0189,Pyramid Office Supplies,Cash sale of goods - Pyramid Office Supplies,5000,Cost of Goods Sold,14093,0
+J467,2025-12-10,Regular,INV-0189,Pyramid Office Supplies,Cash sale of goods - Pyramid Office Supplies,1200,Inventory,0,14093
+J468,2025-12-10,Regular,MKT-12,Advertising agency,Marketing and advertising - December,6300,Marketing Expense,19900,0
+J468,2025-12-10,Regular,MKT-12,Advertising agency,Marketing and advertising - December,1000,Cash and Bank,0,19900
+J469,2025-12-14,Regular,PO-035,Eastern Components Co,Inventory purchase on credit - Eastern Components Co,1200,Inventory,86800,0
+J469,2025-12-14,Regular,PO-035,Eastern Components Co,Inventory purchase on credit - Eastern Components Co,2000,Accounts Payable,0,86800
+J470,2025-12-14,Regular,INV-0190,Sphinx Trading,Credit sale of goods - Sphinx Trading,1100,Accounts Receivable,13620,0
+J470,2025-12-14,Regular,INV-0190,Sphinx Trading,Credit sale of goods - Sphinx Trading,4000,Sales Revenue,0,13620
+J470,2025-12-14,Regular,INV-0190,Sphinx Trading,Credit sale of goods - Sphinx Trading,5000,Cost of Goods Sold,8255,0
+J470,2025-12-14,Regular,INV-0190,Sphinx Trading,Credit sale of goods - Sphinx Trading,1200,Inventory,0,8255
+J471,2025-12-14,Regular,INV-0191,Pyramid Office Supplies,Credit sale of goods - Pyramid Office Supplies,1100,Accounts Receivable,13680,0
+J471,2025-12-14,Regular,INV-0191,Pyramid Office Supplies,Credit sale of goods - Pyramid Office Supplies,4000,Sales Revenue,0,13680
+J471,2025-12-14,Regular,INV-0191,Pyramid Office Supplies,Credit sale of goods - Pyramid Office Supplies,5000,Cost of Goods Sold,9119,0
+J471,2025-12-14,Regular,INV-0191,Pyramid Office Supplies,Credit sale of goods - Pyramid Office Supplies,1200,Inventory,0,9119
+J472,2025-12-14,Regular,PO-032,TechSource Distribution,Payment of PO-032 to TechSource Distribution,2000,Accounts Payable,77100,0
+J472,2025-12-14,Regular,PO-032,TechSource Distribution,Payment of PO-032 to TechSource Distribution,1000,Cash and Bank,0,77100
+J473,2025-12-15,Regular,RENT-5,,Shop rent paid in advance for the next 3 months,1300,Prepaid Rent,36000,0
+J473,2025-12-15,Regular,RENT-5,,Shop rent paid in advance for the next 3 months,1000,Cash and Bank,0,36000
+J474,2025-12-16,Regular,INV-0192,Alex Systems,Credit sale of goods - Alex Systems,1100,Accounts Receivable,17910,0
+J474,2025-12-16,Regular,INV-0192,Alex Systems,Credit sale of goods - Alex Systems,4000,Sales Revenue,0,17910
+J474,2025-12-16,Regular,INV-0192,Alex Systems,Credit sale of goods - Alex Systems,5000,Cost of Goods Sold,12391,0
+J474,2025-12-16,Regular,INV-0192,Alex Systems,Credit sale of goods - Alex Systems,1200,Inventory,0,12391
+J475,2025-12-16,Regular,INV-0170,Al Nour Computers,Collection of INV-0170 from Al Nour Computers,1000,Cash and Bank,1620,0
+J475,2025-12-16,Regular,INV-0170,Al Nour Computers,Collection of INV-0170 from Al Nour Computers,1100,Accounts Receivable,0,1620
+J476,2025-12-17,Regular,INV-0193,Giza Computers,Credit sale of goods - Giza Computers,1100,Accounts Receivable,7540,0
+J476,2025-12-17,Regular,INV-0193,Giza Computers,Credit sale of goods - Giza Computers,4000,Sales Revenue,0,7540
+J476,2025-12-17,Regular,INV-0193,Giza Computers,Credit sale of goods - Giza Computers,5000,Cost of Goods Sold,5433,0
+J476,2025-12-17,Regular,INV-0193,Giza Computers,Credit sale of goods - Giza Computers,1200,Inventory,0,5433
+J477,2025-12-17,Regular,INV-0194,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,1100,Accounts Receivable,41390,0
+J477,2025-12-17,Regular,INV-0194,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,4000,Sales Revenue,0,41390
+J477,2025-12-17,Regular,INV-0194,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,5000,Cost of Goods Sold,25287,0
+J477,2025-12-17,Regular,INV-0194,Sphinx Office Supplies,Credit sale of goods - Sphinx Office Supplies,1200,Inventory,0,25287
+J478,2025-12-17,Regular,INV-0195,Sphinx Computers,Credit sale of goods - Sphinx Computers,1100,Accounts Receivable,52680,0
+J478,2025-12-17,Regular,INV-0195,Sphinx Computers,Credit sale of goods - Sphinx Computers,4000,Sales Revenue,0,52680
+J478,2025-12-17,Regular,INV-0195,Sphinx Computers,Credit sale of goods - Sphinx Computers,5000,Cost of Goods Sold,36590,0
+J478,2025-12-17,Regular,INV-0195,Sphinx Computers,Credit sale of goods - Sphinx Computers,1200,Inventory,0,36590
+J479,2025-12-18,Regular,INV-0173,Oasis Trading,Collection of INV-0173 from Oasis Trading,1000,Cash and Bank,10180,0
+J479,2025-12-18,Regular,INV-0173,Oasis Trading,Collection of INV-0173 from Oasis Trading,1100,Accounts Receivable,0,10180
+J480,2025-12-21,Regular,INV-0196,Sphinx Trading,Cash sale of goods - Sphinx Trading,1000,Cash and Bank,22300,0
+J480,2025-12-21,Regular,INV-0196,Sphinx Trading,Cash sale of goods - Sphinx Trading,4000,Sales Revenue,0,22300
+J480,2025-12-21,Regular,INV-0196,Sphinx Trading,Cash sale of goods - Sphinx Trading,5000,Cost of Goods Sold,15503,0
+J480,2025-12-21,Regular,INV-0196,Sphinx Trading,Cash sale of goods - Sphinx Trading,1200,Inventory,0,15503
+J481,2025-12-21,Regular,INV-0169,Oasis Solutions,Collection of INV-0169 from Oasis Solutions,1000,Cash and Bank,56860,0
+J481,2025-12-21,Regular,INV-0169,Oasis Solutions,Collection of INV-0169 from Oasis Solutions,1100,Accounts Receivable,0,56860
+J482,2025-12-21,Regular,DIV-01,,Dividends paid to shareholders,3200,Dividends,40000,0
+J482,2025-12-21,Regular,DIV-01,,Dividends paid to shareholders,1000,Cash and Bank,0,40000
+J483,2025-12-22,Regular,PO-036,Prime Accessories Ltd,Inventory purchase on credit - Prime Accessories Ltd,1200,Inventory,57800,0
+J483,2025-12-22,Regular,PO-036,Prime Accessories Ltd,Inventory purchase on credit - Prime Accessories Ltd,2000,Accounts Payable,0,57800
+J484,2025-12-22,Regular,INV-0197,Horus Trading,Cash sale of goods - Horus Trading,1000,Cash and Bank,23660,0
+J484,2025-12-22,Regular,INV-0197,Horus Trading,Cash sale of goods - Horus Trading,4000,Sales Revenue,0,23660
+J484,2025-12-22,Regular,INV-0197,Horus Trading,Cash sale of goods - Horus Trading,5000,Cost of Goods Sold,16418,0
+J484,2025-12-22,Regular,INV-0197,Horus Trading,Cash sale of goods - Horus Trading,1200,Inventory,0,16418
+J485,2025-12-23,Regular,PO-033,Eastern Components Co,Payment of PO-033 to Eastern Components Co,2000,Accounts Payable,129000,0
+J485,2025-12-23,Regular,PO-033,Eastern Components Co,Payment of PO-033 to Eastern Components Co,1000,Cash and Bank,0,129000
+J486,2025-12-24,Regular,INV-0198,Horus Electronics,Cash sale of goods - Horus Electronics,1000,Cash and Bank,22390,0
+J486,2025-12-24,Regular,INV-0198,Horus Electronics,Cash sale of goods - Horus Electronics,4000,Sales Revenue,0,22390
+J486,2025-12-24,Regular,INV-0198,Horus Electronics,Cash sale of goods - Horus Electronics,5000,Cost of Goods Sold,13567,0
+J486,2025-12-24,Regular,INV-0198,Horus Electronics,Cash sale of goods - Horus Electronics,1200,Inventory,0,13567
+J487,2025-12-24,Regular,INV-0176,Pyramid Solutions,Collection of INV-0176 from Pyramid Solutions,1000,Cash and Bank,14100,0
+J487,2025-12-24,Regular,INV-0176,Pyramid Solutions,Collection of INV-0176 from Pyramid Solutions,1100,Accounts Receivable,0,14100
+J488,2025-12-25,Regular,INV-0199,Al Nour Computers,Cash sale of goods - Al Nour Computers,1000,Cash and Bank,12040,0
+J488,2025-12-25,Regular,INV-0199,Al Nour Computers,Cash sale of goods - Al Nour Computers,4000,Sales Revenue,0,12040
+J488,2025-12-25,Regular,INV-0199,Al Nour Computers,Cash sale of goods - Al Nour Computers,5000,Cost of Goods Sold,8718,0
+J488,2025-12-25,Regular,INV-0199,Al Nour Computers,Cash sale of goods - Al Nour Computers,1200,Inventory,0,8718
+J489,2025-12-28,Regular,SAL-12,,Salaries for December,6000,Salaries Expense,62000,0
+J489,2025-12-28,Regular,SAL-12,,Salaries for December,1000,Cash and Bank,0,62000
+J490,2025-12-28,Regular,MISC-12,,Bank charges,6600,Office and Miscellaneous Expense,2230,0
+J490,2025-12-28,Regular,MISC-12,,Bank charges,1000,Cash and Bank,0,2230
+J491,2025-12-29,Regular,INV-0200,Giza Computers,Credit sale of goods - Giza Computers,1100,Accounts Receivable,6910,0
+J491,2025-12-29,Regular,INV-0200,Giza Computers,Credit sale of goods - Giza Computers,4000,Sales Revenue,0,6910
+J491,2025-12-29,Regular,INV-0200,Giza Computers,Credit sale of goods - Giza Computers,5000,Cost of Goods Sold,5073,0
+J491,2025-12-29,Regular,INV-0200,Giza Computers,Credit sale of goods - Giza Computers,1200,Inventory,0,5073
+J492,2025-12-31,Regular,INV-0201,Oasis Solutions,Cash sale of goods - Oasis Solutions,1000,Cash and Bank,36500,0
+J492,2025-12-31,Regular,INV-0201,Oasis Solutions,Cash sale of goods - Oasis Solutions,4000,Sales Revenue,0,36500
+J492,2025-12-31,Regular,INV-0201,Oasis Solutions,Cash sale of goods - Oasis Solutions,5000,Cost of Goods Sold,24189,0
+J492,2025-12-31,Regular,INV-0201,Oasis Solutions,Cash sale of goods - Oasis Solutions,1200,Inventory,0,24189
+J493,2025-12-31,Regular,INV-0202,Nile Systems,Cash sale of goods - Nile Systems,1000,Cash and Bank,10230,0
+J493,2025-12-31,Regular,INV-0202,Nile Systems,Cash sale of goods - Nile Systems,4000,Sales Revenue,0,10230
+J493,2025-12-31,Regular,INV-0202,Nile Systems,Cash sale of goods - Nile Systems,5000,Cost of Goods Sold,6261,0
+J493,2025-12-31,Regular,INV-0202,Nile Systems,Cash sale of goods - Nile Systems,1200,Inventory,0,6261
+J494,2025-12-31,Regular,INV-0203,Pyramid Solutions,Credit sale of services - Pyramid Solutions,1100,Accounts Receivable,5280,0
+J494,2025-12-31,Regular,INV-0203,Pyramid Solutions,Credit sale of services - Pyramid Solutions,4100,Service Revenue,0,5280
+J495,2025-12-31,Regular,INV-0204,Oasis Solutions,Credit sale of goods - Oasis Solutions,1100,Accounts Receivable,21880,0
+J495,2025-12-31,Regular,INV-0204,Oasis Solutions,Credit sale of goods - Oasis Solutions,4000,Sales Revenue,0,21880
+J495,2025-12-31,Regular,INV-0204,Oasis Solutions,Credit sale of goods - Oasis Solutions,5000,Cost of Goods Sold,13975,0
+J495,2025-12-31,Regular,INV-0204,Oasis Solutions,Credit sale of goods - Oasis Solutions,1200,Inventory,0,13975
+J496,2025-12-31,Adjusting,ADJ-DEP-12,,Monthly depreciation of equipment,6400,Depreciation Expense,2500,0
+J496,2025-12-31,Adjusting,ADJ-DEP-12,,Monthly depreciation of equipment,1510,Accumulated Depreciation - Equipment,0,2500
+J497,2025-12-31,Adjusting,ADJ-RENT-12,,Rent expense for the month (from prepaid rent),6100,Rent Expense,12000,0
+J497,2025-12-31,Adjusting,ADJ-RENT-12,,Rent expense for the month (from prepaid rent),1300,Prepaid Rent,0,12000
+J498,2025-12-31,Regular,INT-12,National Bank,Monthly loan interest paid,6500,Interest Expense,1600,0
+J498,2025-12-31,Regular,INT-12,National Bank,Monthly loan interest paid,1000,Cash and Bank,0,1600
+J499,2025-12-31,Adjusting,ADJ-UTIL-12,Utilities company,Accrue December utilities (bill not yet received),6200,Utilities Expense,10060,0
+J499,2025-12-31,Adjusting,ADJ-UTIL-12,Utilities company,Accrue December utilities (bill not yet received),2100,Accrued Expenses,0,10060
+J500,2025-12-31,Regular,LOANPAY-12,National Bank,Loan principal repayment,2500,Bank Loan Payable,20000,0
+J500,2025-12-31,Regular,LOANPAY-12,National Bank,Loan principal repayment,1000,Cash and Bank,0,20000
